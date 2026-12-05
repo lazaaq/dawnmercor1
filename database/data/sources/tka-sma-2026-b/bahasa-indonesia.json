@@ -1,0 +1,392 @@
+{
+  "subject": "bahasa-indonesia",
+  "duration_minutes": 75,
+  "groups": [
+    {
+      "stimulus": "<p><b>Mengapa Lereng Runtuh Saat Hujan?</b></p><p>(1) Hampir setiap musim hujan, berita tanah longsor muncul dari berbagai daerah berbukit. Longsor terjadi ketika gaya yang mendorong massa tanah menuruni lereng lebih besar daripada gaya yang menahannya.</p><p>(2) Air hujan berperan ganda. Air yang meresap menambah berat tanah sekaligus mengisi pori-pori di antara butiran tanah. Tekanan air di dalam pori itu mengurangi gesekan antarbutir sehingga tanah kehilangan daya ikatnya. Lapisan tanah yang berada di atas batuan kedap air paling rawan karena air tertahan dan membentuk bidang gelincir.</p><p>(3) Kondisi alam bukan satu-satunya penyebab. Pemotongan lereng untuk jalan dan permukiman membuat lereng makin curam, sedangkan alih fungsi hutan menjadi kebun sayur semusim menghilangkan akar-akar dalam yang selama ini “menjahit” lapisan tanah.</p><p>(4) Tanda-tanda awal longsor sebenarnya dapat dikenali: muncul retakan memanjang di lereng, pintu dan jendela rumah tiba-tiba sulit dibuka atau ditutup, atau mata air baru keluar dengan air keruh. Warga yang memahami tanda-tanda ini memiliki waktu berharga untuk mengungsi.</p>",
+      "questions": [
+        {
+          "body": "Gagasan pokok paragraf (2) adalah …",
+          "options": [
+            "Air hujan mengurangi kestabilan tanah dengan menambah beban dan mengurangi gesekan antarbutir.",
+            "Air hujan mengisi pori-pori di antara butiran tanah.",
+            "Batuan kedap air menahan air hujan.",
+            "Tanah yang basah lebih berat daripada tanah kering.",
+            "Bidang gelincir terbentuk di bawah lapisan tanah."
+          ],
+          "answer": [0],
+          "explanation": "Kalimat “Air hujan berperan ganda” diikuti penjelasan dua peran: menambah berat dan mengurangi gesekan antarbutir. Keduanya menurunkan kestabilan tanah. Pilihan lain hanya rincian (kalimat penjelas)."
+        },
+        {
+          "body": "Kata “menjahit” yang diberi tanda petik dalam paragraf (3) bermakna …",
+          "options": [
+            "melubangi lapisan tanah agar air meresap",
+            "menutupi permukaan tanah dari hujan",
+            "mengikat lapisan-lapisan tanah agar tidak mudah bergeser",
+            "menyerap seluruh air hujan dari dalam tanah",
+            "memisahkan tanah subur dari tanah berbatu"
+          ],
+          "answer": [2],
+          "explanation": "Tanda petik menunjukkan makna kias. Seperti benang yang menyatukan kain, akar-akar dalam pohon hutan mengikat lapisan tanah sehingga lereng lebih stabil. Hilangnya akar itu membuat tanah mudah bergeser."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>sesuai</b> dengan isi teks?",
+          "options": [
+            "Longsor terjadi bila gaya pendorong massa tanah melebihi gaya penahannya.",
+            "Lapisan tanah di atas batuan kedap air lebih aman dari longsor.",
+            "Pemotongan lereng untuk jalan membuat lereng makin curam.",
+            "Kebun sayur semusim memiliki akar yang lebih dalam daripada hutan.",
+            "Mata air baru yang keruh dapat menjadi tanda awal longsor."
+          ],
+          "answer": [0, 2, 4],
+          "explanation": "Sesuai: definisi longsor (par. 1), pemotongan lereng (par. 3), dan mata air keruh (par. 4). Tidak sesuai: tanah di atas batuan kedap air justru paling rawan, dan alih fungsi ke kebun sayur menghilangkan akar dalam."
+        },
+        {
+          "body": "Warga sebuah desa di lereng curam melaporkan bahwa setelah hujan deras berhari-hari, pintu-pintu rumah mereka tiba-tiba sulit ditutup. Berdasarkan teks, tindakan yang paling tepat adalah …",
+          "options": [
+            "memperbaiki engsel pintu agar mudah ditutup kembali",
+            "menanam pohon keras di sekitar rumah pada hari itu juga",
+            "menunggu hujan reda sebelum mengambil keputusan",
+            "memotong lereng di belakang rumah agar tidak terlalu tinggi",
+            "bersiap mengungsi karena gejala itu merupakan tanda awal longsor"
+          ],
+          "answer": [4],
+          "explanation": "Paragraf (4) menyebut pintu dan jendela yang tiba-tiba sulit dibuka/ditutup sebagai tanda awal longsor (tanah mulai bergerak sehingga bangunan bergeser). Warga perlu memanfaatkan waktu untuk mengungsi. Memotong lereng justru memperparah, dan menanam pohon tidak berdampak segera."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Teks 1 — dr. Anisa, dokter puskesmas</b></p><p>Cukai pada minuman berpemanis dalam kemasan perlu segera diterapkan. Survei di kota kami menunjukkan satu dari tiga remaja mengonsumsi minuman manis kemasan lebih dari sekali sehari. Pengalaman beberapa negara menunjukkan harga yang lebih mahal menurunkan pembelian minuman tersebut. Pendapatan dari cukai pun dapat dipakai untuk program pencegahan diabetes.</p><p><b>Teks 2 — Pak Hendra, pengusaha minuman skala kecil</b></p><p>Saya setuju konsumsi gula berlebihan berbahaya. Namun, cukai akan paling memukul pedagang kecil yang margin keuntungannya tipis. Lagi pula, konsumen dapat dengan mudah beralih ke minuman manis buatan sendiri, seperti es teh manis, yang tidak dikenai cukai. Menurut saya, masalah utamanya adalah edukasi gizi: banyak orang belum terbiasa membaca label kandungan gula.</p>",
+      "questions": [
+        {
+          "body": "Persamaan pandangan kedua penulis adalah …",
+          "options": [
+            "Keduanya mendukung penerapan cukai secepatnya.",
+            "Keduanya mengakui konsumsi gula berlebihan merupakan masalah kesehatan.",
+            "Keduanya menilai pedagang kecil akan dirugikan.",
+            "Keduanya menggunakan data survei remaja.",
+            "Keduanya menolak edukasi gizi."
+          ],
+          "answer": [1],
+          "explanation": "dr. Anisa ingin menekan konsumsi minuman manis demi mencegah diabetes, dan Pak Hendra menulis “Saya setuju konsumsi gula berlebihan berbahaya.” Mereka berbeda dalam cara mengatasinya, bukan dalam melihat masalahnya."
+        },
+        {
+          "body": "Argumen dalam teks 2 yang paling langsung meragukan klaim bahwa cukai dapat menurunkan konsumsi gula adalah …",
+          "options": [
+            "pedagang kecil memiliki margin keuntungan yang tipis",
+            "konsumsi gula berlebihan berbahaya bagi kesehatan",
+            "banyak orang belum terbiasa membaca label gizi",
+            "konsumen dapat beralih ke minuman manis buatan sendiri yang tidak dikenai cukai",
+            "pendapatan cukai dapat dipakai untuk program kesehatan"
+          ],
+          "answer": [3],
+          "explanation": "Klaim teks 1: harga lebih mahal menurunkan pembelian sehingga konsumsi gula turun. Jika konsumen beralih ke minuman manis lain yang tidak kena cukai, total konsumsi gula belum tentu turun. Argumen margin pedagang menyangkut dampak ekonomi, bukan efektivitas kesehatan."
+        },
+        {
+          "body": "Informasi apa saja yang diperlukan untuk menilai kedua pendapat tersebut secara adil?",
+          "options": [
+            "Perubahan total konsumsi gula di negara yang telah menerapkan cukai.",
+            "Perubahan pendapatan pedagang kecil sebelum dan sesudah cukai di negara lain.",
+            "Warna kemasan minuman yang paling disukai remaja.",
+            "Tingkat kemampuan masyarakat membaca label gizi.",
+            "Jumlah merek minuman kemasan yang beredar."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "Data konsumsi gula menguji klaim efektivitas (teks 1) sekaligus kemungkinan beralih (teks 2); data pendapatan pedagang menguji kekhawatiran dampak ekonomi; data literasi label menguji klaim “masalah utama edukasi”. Warna kemasan dan jumlah merek tidak relevan dengan argumen keduanya."
+        },
+        {
+          "body": "Usulan yang paling dapat menjawab kekhawatiran kedua penulis sekaligus adalah …",
+          "options": [
+            "menerapkan cukai secara bertahap dan memakai sebagian penerimaannya untuk edukasi gizi serta pendampingan usaha kecil",
+            "membatalkan rencana cukai dan menyerahkan sepenuhnya kepada konsumen",
+            "melarang penjualan seluruh minuman manis",
+            "menaikkan cukai setinggi-tingginya agar konsumsi turun drastis",
+            "mewajibkan semua pedagang kecil beralih menjual air mineral"
+          ],
+          "answer": [0],
+          "explanation": "Usulan ini tetap memakai instrumen harga (harapan dr. Anisa), sekaligus menyediakan edukasi gizi dan dukungan bagi pedagang kecil (kekhawatiran Pak Hendra). Pilihan lain hanya memihak satu pendapat atau tidak realistis."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Layanan Perpustakaan Daerah Kabupaten Mekarsari (dalam ribuan)</b></p><table><thead><tr><th>Tahun</th><th>Kunjungan fisik</th><th>Peminjaman buku cetak</th><th>Peminjaman e-book</th></tr></thead><tbody><tr><td>2022</td><td>48</td><td>30</td><td>6</td></tr><tr><td>2023</td><td>52</td><td>31</td><td>11</td></tr><tr><td>2024</td><td>45</td><td>27</td><td>19</td></tr><tr><td>2025</td><td>41</td><td>24</td><td>30</td></tr></tbody></table><p>Catatan: Aplikasi perpustakaan digital diluncurkan pada Januari 2023.</p>",
+      "questions": [
+        {
+          "body": "Simpulan yang paling tepat berdasarkan data tersebut adalah …",
+          "options": [
+            "Minat warga meminjam buku terus menurun sejak 2023.",
+            "Kunjungan fisik meningkat setiap tahun.",
+            "Total peminjaman (cetak dan e-book) terus meningkat, meskipun kunjungan fisik menurun sejak 2024.",
+            "Peminjaman e-book selalu lebih banyak daripada buku cetak.",
+            "Peminjaman buku cetak tidak berubah selama empat tahun."
+          ],
+          "answer": [2],
+          "explanation": "Total peminjaman: 36, 42, 46, 54 ribu (selalu naik). Kunjungan fisik turun dari 52 (2023) ke 45 dan 41. E-book baru melampaui buku cetak pada 2025, dan peminjaman buku cetak berubah-ubah."
+        },
+        {
+          "body": "Berdasarkan tabel, manakah pernyataan yang <b>benar</b>?",
+          "options": [
+            "Pada 2025, peminjaman e-book melampaui peminjaman buku cetak.",
+            "Kunjungan fisik tahun 2025 turun lebih dari 20% dibandingkan 2023.",
+            "Peminjaman e-book tahun 2025 lima kali lipat peminjaman tahun 2022.",
+            "Peminjaman buku cetak naik setiap tahun."
+          ],
+          "answer": [0, 1, 2],
+          "explanation": "2025: e-book 30 > cetak 24. Kunjungan 52 → 41 turun 11/52 ≈ 21%. E-book 30/6 = 5 kali. Peminjaman buku cetak naik hanya pada 2023, lalu turun."
+        },
+        {
+          "body": "Kepala perpustakaan menyatakan, “Minat baca warga menurun karena kunjungan ke perpustakaan berkurang.” Penilaian yang paling tepat terhadap pernyataan itu adalah …",
+          "options": [
+            "Tepat, karena kunjungan fisik 2025 adalah yang terendah.",
+            "Tepat, karena peminjaman buku cetak juga menurun.",
+            "Tidak tepat, karena kunjungan fisik justru naik pada 2023.",
+            "Tepat, karena warga lebih suka membaca di rumah.",
+            "Kurang tepat, karena total peminjaman justru naik; penurunan kunjungan lebih mungkin disebabkan peralihan ke layanan digital."
+          ],
+          "answer": [4],
+          "explanation": "Kunjungan fisik bukan satu-satunya ukuran minat baca. Data menunjukkan total peminjaman naik dan e-book melonjak setelah aplikasi diluncurkan, sehingga yang terjadi lebih tepat disebut perubahan cara meminjam, bukan penurunan minat baca."
+        },
+        {
+          "body": "Catatan di bawah tabel paling membantu menjelaskan …",
+          "options": [
+            "mengapa kunjungan fisik pada 2023 masih meningkat",
+            "mengapa peminjaman e-book meningkat pesat sejak 2023",
+            "mengapa peminjaman buku cetak tertinggi terjadi pada 2023",
+            "mengapa data tahun 2022 paling kecil",
+            "mengapa perpustakaan perlu menambah koleksi buku cetak"
+          ],
+          "answer": [1],
+          "explanation": "Peluncuran aplikasi digital pada Januari 2023 menjelaskan lonjakan e-book: 6 → 11 → 19 → 30 ribu. Catatan itu tidak berkaitan langsung dengan kunjungan fisik atau koleksi buku cetak."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p>Bu Ratna menutup buku absensi dengan helaan napas panjang. Nama Dimas lagi-lagi kosong selama tiga hari. Sore itu, ia mengayuh sepedanya menyusuri jalan berpasir menuju kampung nelayan.</p><p>Dimas sedang menjemur jaring ketika melihat gurunya datang. Ia menunduk, bersiap dimarahi.</p><p>“Ayahmu sakit?” tanya Bu Ratna.</p><p>“Kakinya terluka, Bu. Kalau saya tidak ikut melaut, kami tidak makan,” jawab Dimas lirih.</p><p>Bu Ratna terdiam. Ia lalu mengeluarkan setumpuk kertas dari tasnya. “Ini ringkasan pelajaran tiga hari kemarin. Kerjakan malam hari, setelah kau pulang. Hari Sabtu Ibu tunggu di sekolah, kita bahas bersama.”</p><p>Dimas menatap kertas itu lama. “Ibu tidak marah?”</p><p>“Marah tidak akan membuat ayahmu cepat sembuh,” kata Bu Ratna sambil tersenyum. “Tapi berhenti belajar juga tidak akan membuat hidupmu lebih mudah.”</p><p>Ketika Bu Ratna pamit, matahari sudah tenggelam. Dimas memandangi punggung gurunya yang menjauh, lalu memasukkan kertas-kertas itu ke dalam kantong plastik agar tidak basah oleh percikan ombak.</p>",
+      "questions": [
+        {
+          "body": "Watak Bu Ratna yang paling menonjol dalam kutipan tersebut adalah …",
+          "options": [
+            "tegas dan menuntut kedisiplinan tanpa kompromi",
+            "acuh tak acuh terhadap masalah murid",
+            "mudah tersinggung ketika muridnya tidak hadir",
+            "peduli dan bijaksana dalam mencari jalan keluar",
+            "ragu-ragu dalam mengambil keputusan"
+          ],
+          "answer": [3],
+          "explanation": "Bu Ratna mendatangi rumah Dimas, menanyakan keadaannya tanpa marah, lalu memberikan solusi konkret (ringkasan pelajaran dan jadwal pembahasan hari Sabtu). Sikap ini menunjukkan kepedulian dan kebijaksanaan."
+        },
+        {
+          "body": "Penyebab Dimas tidak masuk sekolah adalah …",
+          "options": [
+            "ia harus ikut melaut karena ayahnya terluka",
+            "ia malas mengikuti pelajaran",
+            "ia takut dimarahi Bu Ratna",
+            "sekolahnya jauh dari kampung nelayan",
+            "ia harus menjemur jaring setiap pagi"
+          ],
+          "answer": [0],
+          "explanation": "Dimas berkata, “Kakinya terluka, Bu. Kalau saya tidak ikut melaut, kami tidak makan.” Ia menggantikan ayahnya demi kebutuhan keluarga."
+        },
+        {
+          "body": "Tindakan Dimas memasukkan kertas-kertas ke dalam kantong plastik di akhir kutipan menunjukkan bahwa …",
+          "options": [
+            "Dimas ingin mengembalikan kertas itu kepada gurunya",
+            "Dimas tidak berniat membaca kertas itu",
+            "Dimas menghargai pemberian gurunya dan bertekad tetap belajar",
+            "Dimas akan berhenti melaut keesokan harinya",
+            "Dimas takut ayahnya marah"
+          ],
+          "answer": [2],
+          "explanation": "Dimas menjaga kertas itu agar tidak basah, artinya ia menganggapnya berharga dan berniat mengerjakannya. Kutipan tidak menyebut ia berhenti melaut atau takut kepada ayahnya."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>sesuai</b> dengan kutipan cerpen tersebut?",
+          "options": [
+            "Bu Ratna pergi ke kampung nelayan dengan bersepeda.",
+            "Dimas tidak masuk sekolah selama satu minggu.",
+            "Bu Ratna membawakan ringkasan pelajaran untuk Dimas.",
+            "Salah satu amanatnya adalah kesulitan hidup tidak boleh menjadi alasan untuk berhenti belajar.",
+            "Bu Ratna memarahi Dimas di depan ayahnya."
+          ],
+          "answer": [0, 2, 3],
+          "explanation": "Bu Ratna “mengayuh sepedanya”, membawa ringkasan pelajaran, dan berkata berhenti belajar tidak akan membuat hidup lebih mudah. Dimas absen tiga hari, bukan seminggu, dan Bu Ratna tidak marah."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Kepada Hutan yang Tinggal Nama</b></p><p>Dulu di sini burung-burung menulis pagi<br>di daun-daun yang tak pernah kering embunnya.<br>Kini hanya papan nama yang berdiri tegak,<br>menyebut namamu seperti doa yang terlambat.</p><p>Anak-anak kami akan mengenalmu<br>dari gambar di buku pelajaran,<br>tanpa pernah tahu harum tanah basah<br>yang dulu kau titipkan pada hujan.</p>",
+      "questions": [
+        {
+          "body": "Tema puisi tersebut adalah …",
+          "options": [
+            "kegembiraan anak-anak bermain di hutan",
+            "keindahan suasana pagi di pedesaan",
+            "pentingnya buku pelajaran bagi anak-anak",
+            "kerinduan pada kampung halaman",
+            "kesedihan atas hilangnya hutan dan dampaknya bagi generasi mendatang"
+          ],
+          "answer": [4],
+          "explanation": "Judul “Hutan yang Tinggal Nama”, larik tentang papan nama yang tersisa, dan anak-anak yang hanya mengenal hutan dari gambar menunjukkan tema kehilangan hutan beserta akibatnya bagi generasi berikutnya."
+        },
+        {
+          "body": "Makna larik “Kini hanya papan nama yang berdiri tegak, / menyebut namamu seperti doa yang terlambat” adalah …",
+          "options": [
+            "Papan nama hutan dipasang sebelum hutan ditanam.",
+            "Hutan sudah lenyap dan hanya tersisa namanya, seperti penyesalan yang datang terlambat.",
+            "Masyarakat berdoa di depan papan nama hutan.",
+            "Papan nama hutan perlu diganti dengan yang baru.",
+            "Hutan masih ada, tetapi tersembunyi di balik papan nama."
+          ],
+          "answer": [1],
+          "explanation": "Papan nama tetap berdiri, tetapi hutannya sudah tiada. Ungkapan “doa yang terlambat” menggambarkan penyesalan atau harapan yang datang setelah kerusakan terjadi."
+        },
+        {
+          "body": "Amanat yang dapat diambil dari puisi tersebut adalah …",
+          "options": [
+            "Anak-anak sebaiknya rajin membaca buku pelajaran.",
+            "Kita perlu memasang papan nama di setiap kawasan hutan.",
+            "Hujan sebaiknya ditampung untuk kebutuhan sehari-hari.",
+            "Hutan harus dijaga sebelum terlambat agar generasi mendatang dapat merasakannya.",
+            "Pagi hari adalah waktu terbaik untuk mengamati burung."
+          ],
+          "answer": [3],
+          "explanation": "Puisi menyesali hutan yang hilang dan generasi mendatang yang hanya mengenalnya lewat gambar. Pesan tersiratnya: lestarikan hutan selagi masih ada."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Pengumuman Lomba</b></p><p>(1) Dalam rangka memperingati hari ulang tahun sekolah, OSIS akan mengadakan lomba karya tulis ilmiah. (2) Lomba ini terbuka bagi seluruh siswa kelas X dan XI. (3) Naskah dikumpulkan paling lambat tanggal 20 Mei 2026 di ruang OSIS. (4) Naskah di ketik rapi dengan huruf Times New Roman ukuran 12. (5) Pemenang lomba akan mendapatkan piagam penghargaan dan uang pembinaan.</p>",
+      "questions": [
+        {
+          "body": "Kalimat yang mengandung kesalahan penulisan kata adalah kalimat …",
+          "options": ["(1)", "(2)", "(3)", "(4)", "(5)"],
+          "answer": [3],
+          "explanation": "Pada kalimat (4), “di ketik” seharusnya ditulis serangkai menjadi “diketik” karena di- merupakan awalan pembentuk kata kerja pasif. Pada kalimat (3), “di ruang OSIS” sudah benar ditulis terpisah karena di merupakan kata depan yang menunjukkan tempat."
+        },
+        {
+          "body": "Kata yang ditulis sesuai dengan kaidah baku adalah …",
+          "options": ["analisa", "praktek", "kualitas", "nasehat", "resiko"],
+          "answer": [2],
+          "explanation": "Bentuk baku menurut KBBI: kualitas, analisis, praktik, nasihat, dan risiko. Hanya “kualitas” yang sudah baku di antara pilihan tersebut."
+        },
+        {
+          "body": "Manakah kalimat yang menggunakan <b>di</b> dengan tepat?",
+          "options": [
+            "Naskah dikumpulkan di ruang OSIS.",
+            "Naskah di ketik rapi oleh peserta.",
+            "Lomba akan diadakan di aula sekolah.",
+            "Pengumuman pemenang dipasang dimading.",
+            "Hasil lomba di umumkan pekan depan."
+          ],
+          "answer": [0, 2],
+          "explanation": "Kata depan di (menunjukkan tempat) ditulis terpisah: “di ruang OSIS”, “di aula sekolah”. Awalan di- (kata kerja pasif) ditulis serangkai: “diketik”, “diumumkan”. “dimading” keliru karena mading adalah tempat, sehingga seharusnya “di mading”."
+        },
+        {
+          "body": "Kalimat yang paling tepat ditambahkan sebagai penutup pengumuman tersebut adalah …",
+          "options": [
+            "Informasi lebih lanjut dapat ditanyakan kepada panitia di ruang OSIS.",
+            "Karya tulis ilmiah merupakan tulisan yang disusun berdasarkan penelitian.",
+            "Sekolah kami didirikan pada tahun 1985.",
+            "Times New Roman adalah jenis huruf yang populer.",
+            "Lomba karya tulis ilmiah sangat bermanfaat bagi siswa."
+          ],
+          "answer": [0],
+          "explanation": "Penutup pengumuman lazim berisi petunjuk tempat memperoleh informasi tambahan. Pilihan lain tidak berkaitan dengan fungsi pengumuman atau hanya berupa pendapat dan pengetahuan umum."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Bayar Nanti, Pusing Kemudian?</b></p><p>(1) Fitur “beli sekarang, bayar nanti” kini dapat diaktifkan hanya dengan beberapa sentuhan di layar ponsel. Kemudahan ini menarik bagi remaja yang baru mengenal belanja daring.</p><p>(2) Masalahnya, banyak pengguna muda tidak menghitung biaya sebenarnya. Cicilan kecil per bulan terasa ringan, padahal setelah ditambah biaya layanan dan denda keterlambatan, total yang dibayar dapat jauh melampaui harga barang.</p><p>(3) Tunggakan juga tercatat dalam riwayat kredit. Catatan buruk itu dapat menyulitkan seseorang ketika kelak mengajukan kredit rumah, bahkan ketika melamar pekerjaan di lembaga tertentu.</p><p>(4) Melarang remaja mengakses layanan keuangan digital bukan solusi, karena cepat atau lambat mereka akan menggunakannya. Sekolah perlu menjadikan literasi keuangan bagian dari pembelajaran: menghitung bunga, membandingkan biaya, dan membedakan kebutuhan dari keinginan.</p>",
+      "questions": [
+        {
+          "body": "Masalah utama yang diangkat penulis dalam paragraf (2) adalah …",
+          "options": [
+            "harga barang di toko daring terlalu mahal",
+            "remaja tidak memiliki ponsel pintar",
+            "fitur bayar nanti sulit diaktifkan",
+            "toko daring tidak mencantumkan harga",
+            "banyak pengguna muda tidak menghitung total biaya yang harus dibayar"
+          ],
+          "answer": [4],
+          "explanation": "Paragraf (2) dibuka dengan “Masalahnya, banyak pengguna muda tidak menghitung biaya sebenarnya,” lalu menjelaskan bahwa biaya layanan dan denda membuat total pembayaran jauh lebih besar."
+        },
+        {
+          "body": "Menurut teks, apa saja akibat penggunaan fitur bayar nanti tanpa perhitungan?",
+          "options": [
+            "Total pembayaran dapat jauh melebihi harga barang.",
+            "Riwayat kredit yang buruk dapat menyulitkan pengajuan kredit rumah.",
+            "Pengguna dilarang membeli barang secara daring selamanya.",
+            "Catatan tunggakan dapat menyulitkan lamaran kerja di lembaga tertentu.",
+            "Ponsel pengguna akan diblokir oleh operator."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "Paragraf (2) menyebut total pembayaran melampaui harga barang. Paragraf (3) menyebut dampak riwayat kredit pada kredit rumah dan lamaran kerja. Larangan belanja daring dan pemblokiran ponsel tidak disebut dalam teks."
+        },
+        {
+          "body": "Hubungan paragraf (4) dengan paragraf-paragraf sebelumnya adalah …",
+          "options": [
+            "memberikan contoh tambahan masalah yang telah diuraikan",
+            "menawarkan solusi atas masalah yang diuraikan sebelumnya",
+            "membantah seluruh isi paragraf (2) dan (3)",
+            "mengulang masalah dengan kalimat yang berbeda",
+            "menjelaskan sejarah munculnya fitur bayar nanti"
+          ],
+          "answer": [1],
+          "explanation": "Paragraf (1)–(3) menguraikan daya tarik dan risiko fitur bayar nanti. Paragraf (4) menolak solusi larangan lalu mengusulkan literasi keuangan di sekolah, sehingga hubungannya adalah masalah–solusi."
+        },
+        {
+          "body": "Sikap penulis terhadap gagasan melarang remaja menggunakan layanan keuangan digital adalah …",
+          "options": [
+            "mendukung sepenuhnya karena remaja belum dewasa",
+            "netral karena tidak membahas larangan",
+            "tidak setuju karena remaja pada akhirnya akan menggunakannya, sehingga yang diperlukan adalah edukasi",
+            "setuju asalkan larangan hanya berlaku di sekolah",
+            "ragu-ragu karena larangan sulit diterapkan"
+          ],
+          "answer": [2],
+          "explanation": "Penulis menegaskan “Melarang remaja … bukan solusi, karena cepat atau lambat mereka akan menggunakannya,” lalu mengusulkan pembelajaran literasi keuangan."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Ulasan Film: <i>Layar Terakhir</i></b></p><p>Film <i>Layar Terakhir</i> mengisahkan Pak Darsa, pemilik bioskop tua di sebuah kota kecil, yang berjuang mempertahankan usahanya di tengah maraknya layanan film daring. Sutradara berhasil membangun suasana nostalgia lewat tata cahaya yang hangat dan iringan musik keroncong yang lembut. Akting pemeran utama sangat meyakinkan; tatapan matanya mampu menyampaikan kesedihan tanpa banyak dialog.</p><p>Sayangnya, paruh kedua film terasa terburu-buru. Konflik dengan pengembang yang ingin membeli gedung bioskop diselesaikan dalam satu adegan singkat sehingga emosi penonton belum sempat terbangun. Meskipun demikian, film ini layak ditonton, terutama oleh penonton yang merindukan kisah sederhana tentang mempertahankan kenangan.</p>",
+      "questions": [
+        {
+          "body": "Kelemahan film menurut penulis ulasan adalah …",
+          "options": [
+            "tata cahaya film terlalu gelap",
+            "akting pemeran utama kurang meyakinkan",
+            "musik pengiring tidak sesuai suasana",
+            "film terlalu panjang dan membosankan",
+            "penyelesaian konflik dengan pengembang terasa terburu-buru"
+          ],
+          "answer": [4],
+          "explanation": "Penulis menyebut paruh kedua terburu-buru: konflik dengan pengembang diselesaikan dalam satu adegan singkat. Tata cahaya, musik, dan akting justru dipuji."
+        },
+        {
+          "body": "Kalimat dalam ulasan yang merupakan penilaian terhadap <b>keunggulan</b> film adalah …",
+          "options": [
+            "Akting pemeran utama sangat meyakinkan.",
+            "Film ini mengisahkan Pak Darsa, pemilik bioskop tua.",
+            "Bioskop itu berada di sebuah kota kecil.",
+            "Pengembang ingin membeli gedung bioskop.",
+            "Layanan film daring sedang marak."
+          ],
+          "answer": [0],
+          "explanation": "Kalimat itu mengandung penilaian positif (“sangat meyakinkan”). Pilihan lain hanya menyampaikan informasi tentang isi cerita (sinopsis), bukan evaluasi."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>sesuai</b> dengan ulasan tersebut?",
+          "options": [
+            "Cerita film berlatar sebuah kota kecil.",
+            "Film diiringi musik keroncong.",
+            "Konflik dengan pengembang digarap panjang dan mendalam.",
+            "Penulis ulasan tidak menyarankan film ini untuk ditonton."
+          ],
+          "answer": [0, 1],
+          "explanation": "Latar kota kecil dan iringan musik keroncong disebut di paragraf pertama. Konflik dengan pengembang justru diselesaikan singkat, dan penulis menyatakan film ini “layak ditonton”."
+        }
+      ]
+    }
+  ]
+}

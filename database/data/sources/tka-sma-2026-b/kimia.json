@@ -1,0 +1,193 @@
+{
+  "subject": "kimia",
+  "duration_minutes": 60,
+  "groups": [
+    {
+      "stimulus": "<p>Data yang dapat digunakan: Ar H = 1, C = 12, N = 14, O = 16, Ca = 40; R = 0,082 L·atm/mol·K.</p>",
+      "questions": [
+        {
+          "body": "Manakah pernyataan yang <b>benar</b> tentang sifat keperiodikan unsur?",
+          "options": [
+            "Jari-jari atom Na lebih besar daripada jari-jari atom Cl.",
+            "Energi ionisasi pertama Na lebih besar daripada Cl.",
+            "Fluorin memiliki keelektronegatifan terbesar di golongan VIIA.",
+            "Dalam satu golongan, jari-jari atom makin besar dari atas ke bawah."
+          ],
+          "answer": [0, 2, 3],
+          "explanation": "Dalam satu periode (Na → Cl), muatan inti bertambah sehingga jari-jari mengecil dan energi ionisasi naik; jadi energi ionisasi Cl lebih besar. F di puncak golongan VIIA paling elektronegatif. Dari atas ke bawah jumlah kulit bertambah sehingga jari-jari membesar."
+        },
+        {
+          "body": "Unsur X bernomor atom 12 bereaksi dengan unsur Y bernomor atom 17. Jenis ikatan dan rumus senyawa yang terbentuk adalah …",
+          "options": ["ion, XY₂", "kovalen, XY₂", "ion, X₂Y", "kovalen, XY", "logam, XY"],
+          "answer": [0],
+          "explanation": "X (2 8 2) cenderung melepas 2 elektron menjadi X²⁺; Y (2 8 7) menerima 1 elektron menjadi Y⁻. Ikatan antara logam dan nonlogam melalui serah-terima elektron adalah ikatan ion, dengan rumus XY₂ (seperti MgCl₂)."
+        },
+        {
+          "body": "Molekul NH₃ berbentuk piramida trigonal, sedangkan BF₃ berbentuk segitiga datar, padahal keduanya memiliki tiga atom yang terikat pada atom pusat. Penyebab perbedaan tersebut adalah …",
+          "options": [
+            "atom N lebih besar daripada atom B",
+            "ikatan N–H lebih panjang daripada ikatan B–F",
+            "BF₃ merupakan senyawa ion",
+            "atom pusat N memiliki satu pasangan elektron bebas, sedangkan B tidak memilikinya",
+            "NH₃ memiliki ikatan rangkap"
+          ],
+          "answer": [3],
+          "explanation": "Menurut teori VSEPR, NH₃ bertipe AX₃E: pasangan elektron bebas menolak pasangan ikatan sehingga bentuknya piramida trigonal. BF₃ bertipe AX₃ tanpa pasangan bebas sehingga ketiga ikatan tersebar datar dengan sudut 120°."
+        },
+        {
+          "body": "<p>Sebanyak 10 g CaCO₃ dipanaskan sehingga terurai menurut reaksi CaCO₃(s) → CaO(s) + CO₂(g). Ternyata diperoleh 4,2 g CaO.</p><p>Persentase hasil (rendemen) reaksi tersebut adalah …</p>",
+          "options": ["42%", "56%", "75%", "80%", "133%"],
+          "answer": [2],
+          "explanation": "mol CaCO₃ = 10/100 = 0,1 mol → CaO teoretis 0,1 × 56 = 5,6 g. Rendemen = 4,2/5,6 × 100% = 75%."
+        },
+        {
+          "body": "<p>Sebanyak 2 L gas propana (C₃H₈) dibakar sempurna: C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(g). Semua gas diukur pada suhu dan tekanan yang sama.</p><p>Volume gas oksigen yang diperlukan adalah …</p>",
+          "options": ["2 L", "5 L", "6 L", "10 L", "12 L"],
+          "answer": [3],
+          "explanation": "Hukum Gay-Lussac/Avogadro: pada P dan T sama, perbandingan volume gas = perbandingan koefisien. V O₂ = 5/1 × 2 L = 10 L (dihasilkan 6 L CO₂)."
+        },
+        {
+          "body": "Sebanyak 12 g urea, CO(NH₂)₂ (Mr = 60), dilarutkan dalam 90 g air (Mr = 18). Fraksi mol urea dalam larutan tersebut adalah …",
+          "options": ["1/26", "1/25", "2/9", "1/5", "25/26"],
+          "answer": [0],
+          "explanation": "mol urea = 12/60 = 0,2 mol; mol air = 90/18 = 5 mol. X<sub>urea</sub> = 0,2/(0,2 + 5) = 0,2/5,2 = 1/26. Nilai 1/25 keliru karena hanya membagi dengan mol air."
+        },
+        {
+          "body": "<p>Perhatikan reaksi berikut: HCO₃⁻(aq) + H₂O(l) ⇌ H₂CO₃(aq) + OH⁻(aq).</p><p>Menurut teori Brønsted-Lowry, spesi yang bertindak sebagai asam pada reaksi ke kanan adalah …</p>",
+          "options": ["HCO₃⁻", "H₂O", "H₂CO₃", "OH⁻", "tidak ada"],
+          "answer": [1],
+          "explanation": "H₂O memberikan proton (H⁺) kepada HCO₃⁻ dan berubah menjadi OH⁻, sehingga H₂O adalah asam dan OH⁻ basa konjugasinya. HCO₃⁻ menerima proton (basa) menjadi H₂CO₃ (asam konjugasi)."
+        },
+        {
+          "body": "Sebanyak 50 mL larutan HCl 0,2 M dicampur dengan 50 mL larutan NaOH 0,1 M. pH larutan yang terbentuk adalah …",
+          "options": ["1", "1 − log 5", "2 − log 5", "2", "7"],
+          "answer": [2],
+          "explanation": "mol HCl = 10 mmol, NaOH = 5 mmol. Sisa HCl 5 mmol dalam 100 mL → [H⁺] = 0,05 M = 5 × 10<sup>−2</sup> M. pH = 2 − log 5 ≈ 1,3."
+        },
+        {
+          "body": "Hasil kali kelarutan Mg(OH)₂ pada suhu tertentu adalah 4 × 10<sup>−12</sup>. Kelarutan Mg(OH)₂ dalam air pada suhu tersebut adalah …",
+          "options": ["10<sup>−6</sup> M", "2 × 10<sup>−6</sup> M", "10<sup>−4</sup> M", "2 × 10<sup>−4</sup> M", "10<sup>−3</sup> M"],
+          "answer": [2],
+          "explanation": "Mg(OH)₂ ⇌ Mg²⁺ + 2OH⁻ dengan [Mg²⁺] = s dan [OH⁻] = 2s. Ksp = s(2s)² = 4s³ = 4 × 10<sup>−12</sup> → s³ = 10<sup>−12</sup> → s = 10<sup>−4</sup> M."
+        },
+        {
+          "body": "Perak klorida (AgCl) paling sukar larut di dalam …",
+          "options": ["air murni", "larutan NaNO₃ 0,1 M", "larutan NaCl 0,01 M", "larutan NaCl 0,1 M", "larutan AgNO₃ 0,05 M"],
+          "answer": [3],
+          "explanation": "Efek ion senama: ion Ag⁺ atau Cl⁻ yang sudah ada menggeser kesetimbangan AgCl ⇌ Ag⁺ + Cl⁻ ke kiri. Konsentrasi ion senama terbesar adalah Cl⁻ 0,1 M (dari NaCl 0,1 M), sehingga kelarutan AgCl paling kecil di sana. NaNO₃ tidak mengandung ion senama."
+        },
+        {
+          "body": "Larutan CH₃COOH dititrasi dengan larutan NaOH. Manakah pernyataan yang <b>benar</b> tentang titrasi tersebut?",
+          "options": [
+            "pH pada titik ekuivalen lebih besar dari 7.",
+            "pH pada titik ekuivalen tepat sama dengan 7.",
+            "Fenolftalein merupakan indikator yang sesuai.",
+            "Sebelum titik ekuivalen tercapai, larutan dalam labu bersifat penyangga."
+          ],
+          "answer": [0, 2, 3],
+          "explanation": "Pada titik ekuivalen terbentuk CH₃COONa yang terhidrolisis basa, sehingga pH > 7 (bukan 7). Fenolftalein (trayek 8,2–10) cocok untuk rentang itu. Sebelum ekuivalen terdapat campuran CH₃COOH sisa dan CH₃COO⁻, yaitu larutan penyangga."
+        },
+        {
+          "body": "<p>Kalor pembakaran gas metana (CH₄) adalah 890 kJ/mol. Gas metana akan digunakan untuk memanaskan 10 kg air dari 25 °C menjadi 75 °C (kalor jenis air 4,2 J/g°C). Semua kalor dianggap diserap air.</p><p>Massa metana minimum yang harus dibakar mendekati …</p>",
+          "options": ["2,36 g", "9,4 g", "18,9 g", "23,6 g", "37,8 g"],
+          "answer": [4],
+          "explanation": "Q = m c ΔT = 10.000 · 4,2 · 50 = 2,1 × 10<sup>6</sup> J = 2.100 kJ. mol CH₄ = 2.100/890 ≈ 2,36 mol. Massa = 2,36 × 16 ≈ 37,8 g. (2,36 adalah jumlah mol, bukan massa.)"
+        },
+        {
+          "body": "Setiap kenaikan suhu 10 °C, laju suatu reaksi menjadi dua kali lipat. Pada suhu 20 °C reaksi berlangsung selama 64 sekon. Pada suhu 50 °C, reaksi tersebut berlangsung selama …",
+          "options": ["4 s", "8 s", "16 s", "21,3 s", "32 s"],
+          "answer": [1],
+          "explanation": "Kenaikan 30 °C = 3 kali kenaikan 10 °C → laju naik 2³ = 8 kali. Waktu berbanding terbalik dengan laju: 64/8 = 8 s."
+        },
+        {
+          "body": "<p>Pada kesetimbangan N₂O₄(g) ⇌ 2NO₂(g), tekanan parsial NO₂ adalah 0,4 atm dan tekanan parsial N₂O₄ adalah 0,2 atm.</p><p>Nilai K<sub>p</sub> kesetimbangan tersebut adalah …</p>",
+          "options": ["0,16", "0,8", "1,25", "2,0", "0,4"],
+          "answer": [1],
+          "explanation": "K<sub>p</sub> = (P<sub>NO₂</sub>)²/P<sub>N₂O₄</sub> = (0,4)²/0,2 = 0,16/0,2 = 0,8. Koefisien 2 pada NO₂ menjadi pangkat."
+        },
+        {
+          "body": "Tekanan osmotik larutan NaCl 0,1 M pada suhu 27 °C (dianggap terionisasi sempurna) adalah …",
+          "options": ["0,49 atm", "2,46 atm", "4,92 atm", "9,84 atm", "24,6 atm"],
+          "answer": [2],
+          "explanation": "π = i M R T = 2 · 0,1 · 0,082 · 300 = 4,92 atm. NaCl → Na⁺ + Cl⁻ sehingga i = 2. Nilai 2,46 atm lupa memperhitungkan faktor van’t Hoff."
+        },
+        {
+          "body": "<p>Reaksi redoks dalam suasana asam: Cr₂O₇²⁻ + Fe²⁺ + H⁺ → Cr³⁺ + Fe³⁺ + H₂O.</p><p>Setelah disetarakan dengan koefisien bilangan bulat terkecil, koefisien H⁺ adalah …</p>",
+          "options": ["7", "8", "12", "14", "16"],
+          "answer": [3],
+          "explanation": "Cr: +6 → +3 (menerima 3e⁻ per Cr, 6e⁻ per Cr₂O₇²⁻); Fe: +2 → +3 (melepas 1e⁻). Setara: Cr₂O₇²⁻ + 6Fe²⁺ + 14H⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O. Cek muatan: kiri −2 + 12 + 14 = +24; kanan 6 + 18 = +24 ✓."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>benar</b> tentang korosi besi dan pencegahannya?",
+          "options": [
+            "Perkaratan besi memerlukan oksigen dan air.",
+            "Pelapisan besi dengan zink (galvanisasi) melindungi besi karena zink lebih mudah teroksidasi.",
+            "Menghubungkan besi dengan logam tembaga dapat mencegah korosi besi.",
+            "Logam magnesium dapat digunakan sebagai anode korban untuk melindungi pipa besi."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "Karat (Fe₂O₃·xH₂O) terbentuk dengan O₂ dan air. Zn dan Mg memiliki E° lebih negatif daripada Fe sehingga lebih dulu teroksidasi dan melindungi besi (perlindungan katodik/anode korban). Tembaga justru lebih sukar teroksidasi daripada besi, sehingga mempercepat korosi besi."
+        },
+        {
+          "body": "Larutan NaCl pekat dielektrolisis dengan elektrode karbon. Zat yang dihasilkan di katode dan di anode berturut-turut adalah …",
+          "options": ["katode: Na, anode: Cl₂", "katode: H₂, anode: Cl₂", "katode: H₂, anode: O₂", "katode: Na, anode: O₂", "katode: Cl₂, anode: H₂"],
+          "answer": [1],
+          "explanation": "Di katode, air lebih mudah tereduksi daripada Na⁺ (logam golongan IA): 2H₂O + 2e⁻ → H₂ + 2OH⁻. Di anode, pada larutan Cl⁻ pekat terjadi oksidasi 2Cl⁻ → Cl₂ + 2e⁻. Logam Na hanya diperoleh dari elektrolisis lelehan NaCl."
+        },
+        {
+          "body": "Dua senyawa memiliki rumus molekul yang sama, yaitu C₂H₆O. Senyawa P bereaksi dengan logam natrium menghasilkan gas hidrogen, sedangkan senyawa Q tidak bereaksi. Senyawa P dan Q berturut-turut adalah …",
+          "options": ["dimetil eter dan etanol", "etanal dan etanol", "asam etanoat dan dimetil eter", "etanol dan etanal", "etanol dan dimetil eter"],
+          "answer": [4],
+          "explanation": "C₂H₆O memiliki dua isomer fungsi: etanol (C₂H₅OH, alkohol) dan dimetil eter (CH₃OCH₃). Gugus –OH alkohol bereaksi dengan Na menghasilkan H₂, sedangkan eter tidak. Etanal (C₂H₄O) dan asam etanoat (C₂H₄O₂) rumus molekulnya berbeda."
+        },
+        {
+          "body": "Reaksi CH₂=CH₂ + HBr → CH₃–CH₂Br termasuk reaksi …",
+          "options": ["substitusi", "adisi", "eliminasi", "oksidasi", "esterifikasi"],
+          "answer": [1],
+          "explanation": "Ikatan rangkap C=C terbuka dan atom H serta Br ditambahkan pada kedua atom C, sehingga reaksinya adisi. Eliminasi adalah kebalikannya (membentuk ikatan rangkap)."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>benar</b> tentang polimer?",
+          "options": [
+            "Protein merupakan polimer adisi.",
+            "Polietilena terbentuk melalui polimerisasi adisi monomer etena.",
+            "Nilon merupakan polimer kondensasi.",
+            "Monomer PVC adalah vinil klorida."
+          ],
+          "answer": [1, 2, 3],
+          "explanation": "Polietilena dan PVC terbentuk melalui adisi monomer berikatan rangkap (etena; vinil klorida). Nilon dan protein terbentuk melalui kondensasi yang melepaskan molekul kecil seperti H₂O, sehingga protein bukan polimer adisi."
+        },
+        {
+          "body": "Sebanyak 100 mL larutan H₂SO₄ 0,1 M tepat dinetralkan oleh larutan NaOH 0,2 M. Volume larutan NaOH yang diperlukan adalah …",
+          "options": ["25 mL", "50 mL", "100 mL", "200 mL", "400 mL"],
+          "answer": [2],
+          "explanation": "H₂SO₄ diprotik: mol H⁺ = 2 × 0,1 × 0,1 = 0,02 mol. NaOH yang diperlukan 0,02 mol → V = 0,02/0,2 = 0,1 L = 100 mL. Jawaban 50 mL lupa bahwa H₂SO₄ melepaskan 2 ion H⁺."
+        },
+        {
+          "body": "Unsur brom memiliki nomor atom 35. Letak unsur brom dalam sistem periodik adalah …",
+          "options": ["periode 3, golongan VIIA", "periode 4, golongan VA", "periode 4, golongan VIIB", "periode 5, golongan VIIA", "periode 4, golongan VIIA"],
+          "answer": [4],
+          "explanation": "₃₅Br: [Ar] 3d¹⁰ 4s² 4p⁵. Kulit terluar n = 4 → periode 4. Elektron valensi 4s² 4p⁵ = 7 dan elektron terakhir di subkulit p → golongan VIIA."
+        },
+        {
+          "body": "Sebuah industri farmasi mengganti proses lama yang memakai pelarut beracun dan menghasilkan banyak limbah dengan proses baru berkatalis enzim dalam pelarut air. Prinsip kimia hijau yang paling tecermin dari perubahan tersebut adalah …",
+          "options": [
+            "mencegah limbah dan menggunakan pelarut serta katalis yang lebih aman",
+            "meningkatkan suhu reaksi setinggi mungkin",
+            "menggunakan bahan baku sebanyak mungkin",
+            "mengutamakan reaksi yang menghasilkan produk samping",
+            "memperbesar volume pelarut organik"
+          ],
+          "answer": [0],
+          "explanation": "Kimia hijau mengutamakan pencegahan limbah, penggunaan pelarut aman (air), dan katalis (enzim) yang selektif sehingga produk samping dan energi berkurang. Pilihan lain justru bertentangan dengan prinsip tersebut."
+        },
+        {
+          "body": "Laju reaksi 2NO(g) + 2H₂(g) → N₂(g) + 2H₂O(g) memenuhi persamaan v = k[NO]²[H₂]. Jika laju dinyatakan dalam M/s, satuan tetapan laju k adalah …",
+          "options": ["M<sup>−2</sup> s<sup>−1</sup>", "M<sup>−1</sup> s<sup>−1</sup>", "M s<sup>−1</sup>", "s<sup>−1</sup>", "M² s<sup>−1</sup>"],
+          "answer": [0],
+          "explanation": "Orde total 3. k = v/([NO]²[H₂]) → (M s<sup>−1</sup>)/M³ = M<sup>−2</sup> s<sup>−1</sup>. Secara umum, satuan k untuk orde n adalah M<sup>1−n</sup> s<sup>−1</sup>."
+        }
+      ]
+    }
+  ]
+}

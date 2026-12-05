@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Panduan Superadmin – Tryout TKA</title>
+<style>
+  @page { size: A4; margin: 16mm 16mm 18mm; }
+  :root { --blue:#2a8ac9; --navy:#0a3459; --ink:#0f172a; --muted:#5b6678; --line:#dbe3ec; --soft:#f2f7fc; --amber:#b45309; --amberbg:#fff7e6; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color: var(--ink); font-size: 10.2pt; line-height: 1.5; margin: 0; }
+  h1 { font-size: 26pt; line-height: 1.15; margin: 0; color: var(--navy); letter-spacing: -0.5px; }
+  h2 { font-size: 15pt; color: var(--navy); margin: 0 0 8px; padding-top: 4px; border-bottom: 2px solid var(--blue); padding-bottom: 4px; }
+  h3 { font-size: 11pt; margin: 14px 0 4px; color: var(--ink); }
+  p { margin: 4px 0 6px; }
+  ul, ol { margin: 4px 0 8px; padding-left: 18px; }
+  li { margin: 2px 0; }
+  code, .mono { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 9pt; background: var(--soft); padding: 1px 4px; border-radius: 4px; }
+  section { break-before: auto; margin-top: 16px; }
+  .cover { break-after: page; }
+  h2, h3 { break-after: avoid; }
+  .flow, .note, .warn { break-inside: avoid; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 9.4pt; }
+  th, td { border: 1px solid var(--line); padding: 5px 7px; text-align: left; vertical-align: top; }
+  th { background: var(--soft); font-weight: 600; }
+  tr { break-inside: avoid; }
+  thead { display: table-header-group; }
+  table { break-inside: auto; }
+  h2 + table, h3 + table, p + table { break-before: avoid; }
+  .cover { height: 255mm; display: flex; flex-direction: column; justify-content: space-between; }
+  .eyebrow { font-size: 9pt; letter-spacing: 3px; text-transform: uppercase; color: var(--blue); font-weight: 700; }
+  .lead { font-size: 12pt; color: var(--muted); max-width: 150mm; margin-top: 10px; }
+  .roles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+  .role { border: 1px solid var(--line); border-radius: 10px; padding: 10px; background: #fff; }
+  .role b { display: block; color: var(--navy); margin-bottom: 2px; }
+  .flow { display: flex; align-items: stretch; gap: 0; margin: 10px 0 12px; }
+  .step { flex: 1; border: 1px solid var(--line); background: var(--soft); border-radius: 8px; padding: 7px 8px; font-size: 8.8pt; line-height: 1.35; }
+  .step > b:first-of-type { display: block; color: var(--navy); font-size: 9.2pt; }
+  .step .n { display: inline-block; background: var(--blue); color: #fff; border-radius: 50%; width: 16px; height: 16px; text-align: center; font-size: 8pt; line-height: 16px; margin-bottom: 3px; }
+  .arrow { width: 14px; display: flex; align-items: center; justify-content: center; color: var(--blue); font-weight: 700; font-size: 13pt; }
+  .note { border-left: 3px solid var(--blue); background: var(--soft); padding: 6px 10px; margin: 8px 0; border-radius: 0 6px 6px 0; }
+  .warn { border-left: 3px solid #d97706; background: var(--amberbg); padding: 6px 10px; margin: 8px 0; border-radius: 0 6px 6px 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .box { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; break-inside: avoid; }
+  .box h3 { margin-top: 0; }
+  .toc { columns: 2; column-gap: 12mm; padding-left: 0; list-style: none; margin-top: 10px; }
+  .toc li { padding: 3px 0; border-bottom: 1px dotted var(--line); }
+  .muted { color: var(--muted); }
+  .path { color: var(--muted); font-size: 9pt; }
+  .tag { display: inline-block; font-size: 8pt; font-weight: 600; padding: 0 6px; border-radius: 4px; background: var(--soft); color: var(--navy); border: 1px solid var(--line); }
+</style>
+</head>
+<body>
+
+<!-- ================= COVER ================= -->
+<div class="cover">
+  <div>
+    <p class="eyebrow">Panduan Superadmin</p>
+    <h1>Aplikasi Tryout TKA<br>tka.lanasa.web.id</h1>
+    <p class="lead">Ringkasan seluruh fitur dan alur kerja aplikasi: dari menyiapkan soal, membuat event sekolah, hari ujian, sampai membaca hasil.</p>
+
+    <h3 style="margin-top:22px">Tiga peran pengguna</h3>
+    <div class="roles">
+      <div class="role"><b>Superadmin</b>Mengelola bank soal, sekolah, event, token, nomor peserta, dan melihat semua hasil.</div>
+      <div class="role"><b>Operator sekolah</b>Melihat event sekolahnya, mencetak kartu peserta, memantau dan mengunduh hasil siswa.</div>
+      <div class="role"><b>Siswa (peserta)</b>Tanpa akun. Masuk dengan nama + nomor peserta, lalu token dari pengawas.</div>
+    </div>
+
+    <h3 style="margin-top:18px">Alur besar</h3>
+    <div class="flow">
+      <div class="step"><span class="n">1</span><b>Bank Soal</b>Buat paket, isi soal, tandai siap dipakai.</div>
+      <div class="arrow">›</div>
+      <div class="step"><span class="n">2</span><b>Sekolah</b>Tambah sekolah + akun operator.</div>
+      <div class="arrow">›</div>
+      <div class="step"><span class="n">3</span><b>Event</b>Pilih paket, jadwal, kuota. Token &amp; nomor peserta dibuat otomatis.</div>
+      <div class="arrow">›</div>
+      <div class="step"><span class="n">4</span><b>Hari ujian</b>Bagikan kartu, siswa masuk, pengawas bacakan token.</div>
+      <div class="arrow">›</div>
+      <div class="step"><span class="n">5</span><b>Hasil</b>Ranking, nilai per mapel, ekspor CSV.</div>
+    </div>
+
+    <h3>Isi panduan</h3>
+    <ol class="toc">
+      <li>1. Masuk &amp; akun</li>
+      <li>2. Bank Soal (paket, mapel, soal)</li>
+      <li>3. Impor &amp; ekspor paket</li>
+      <li>4. Sekolah &amp; operator</li>
+      <li>5. Event, token &amp; nomor peserta</li>
+      <li>6. Hasil &amp; ranking</li>
+      <li>7. Alur siswa</li>
+      <li>8. Panel operator sekolah</li>
+      <li>9. Penilaian &amp; proses otomatis</li>
+      <li>10. SOP hari ujian</li>
+      <li>11. Aturan kunci (apa yang tidak bisa diubah)</li>
+      <li>12. Masalah umum</li>
+    </ol>
+  </div>
+  <p class="muted" style="font-size:8.5pt">Versi November 2026 · Alamat siswa: <b>tka.lanasa.web.id/peserta</b> · Alamat admin &amp; operator: <b>tka.lanasa.web.id/login</b></p>
+</div>
+
+<!-- ================= 1 ================= -->
+<section>
+  <h2>1. Masuk &amp; akun</h2>
+  <table>
+    <thead><tr><th style="width:24%">Siapa</th><th style="width:30%">Masuk di</th><th>Keterangan</th></tr></thead>
+    <tr><td>Superadmin</td><td><code>/login</code> (email + password)</td><td>Langsung ke halaman <b>Sekolah</b>. Menu kiri: <b>Sekolah</b> dan <b>Bank Soal</b>.</td></tr>
+    <tr><td>Operator sekolah</td><td><code>/login</code> (email + password)</td><td>Langsung ke <b>Dashboard Sekolah</b>. Akun dibuat oleh superadmin.</td></tr>
+    <tr><td>Siswa</td><td><code>/peserta</code></td><td>Tidak punya akun dan tidak bisa login di <code>/login</code>. Tidak ada pendaftaran mandiri.</td></tr>
+  </table>
+  <ul>
+    <li><b>Ganti nama / email / password sendiri:</b> klik nama di kiri bawah › <b>Profil</b>.</li>
+    <li><b>Operator lupa password:</b> superadmin membuka Sekolah › pilih sekolah › <b>Pengaturan</b> › reset password. Password baru tampil <b>sekali</b>, catat lalu berikan ke operator.</li>
+    <li><b>Superadmin lupa password:</b> fitur "Lupa password" tidak mengirim email. Password harus diatur ulang dari server oleh pengelola server.</li>
+  </ul>
+  <div class="note">Akun siswa model lama (email + password) sudah tidak dipakai. Jika dicoba login, sistem menolak dan mengarahkan ke halaman Masuk Ujian.</div>
+
+  <!-- ================= 2 ================= -->
+  <section class="keep">
+  <h2>2. Bank Soal</h2>
+  <p>Bank Soal berisi <b>paket tryout</b>. Satu paket = kumpulan mapel, masing-masing dengan durasi dan soal. Paket dipakai oleh event.</p>
+
+  <h3>2.1 Membuat paket</h3>
+  <ol>
+    <li>Menu <b>Bank Soal</b> › <b>Paket baru</b>. Isi judul, deskripsi (opsional), dan <b>jumlah mapel pilihan</b> yang wajib dipilih siswa (SMA biasanya 2; SD/SMP isi 0).</li>
+    <li>Tiga mapel wajib otomatis ditambahkan: <b>Bahasa Indonesia, Matematika, Bahasa Inggris</b> (durasi awal 30 menit, bisa diubah).</li>
+    <li>Paket baru berstatus <b>draf</b>. Belum bisa dipilih saat membuat event.</li>
+  </ol>
+
+  <h3>2.2 Mengatur mapel (halaman edit paket)</h3>
+  <ul>
+    <li><b>Tambah mapel pilihan</b> dari daftar (kelompok MIPA, IPS, Bahasa) beserta durasinya.</li>
+    <li>Ubah <b>durasi</b> (1–600 menit), ubah <b>urutan</b> (naik/turun), atau hapus mapel.</li>
+    <li>Siswa mengerjakan mapel <b>berurutan</b>: semua mapel wajib dulu, lalu mapel pilihan yang ia pilih.</li>
+  </ul>
+
+  <h3>2.3 Mengisi soal</h3>
+  <table>
+    <thead><tr><th style="width:24%">Isian</th><th>Penjelasan</th></tr></thead>
+    <tr><td>Tipe</td><td><b>Pilihan Ganda</b>: tepat 1 jawaban benar. <b>PG Kompleks</b>: boleh lebih dari 1 jawaban benar (minimal 1).</td></tr>
+    <tr><td>Stimulus</td><td>Opsional. Bacaan/teks/gambar pendukung yang tampil di atas pertanyaan.</td></tr>
+    <tr><td>Pertanyaan</td><td>Wajib.</td></tr>
+    <tr><td>Opsi jawaban</td><td>2–8 opsi. Centang yang benar.</td></tr>
+    <tr><td>Pembahasan</td><td>Opsional. Tampil ke siswa setelah ujian selesai.</td></tr>
+  </table>
+  <p>Daftar soal per mapel bisa diurutkan (naik/turun), diedit, dan dihapus. Di halaman edit soal ada tombol soal sebelum/berikutnya.</p>
+
+  <h3>2.4 Menandai "siap dipakai"</h3>
+  <p>Centang <b>siap dipakai</b> lalu simpan. Sistem menolak jika:</p>
+  <ul>
+    <li>ada mapel yang belum punya soal, atau</li>
+    <li>jumlah mapel pilihan di paket lebih sedikit dari jumlah yang wajib dipilih siswa.</li>
+  </ul>
+  <p>Hanya paket yang siap dipakai yang muncul saat membuat event. Paket yang sudah dipakai event tidak bisa dikembalikan ke draf.</p>
+  </section>
+</section>
+
+<!-- ================= 3 & 4 ================= -->
+<section>
+  <h2>3. Impor &amp; ekspor paket</h2>
+  <ul>
+    <li><b>Ekspor:</b> di halaman edit paket › <b>Ekspor</b>. Hasilnya file <code>.json</code> berisi paket lengkap (mapel, soal, opsi, kunci, pembahasan). Berguna untuk cadangan atau menyalin paket.</li>
+    <li><b>Impor:</b> Bank Soal › <b>Impor</b> › pilih file JSON (maks 5 MB). Halaman impor menampilkan contoh format dan daftar kode mapel.</li>
+    <li>Jika slug di file sama dengan paket yang sudah ada, paket itu <b>ditimpa</b>. Paket yang sudah dikerjakan peserta ditolak, kecuali opsi <b>timpa</b> dicentang.</li>
+    <li>Isi soal berupa HTML sederhana, misalnya <code>&lt;p&gt;2 + 2 = ...&lt;/p&gt;</code>.</li>
+  </ul>
+  <div class="warn">Opsi timpa pada paket yang sudah dikerjakan <b>menghapus hasil peserta</b> paket itu. Hindari kecuali benar-benar perlu.</div>
+  <div class="note">Cara cepat membuat paket baru: ekspor paket lama, ubah judul dan slug di file, lalu impor.</div>
+
+  <section class="keep">
+  <h2>4. Sekolah &amp; operator</h2>
+  <h3>4.1 Menambah sekolah</h3>
+  <ol>
+    <li>Menu <b>Sekolah</b> › <b>Tambah sekolah</b>. Isi nama sekolah, NPSN (opsional, unik), kota, nama operator, email operator.</li>
+    <li>Sistem membuat akun operator dan menampilkan <b>password sementara satu kali</b> (12 karakter). Salin dan berikan ke operator.</li>
+  </ol>
+  <h3>4.2 Halaman sekolah</h3>
+  <p>Klik sekolah untuk melihat daftar event-nya beserta token, jadwal, kuota, dan jumlah peserta. Dari sini superadmin <b>membuat event baru</b> dan membuka tiap event (tombol pensil: <i>Kelola event &amp; ranking</i>).</p>
+  <h3>4.3 Pengaturan sekolah</h3>
+  <ul>
+    <li>Ubah data sekolah dan data operator.</li>
+    <li><b>Reset password operator</b> (password baru tampil sekali).</li>
+    <li><b>Hapus sekolah</b>: hanya bisa jika belum ada siswa yang mengerjakan event sekolah itu.</li>
+  </ul>
+  </section>
+</section>
+
+<!-- ================= 5 ================= -->
+<section>
+  <h2>5. Event, token &amp; nomor peserta</h2>
+  <p>Event = satu jadwal tryout untuk <b>satu sekolah</b> dengan <b>satu paket</b>. Event dibuat dari halaman sekolah.</p>
+
+  <h3>5.1 Isian event</h3>
+  <table>
+    <thead><tr><th style="width:26%">Isian</th><th>Penjelasan</th></tr></thead>
+    <tr><td>Nama &amp; deskripsi</td><td>Tampil ke siswa di ruang tunggu.</td></tr>
+    <tr><td>Paket soal</td><td>Hanya paket yang sudah "siap dipakai".</td></tr>
+    <tr><td>Mulai &amp; selesai</td><td>Siswa hanya bisa memulai ujian di antara dua waktu ini. Waktu ditampilkan dalam WIB di sisi siswa.</td></tr>
+    <tr><td>Kuota siswa</td><td>Jumlah siswa yang ikut.</td></tr>
+    <tr><td>Cadangan pengawas</td><td>Nomor tambahan untuk pengawas mencoba, atau pengganti kartu yang hilang/rusak.</td></tr>
+    <tr><td>Aktif</td><td>Matikan untuk menutup event sementara.</td></tr>
+  </table>
+
+  <h3>5.2 Yang dibuat otomatis</h3>
+  <div class="grid2">
+    <div class="box">
+      <h3>Token event</h3>
+      <p>Kode 8 karakter, contoh <span class="mono">K7PQ-3MXA</span>. Satu token per event, <b>tetap</b> (tidak bisa diganti). Dibacakan pengawas saat semua siswa siap. Tanpa token, siswa tidak bisa mulai.</p>
+    </div>
+    <div class="box">
+      <h3>Nomor peserta</h3>
+      <p>Kode 6 karakter acak, contoh <span class="mono">3R8-M2B</span>. Jumlahnya = <b>kuota siswa + cadangan pengawas</b>. Satu nomor = satu siswa = satu kali ujian.</p>
+    </div>
+  </div>
+  <p style="margin-top:8px">Saat kapasitas diubah, nomor ikut menyesuaikan: ditambah jika kapasitas naik; jika turun, yang dihapus hanya nomor yang <b>belum pernah dipakai</b>. Kapasitas tidak bisa diturunkan di bawah jumlah nomor yang sudah dipakai masuk.</p>
+
+  <h3>5.3 Status event</h3>
+  <p><span class="tag">Akan datang</span> belum masuk jam mulai (siswa boleh menunggu di ruang tunggu, token belum bisa dipakai) · <span class="tag">Berlangsung</span> · <span class="tag">Berakhir</span> nomor baru tidak bisa masuk · <span class="tag">Nonaktif</span> dimatikan admin.</p>
+
+  <h3>5.4 Halaman Kelola event</h3>
+  <ul>
+    <li>Kiri: form pengaturan event. Kanan: token (bisa disalin), sisa waktu, pemakaian kuota, jumlah nomor diterbitkan dan yang sudah dipakai.</li>
+    <li>Tombol <b>Kartu peserta</b>: halaman siap cetak (A4, 3 kolom). Tiap kartu berisi sekolah, event, nomor peserta, kolom nama, dan alamat masuk. Bisa difilter <i>hanya yang belum dipakai</i>, lalu klik <b>Cetak</b>.</li>
+    <li>Bawah: <b>Hasil &amp; ranking peserta</b> (lihat bagian 6).</li>
+    <li><b>Hapus event</b>: hanya jika belum ada siswa yang mengerjakan. Jika sudah, nonaktifkan saja.</li>
+  </ul>
+</section>
+
+<!-- ================= 6 & 7 ================= -->
+<section>
+  <h2>6. Hasil &amp; ranking</h2>
+  <p>Ada di bagian bawah halaman Kelola event (superadmin) dan halaman event di panel sekolah (operator).</p>
+  <ul>
+    <li><b>Ringkasan:</b> selesai / sudah mulai, rata-rata nilai, nilai tertinggi, jumlah yang masih mengerjakan.</li>
+    <li><b>Rata-rata per mapel</b> dari siswa yang sudah selesai.</li>
+    <li><b>Tabel ranking:</b> nama, nomor peserta, nilai tiap mapel, nilai akhir. Bisa dicari per nama atau nomor.</li>
+    <li>Label <span class="tag" style="background:#fff7e6;color:#b45309">masuk ulang N×</span> berarti nomor itu dipakai masuk lagi (pindah perangkat atau sesi habis). Wajar jika sekali-dua kali; jika sering, cek apakah nomor dipakai orang lain.</li>
+    <li><b>Ekspor CSV</b> (langsung terbaca Excel): peringkat, nomor peserta, nama, masuk ulang, status, waktu mulai/selesai, nilai per mapel, nilai akhir.</li>
+  </ul>
+  <p><b>Urutan ranking:</b> yang sudah selesai dulu, nilai tertinggi di atas; jika nilai sama, yang lebih cepat selesai di atas. Siswa tidak melihat ranking, hanya nilainya sendiri.</p>
+
+  <section class="keep">
+  <h2>7. Alur siswa</h2>
+  <div class="flow">
+    <div class="step"><span class="n">1</span><b>Masuk ujian</b><code>/peserta</code>: isi nama lengkap + nomor peserta dari kartu.</div>
+    <div class="arrow">›</div>
+    <div class="step"><span class="n">2</span><b>Ruang tunggu</b>Pilih mapel pilihan, tunggu token dari pengawas.</div>
+    <div class="arrow">›</div>
+    <div class="step"><span class="n">3</span><b>Token</b>Ketik token › <b>Mulai Ujian</b>.</div>
+    <div class="arrow">›</div>
+    <div class="step"><span class="n">4</span><b>Per mapel</b>Halaman pengantar › <b>Mulai Sesi</b> › kerjakan › <b>Kumpulkan</b>.</div>
+    <div class="arrow">›</div>
+    <div class="step"><span class="n">5</span><b>Hasil</b>Nilai per mapel + pembahasan tiap soal.</div>
+  </div>
+  <ul>
+    <li><b>Nama dikunci</b> sejak pertama masuk. Masuk lagi dengan ejaan berbeda tetap memakai nama pertama.</li>
+    <li><b>Timer per mapel</b> mulai saat klik Mulai Sesi dan tetap berjalan walau halaman ditutup.</li>
+    <li><b>Jawaban tersimpan otomatis</b> setiap memilih opsi. Siswa bisa menandai soal <i>ragu-ragu</i> dan berpindah soal lewat navigasi nomor.</li>
+    <li>Ujian dibuka dalam <b>layar penuh</b>; keluar layar penuh atau pindah tab memunculkan peringatan.</li>
+    <li><b>Perangkat mati / pindah HP:</b> buka <code>/peserta</code> lagi, isi nomor yang sama › langsung lanjut dari jawaban terakhir.</li>
+    <li><b>Simpan &amp; keluar</b> / <b>Selesai &amp; keluar</b> menghapus sesi dari perangkat itu (penting di komputer lab bersama).</li>
+    <li>Tombol <b>Bukan saya? Keluar</b> di ruang tunggu untuk salah nomor.</li>
+  </ul>
+  </section>
+</section>
+
+<!-- ================= 8 & 9 ================= -->
+<section>
+  <h2>8. Panel operator sekolah</h2>
+  <ul>
+    <li><b>Dashboard Sekolah:</b> daftar event sekolahnya dengan token, jadwal, status, kapasitas, jumlah yang mulai/selesai, dan rata-rata nilai.</li>
+    <li><b>Halaman event:</b> hasil &amp; ranking siswa, <b>Ekspor CSV</b>, dan <b>Kartu peserta</b> untuk dicetak.</li>
+    <li>Operator <b>tidak bisa</b> membuat/mengubah event, paket, atau soal, dan hanya melihat event milik sekolahnya.</li>
+  </ul>
+
+  <section class="keep">
+  <h2>9. Penilaian &amp; proses otomatis</h2>
+  <table>
+    <thead><tr><th style="width:30%">Hal</th><th>Aturan</th></tr></thead>
+    <tr><td>Nilai per mapel</td><td>(jumlah benar ÷ jumlah soal) × 100. Skala 0–100.</td></tr>
+    <tr><td>PG Kompleks</td><td>Benar hanya jika <b>semua</b> opsi benar dipilih dan tidak ada opsi salah. Sebagian benar = salah.</td></tr>
+    <tr><td>Soal kosong</td><td>Dihitung tidak benar (bukan pengurangan).</td></tr>
+    <tr><td>Nilai akhir</td><td>Rata-rata nilai semua mapel yang dikerjakan siswa.</td></tr>
+    <tr><td>Waktu habis</td><td>Sesi ditutup dan dinilai otomatis, lalu lanjut ke mapel berikutnya.</td></tr>
+    <tr><td>Siswa meninggalkan ujian</td><td>Setiap 5 menit sistem menutup sesi yang waktunya sudah habis, jadi nilai tetap masuk walau siswa tidak kembali.</td></tr>
+  </table>
+  </section>
+
+</section>
+
+<!-- ================= 10 ================= -->
+<section>
+  <h2>10. SOP hari ujian</h2>
+  <div class="grid2">
+    <div class="box">
+      <h3>H-3 sampai H-1</h3>
+      <ol>
+        <li>Paket <b>siap dipakai</b>, kunci jawaban sudah dicek.</li>
+        <li>Event dibuat: jadwal, kuota, cadangan pengawas, status aktif.</li>
+        <li>Cetak <b>kartu peserta</b>, potong, siapkan per kelas.</li>
+        <li>Pengawas mencoba alur penuh memakai satu nomor cadangan.</li>
+      </ol>
+    </div>
+    <div class="box">
+      <h3>Saat ujian</h3>
+      <ol>
+        <li>Bagikan satu kartu per siswa.</li>
+        <li>Siswa buka <b>tka.lanasa.web.id/peserta</b>, isi nama + nomor, masuk ruang tunggu, pilih mapel pilihan.</li>
+        <li>Setelah semua siap, pengawas <b>membacakan token</b>.</li>
+        <li>Pantau halaman event: jumlah mulai, mengerjakan, selesai.</li>
+      </ol>
+    </div>
+    <div class="box">
+      <h3>Jika ada kendala</h3>
+      <ul>
+        <li>Kartu hilang/rusak: berikan nomor cadangan.</li>
+        <li>HP mati: masuk lagi dengan nomor yang sama di perangkat lain.</li>
+        <li>Token tidak diterima: cek jam event dan status aktif.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Setelah ujian</h3>
+      <ol>
+        <li>Tunggu hingga semua selesai atau waktu habis (maks. 5 menit setelahnya nilai lengkap).</li>
+        <li>Unduh <b>CSV</b> hasil.</li>
+        <li>Nonaktifkan event jika tidak dipakai lagi.</li>
+      </ol>
+    </div>
+  </div>
+  <div class="warn">Jangan memperbarui aplikasi (deploy) saat ujian berlangsung: situs bisa tidak dapat diakses 10–30 detik.</div>
+
+  <section class="keep">
+  <h2>11. Aturan kunci</h2>
+  <p>Begitu ada siswa yang mengerjakan, beberapa hal dikunci agar nilai tidak rusak:</p>
+  <table>
+    <thead><tr><th style="width:30%">Objek</th><th>Yang tidak bisa dilakukan</th></tr></thead>
+    <tr><td>Paket (sudah ada peserta)</td><td>Tambah/hapus mapel, hapus paket. Opsi jawaban hanya boleh diubah <b>isinya</b>, tidak boleh ditambah/dihapus.</td></tr>
+    <tr><td>Paket (dipakai event)</td><td>Kembali ke draf, dihapus.</td></tr>
+    <tr><td>Event (sudah ada peserta)</td><td>Ganti paket soal, hapus event.</td></tr>
+    <tr><td>Token event</td><td>Tidak bisa diganti kapan pun.</td></tr>
+    <tr><td>Sekolah (sudah ada peserta)</td><td>Dihapus.</td></tr>
+  </table>
+  <div class="warn">Periksa ulang kunci jawaban <b>sebelum</b> event dimulai. Mengubah kunci setelah ada yang selesai tidak menghitung ulang nilai yang sudah keluar.</div>
+  </section>
+  <section class="keep">
+  <h2>12. Masalah umum</h2>
+  <table>
+    <thead><tr><th style="width:36%">Pesan / gejala</th><th>Penyebab &amp; solusi</th></tr></thead>
+    <tr><td>"Nomor peserta tidak ditemukan"</td><td>Salah ketik. Huruf O/I dan angka 0/1 tidak dipakai; spasi/tanda hubung boleh diabaikan.</td></tr>
+    <tr><td>"Event untuk nomor peserta ini sudah berakhir / dinonaktifkan"</td><td>Lewat jam selesai atau event dimatikan. Ubah jadwal atau aktifkan di Kelola event.</td></tr>
+    <tr><td>"Token salah"</td><td>Token bukan milik event nomor itu, atau salah ketik.</td></tr>
+    <tr><td>"Event belum dimulai"</td><td>Jam mulai event belum tiba. Siswa tunggu, atau majukan jam mulai.</td></tr>
+    <tr><td>"Pilih tepat N mata pelajaran pilihan"</td><td>Siswa belum memilih jumlah mapel pilihan yang diminta.</td></tr>
+    <tr><td>Nama siswa salah ketik</td><td>Nama terkunci dari masuk pertama. Catat koreksinya di CSV hasil.</td></tr>
+    <tr><td>"Gagal menyimpan" saat mengerjakan</td><td>Koneksi siswa putus. Pilih ulang jawaban setelah koneksi kembali; jika perlu masuk lagi dengan nomor yang sama.</td></tr>
+    <tr><td>Kapasitas tidak bisa diturunkan</td><td>Sudah lebih banyak nomor yang dipakai masuk daripada kapasitas baru.</td></tr>
+    <tr><td>Paket tidak muncul saat membuat event</td><td>Paket belum ditandai "siap dipakai".</td></tr>
+  </table>
+  </section>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+{
+  "subject": "matematika",
+  "duration_minutes": 75,
+  "groups": [
+    {
+      "stimulus": null,
+      "questions": [
+        {
+          "body": "<p>Sebuah laboratorium membiakkan bakteri dengan populasi awal 500 sel. Populasi bakteri menjadi dua kali lipat setiap 20 menit.</p><p>Waktu yang diperlukan agar populasi bakteri mencapai 64.000 sel adalah …</p>",
+          "options": ["100 menit", "120 menit", "140 menit", "160 menit", "180 menit"],
+          "answer": [2],
+          "explanation": "P(n) = 500 · 2<sup>n</sup>, dengan n = banyak periode 20 menit. 500 · 2<sup>n</sup> = 64.000 → 2<sup>n</sup> = 128 = 2<sup>7</sup> → n = 7. Waktu = 7 × 20 = 140 menit."
+        },
+        {
+          "body": "<p>Taraf intensitas bunyi dirumuskan TI = 10 log (I/I<sub>0</sub>) dB, dengan I intensitas bunyi dan I<sub>0</sub> intensitas ambang. Setelah sebuah jalan tol dibuka, taraf intensitas di sebuah permukiman naik dari 60 dB menjadi 80 dB.</p><p>Intensitas bunyi di permukiman tersebut menjadi … kali semula.</p>",
+          "options": ["10", "20", "40", "100", "200"],
+          "answer": [3],
+          "explanation": "TI₂ − TI₁ = 10 log (I₂/I₁) → 80 − 60 = 10 log (I₂/I₁) → log (I₂/I₁) = 2 → I₂/I₁ = 10² = 100. Kenaikan 20 dB berarti intensitas 100 kali, bukan 20 kali."
+        },
+        {
+          "body": "<p>Sebuah auditorium memiliki 25 baris kursi. Baris terdepan berisi 18 kursi, dan setiap baris di belakangnya berisi 3 kursi lebih banyak daripada baris di depannya.</p><p>Banyak kursi di auditorium tersebut adalah …</p>",
+          "options": ["1.250", "1.275", "1.300", "1.325", "1.350"],
+          "answer": [4],
+          "explanation": "Deret aritmetika dengan a = 18, b = 3, n = 25. S₂₅ = 25/2 · (2·18 + 24·3) = 12,5 · (36 + 72) = 12,5 · 108 = 1.350 kursi."
+        },
+        {
+          "body": "<p>Sebuah bola dijatuhkan dari ketinggian 6 m. Setiap kali memantul, bola mencapai tinggi 2/3 dari tinggi sebelumnya, begitu seterusnya hingga berhenti.</p><p>Panjang seluruh lintasan bola adalah …</p>",
+          "options": ["24 m", "30 m", "36 m", "42 m", "48 m"],
+          "answer": [1],
+          "explanation": "Lintasan = jatuh pertama + 2 × (jumlah tinggi pantulan, karena tiap pantulan naik lalu turun). Pantulan membentuk deret geometri tak hingga: a = 6 · 2/3 = 4, r = 2/3, S∞ = 4 / (1 − 2/3) = 12. Total = 6 + 2 · 12 = 30 m."
+        },
+        {
+          "body": "<p>Dina menyimpan uang Rp10.000.000 di sebuah lembaga keuangan dengan bunga majemuk 8% per tahun (bunga ditambahkan ke saldo setiap akhir tahun). Dina tidak menambah maupun mengambil uangnya.</p><p>Saldo Dina pada akhir tahun ke-3 adalah …</p>",
+          "options": ["Rp12.400.000", "Rp12.597.120", "Rp12.800.000", "Rp13.200.000", "Rp13.604.890"],
+          "answer": [1],
+          "explanation": "Bunga majemuk: M₃ = 10.000.000 · (1,08)³ = 10.000.000 · 1,259712 = Rp12.597.120. Rp12.400.000 adalah hasil bunga tunggal (8% × 3 tahun), yang tidak sesuai dengan ketentuan bunga majemuk."
+        },
+        {
+          "body": "<p>Tinggi sebuah bola yang dilempar ke atas dari sebuah panggung dinyatakan dengan h(t) = −5t² + 20t + 1,5, dengan h dalam meter dan t dalam detik.</p><p>Manakah pernyataan yang <b>benar</b>?</p>",
+          "options": [
+            "Tinggi maksimum bola adalah 21,5 m.",
+            "Tinggi maksimum dicapai pada saat t = 2 detik.",
+            "Bola berada pada ketinggian lebih dari 16,5 m selama 2 detik.",
+            "Bola tepat menyentuh tanah pada saat t = 4 detik."
+          ],
+          "answer": [0, 1, 2],
+          "explanation": "Puncak: t = −b/(2a) = −20/(−10) = 2 s, h(2) = −20 + 40 + 1,5 = 21,5 m. h(t) > 16,5 ⇔ −5t² + 20t − 15 > 0 ⇔ t² − 4t + 3 < 0 ⇔ 1 < t < 3, jadi selama 2 detik. h(4) = −80 + 80 + 1,5 = 1,5 m ≠ 0, sehingga bola belum menyentuh tanah pada t = 4."
+        },
+        {
+          "body": "<p>Sebuah toko kue menjual 200 kotak kue per minggu dengan harga Rp40.000 per kotak. Hasil survei menunjukkan setiap kenaikan harga Rp2.000, penjualan berkurang 5 kotak per minggu.</p><p>Agar pendapatan mingguan toko maksimum, harga per kotak kue sebaiknya …</p>",
+          "options": ["Rp44.000", "Rp50.000", "Rp56.000", "Rp60.000", "Rp64.000"],
+          "answer": [3],
+          "explanation": "Misalkan terjadi x kali kenaikan. Pendapatan R(x) = (40.000 + 2.000x)(200 − 5x) = 8.000.000 + 200.000x − 10.000x². Maksimum di x = −200.000/(2 · (−10.000)) = 10. Harga = 40.000 + 20.000 = Rp60.000 (terjual 150 kotak, pendapatan Rp9.000.000)."
+        },
+        {
+          "body": "<p>Sebuah sensor mengubah tegangan v (volt) menjadi suhu dalam derajat Celsius dengan aturan C(v) = 25v − 10. Suhu Celsius diubah ke Fahrenheit dengan F(C) = 1,8C + 32.</p><p>Fungsi yang langsung mengubah tegangan v menjadi suhu Fahrenheit, yaitu (F ∘ C)(v), adalah …</p>",
+          "options": ["45v + 14", "45v − 14", "45v + 32", "25v + 22", "1,8v + 22"],
+          "answer": [0],
+          "explanation": "(F ∘ C)(v) = F(C(v)) = 1,8(25v − 10) + 32 = 45v − 18 + 32 = 45v + 14. Contoh: v = 2 volt → 40 °C → 104 °F, dan 45·2 + 14 = 104."
+        },
+        {
+          "body": "<p>Tarif sebuah taksi daring dinyatakan dengan T(x) = 6.500x + 7.000 rupiah, dengan x jarak tempuh dalam km.</p><p>Fungsi invers T<sup>−1</sup>(y) dan jarak yang ditempuh penumpang yang membayar Rp46.000 berturut-turut adalah …</p>",
+          "options": [
+            "T<sup>−1</sup>(y) = (y + 7.000)/6.500; 8,15 km",
+            "T<sup>−1</sup>(y) = 6.500y − 7.000; 6 km",
+            "T<sup>−1</sup>(y) = (y − 6.500)/7.000; 5,64 km",
+            "T<sup>−1</sup>(y) = (y − 7.000)/6.500; 7 km",
+            "T<sup>−1</sup>(y) = (y − 7.000)/6.500; 6 km"
+          ],
+          "answer": [4],
+          "explanation": "y = 6.500x + 7.000 → x = (y − 7.000)/6.500, jadi T<sup>−1</sup>(y) = (y − 7.000)/6.500. Untuk y = 46.000: x = 39.000/6.500 = 6 km."
+        },
+        {
+          "body": "<p>Sebuah koperasi sekolah menjual tiga paket alat tulis:</p><ul><li>Paket A: 2 buku, 1 pensil, 3 penghapus seharga Rp25.000</li><li>Paket B: 1 buku, 2 pensil, 1 penghapus seharga Rp16.000</li><li>Paket C: 3 buku, 2 pensil, 2 penghapus seharga Rp34.000</li></ul><p>Harga satuan setiap barang sama pada ketiga paket. Harga 1 buku, 1 pensil, dan 1 penghapus jika dibeli satuan adalah …</p>",
+          "options": ["Rp11.000", "Rp12.000", "Rp13.000", "Rp14.000", "Rp15.000"],
+          "answer": [2],
+          "explanation": "Misalkan b, p, h harga buku, pensil, penghapus. 2b + p + 3h = 25.000; b + 2p + h = 16.000; 3b + 2p + 2h = 34.000. C − B: 2b + h = 18.000 → h = 18.000 − 2b. Substitusi ke A: 2b + p + 54.000 − 6b = 25.000 → p = 4b − 29.000. Substitusi ke B: b + 8b − 58.000 + 18.000 − 2b = 16.000 → 7b = 56.000 → b = 8.000, p = 3.000, h = 2.000. Jumlah = Rp13.000."
+        },
+        {
+          "body": "<p>Operator seluler menawarkan dua paket bulanan:</p><ul><li>Paket A: Rp50.000 ditambah Rp150 untuk setiap MB pemakaian</li><li>Paket B: Rp80.000 ditambah Rp50 untuk setiap MB pemakaian</li></ul><p>Paket B lebih murah daripada paket A jika pemakaian data dalam sebulan …</p>",
+          "options": ["lebih dari 150 MB", "lebih dari 200 MB", "lebih dari 250 MB", "lebih dari 300 MB", "lebih dari 375 MB"],
+          "answer": [3],
+          "explanation": "80.000 + 50x < 50.000 + 150x → 30.000 < 100x → x > 300. Jadi paket B lebih murah jika pemakaian lebih dari 300 MB."
+        },
+        {
+          "body": "<p>Sebuah mesin mengisi botol dengan volume standar 600 mL. Botol dinyatakan lolos uji jika selisih volume isinya dengan volume standar tidak lebih dari 1,5% volume standar.</p><p>Jika v adalah volume isi botol (mL), botol yang lolos uji memenuhi …</p>",
+          "options": ["591 ≤ v ≤ 609", "594 ≤ v ≤ 606", "598,5 ≤ v ≤ 601,5", "590 ≤ v ≤ 610", "585 ≤ v ≤ 615"],
+          "answer": [0],
+          "explanation": "1,5% × 600 = 9 mL. Syarat |v − 600| ≤ 9 ⇔ −9 ≤ v − 600 ≤ 9 ⇔ 591 ≤ v ≤ 609."
+        },
+        {
+          "body": "<p>Seorang pengamat yang tinggi matanya 1,6 m dari tanah berdiri 30 m dari kaki sebuah gedung pada tanah datar. Ia melihat puncak gedung dengan sudut elevasi 60°.</p><p>Tinggi gedung tersebut mendekati … (gunakan √3 ≈ 1,732)</p>",
+          "options": ["18,9 m", "31,6 m", "52,0 m", "53,6 m", "61,6 m"],
+          "answer": [3],
+          "explanation": "Selisih tinggi puncak gedung dan mata pengamat = 30 · tan 60° = 30√3 ≈ 51,96 m. Tinggi gedung = 51,96 + 1,6 ≈ 53,6 m. Pilihan 52,0 m lupa menambahkan tinggi mata."
+        },
+        {
+          "body": "<p>Kapal A dan kapal B berangkat bersamaan dari sebuah pelabuhan. Setelah 1 jam, kapal A berada 12 km dari pelabuhan pada arah jurusan tiga angka 030°, sedangkan kapal B berada 20 km dari pelabuhan pada arah 090°.</p><p>Jarak kedua kapal saat itu adalah …</p>",
+          "options": ["8√7 km", "4√19 km", "4√34 km", "28 km", "32 km"],
+          "answer": [1],
+          "explanation": "Sudut antara kedua arah = 90° − 30° = 60°. Aturan kosinus: d² = 12² + 20² − 2·12·20·cos 60° = 144 + 400 − 240 = 304, sehingga d = √304 = 4√19 km (≈ 17,4 km)."
+        },
+        {
+          "body": "<p>Sebuah tandon air berbentuk tabung dengan jari-jari alas 70 cm dan tinggi 100 cm, mula-mula kosong. Tandon diisi air dengan debit tetap 14 liter per menit.</p><p>Waktu yang diperlukan hingga tandon penuh adalah … (gunakan π = 22/7)</p>",
+          "options": ["55 menit", "77 menit", "110 menit", "154 menit", "220 menit"],
+          "answer": [2],
+          "explanation": "V = πr²t = 22/7 · 70² · 100 = 1.540.000 cm³ = 1.540 liter. Waktu = 1.540 / 14 = 110 menit."
+        },
+        {
+          "body": "<p>Garis 2x − y = 4 dirotasi sejauh 90° berlawanan arah jarum jam dengan pusat O(0, 0).</p><p>Persamaan bayangan garis tersebut adalah …</p>",
+          "options": ["2x + y = 4", "x − 2y = 4", "x + 2y = −4", "−x + 2y = 4", "x + 2y = 4"],
+          "answer": [4],
+          "explanation": "Rotasi 90° berlawanan jarum jam: (x, y) → (−y, x), sehingga x' = −y dan y' = x, atau x = y' dan y = −x'. Substitusi: 2y' − (−x') = 4 → x' + 2y' = 4. Cek: titik (2, 0) pada garis asal dirotasi menjadi (0, 2), dan 0 + 2·2 = 4 ✓."
+        },
+        {
+          "body": "<p>Sebuah lingkaran berpusat di titik (2, −3) dan menyinggung sumbu Y.</p><p>Persamaan lingkaran tersebut adalah …</p>",
+          "options": [
+            "x² + y² − 4x + 6y + 9 = 0",
+            "x² + y² − 4x + 6y + 4 = 0",
+            "x² + y² + 4x − 6y + 9 = 0",
+            "x² + y² − 4x + 6y = 0",
+            "x² + y² − 4x + 6y + 11 = 0"
+          ],
+          "answer": [0],
+          "explanation": "Menyinggung sumbu Y berarti jari-jari = jarak pusat ke sumbu Y = |2| = 2. (x − 2)² + (y + 3)² = 4 → x² − 4x + 4 + y² + 6y + 9 − 4 = 0 → x² + y² − 4x + 6y + 9 = 0. Pilihan dengan konstanta 4 adalah lingkaran yang menyinggung sumbu X (r = 3)."
+        },
+        {
+          "body": "<p>Rata-rata nilai ujian 30 siswa adalah 72. Setelah diperiksa ulang, ternyata satu nilai tercatat 45 padahal seharusnya 75. Selain itu, 5 siswa mengikuti perbaikan dan nilai masing-masing naik 8 poin.</p><p>Rata-rata nilai 30 siswa setelah perbaikan data dan nilai adalah …</p>",
+          "options": ["73,00", "73,33", "74,33", "75,00", "76,33"],
+          "answer": [2],
+          "explanation": "Jumlah awal = 30 · 72 = 2.160. Koreksi pencatatan menambah 75 − 45 = 30; perbaikan menambah 5 · 8 = 40. Jumlah baru = 2.230. Rata-rata = 2.230 / 30 ≈ 74,33."
+        },
+        {
+          "body": "<p>Data nilai 40 peserta seleksi disajikan sebagai berikut.</p><table><thead><tr><th>Nilai</th><th>Frekuensi</th></tr></thead><tbody><tr><td>41–50</td><td>3</td></tr><tr><td>51–60</td><td>7</td></tr><tr><td>61–70</td><td>12</td></tr><tr><td>71–80</td><td>10</td></tr><tr><td>81–90</td><td>8</td></tr></tbody></table><p>Median data tersebut adalah …</p>",
+          "options": ["64,67", "65,50", "66,33", "67,17", "68,83"],
+          "answer": [4],
+          "explanation": "Letak median = data ke-20. Frekuensi kumulatif: 3, 10, 22 → median di kelas 61–70 dengan tepi bawah 60,5, F = 10, f = 12, panjang kelas 10. Me = 60,5 + (20 − 10)/12 · 10 = 60,5 + 8,33 = 68,83."
+        },
+        {
+          "body": "<p>Sebuah kotak berisi 5 bola merah, 3 bola biru, dan 2 bola hijau. Dua bola diambil sekaligus secara acak.</p><p>Peluang terambil dua bola yang warnanya berbeda adalah …</p>",
+          "options": ["14/45", "29/45", "2/3", "31/45", "7/9"],
+          "answer": [3],
+          "explanation": "Banyak cara total C(10,2) = 45. Warna sama: C(5,2) + C(3,2) + C(2,2) = 10 + 3 + 1 = 14. P(berbeda) = 1 − 14/45 = 31/45."
+        },
+        {
+          "body": "<p>Dari 6 siswa putra dan 4 siswi putri akan dibentuk tim debat beranggotakan 5 orang. Tim harus memuat paling sedikit 2 siswi putri.</p><p>Banyak cara membentuk tim tersebut adalah …</p>",
+          "options": ["126", "186", "192", "210", "246"],
+          "answer": [1],
+          "explanation": "Semua kemungkinan C(10,5) = 252. Dikurangi tim tanpa putri C(6,5) = 6 dan tim dengan tepat 1 putri C(4,1)·C(6,4) = 4 · 15 = 60. Hasil: 252 − 66 = 186."
+        },
+        {
+          "body": "<p>Sebuah ruang server dilengkapi 3 lampu darurat yang bekerja saling bebas. Peluang setiap lampu rusak saat listrik padam adalah 0,1.</p><p>Peluang paling sedikit satu lampu rusak saat listrik padam adalah …</p>",
+          "options": ["0,001", "0,243", "0,271", "0,300", "0,729"],
+          "answer": [2],
+          "explanation": "P(paling sedikit satu rusak) = 1 − P(semua baik) = 1 − 0,9³ = 1 − 0,729 = 0,271. Nilai 0,300 diperoleh jika peluang dijumlahkan begitu saja, yang keliru karena kejadiannya tidak saling lepas."
+        },
+        {
+          "body": "<p>Diketahui fungsi f(x) = <sup>2</sup>log (x − 1) + 3.</p><p>Manakah pernyataan yang <b>benar</b>?</p>",
+          "options": [
+            "Daerah asal fungsi f adalah x > 1.",
+            "Nilai f(5) = 5.",
+            "Grafik f memotong sumbu X di titik (9/8, 0).",
+            "Nilai f(3) lebih kecil daripada f(2)."
+          ],
+          "answer": [0, 1, 2],
+          "explanation": "Syarat logaritma: x − 1 > 0 → x > 1. f(5) = ²log 4 + 3 = 2 + 3 = 5. f(x) = 0 → ²log(x − 1) = −3 → x − 1 = 1/8 → x = 9/8. Karena basis 2 > 1, f naik: f(3) = 4 dan f(2) = 3, sehingga f(3) > f(2)."
+        },
+        {
+          "body": "<p>Data waktu tempuh (menit) tujuh siswa dari rumah ke sekolah adalah: 4, 7, 7, 8, 10, 12, 15.</p><p>Manakah pernyataan yang <b>benar</b>?</p>",
+          "options": [
+            "Rata-rata data lebih besar daripada mediannya.",
+            "Modus data adalah 7.",
+            "Jangkauan antarkuartil data adalah 8.",
+            "Jika setiap data ditambah 3 menit, simpangan bakunya tidak berubah."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "Rata-rata = 63/7 = 9, median = 8, jadi rata-rata > median. Modus = 7. Q₁ = 7, Q₃ = 12, sehingga jangkauan antarkuartil = 5 (bukan 8). Menambah konstanta ke setiap data menggeser semua nilai, tetapi tidak mengubah penyebaran, sehingga simpangan baku tetap."
+        },
+        {
+          "body": "<p>Data 40 siswa yang belajar 1–7 jam per minggu menunjukkan hubungan antara lama belajar x (jam per minggu) dan skor tes y. Hubungan itu dimodelkan dengan garis y = 6,5x + 42.</p><p>Interpretasi yang paling tepat terhadap model tersebut adalah …</p>",
+          "options": [
+            "Setiap tambahan 2 jam belajar per minggu, skor diprediksi naik 13 poin.",
+            "Siswa yang tidak belajar sama sekali pasti memperoleh skor 42.",
+            "Siswa yang belajar 8 jam per minggu diprediksi memperoleh skor 100.",
+            "Skor naik 6,5% untuk setiap tambahan 1 jam belajar.",
+            "Model membuktikan bahwa lama belajar adalah satu-satunya penyebab tinggi rendahnya skor."
+          ],
+          "answer": [0],
+          "explanation": "Gradien 6,5 berarti kenaikan prediksi 6,5 poin per jam, jadi 2 jam → 13 poin. x = 0 berada di luar rentang data (1–7 jam), sehingga “pasti 42” tidak dapat dipastikan. 8 jam → 94, bukan 100. Kenaikannya dalam poin, bukan persen. Model korelasi tidak membuktikan sebab tunggal."
+        }
+      ]
+    }
+  ]
+}

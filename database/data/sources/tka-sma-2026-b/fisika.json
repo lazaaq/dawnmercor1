@@ -1,0 +1,176 @@
+{
+  "subject": "fisika",
+  "duration_minutes": 60,
+  "groups": [
+    {
+      "stimulus": "<p>Gunakan g = 10 m/s² jika tidak dinyatakan lain.</p>",
+      "questions": [
+        {
+          "body": "<p>Sebuah bola dilempar vertikal ke atas dari permukaan tanah dengan kecepatan awal 20 m/s. Hambatan udara diabaikan.</p><p>Manakah pernyataan yang <b>benar</b>?</p>",
+          "options": [
+            "Tinggi maksimum bola adalah 20 m.",
+            "Bola mencapai titik tertinggi setelah 2 sekon.",
+            "Kecepatan bola di titik tertinggi adalah 20 m/s.",
+            "Setelah 3 sekon, bola bergerak turun dengan kelajuan 10 m/s."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "t<sub>puncak</sub> = v₀/g = 2 s; h<sub>maks</sub> = v₀²/(2g) = 400/20 = 20 m. Di titik tertinggi kecepatannya nol. Pada t = 3 s: v = 20 − 10 · 3 = −10 m/s, artinya bola bergerak turun dengan kelajuan 10 m/s."
+        },
+        {
+          "body": "<p>Sebuah mobil melintasi tikungan datar berjari-jari 50 m. Koefisien gesekan statis antara ban dan jalan 0,5.</p><p>Kelajuan maksimum mobil agar tidak tergelincir adalah …</p>",
+          "options": ["5√10 m/s", "5 m/s", "10 m/s", "25 m/s", "50 m/s"],
+          "answer": [0],
+          "explanation": "Gaya sentripetal disediakan gaya gesek statis: m v²/r ≤ μ<sub>s</sub> m g → v<sub>maks</sub> = √(μ<sub>s</sub> g r) = √(0,5 · 10 · 50) = √250 = 5√10 ≈ 15,8 m/s. Massa mobil tidak berpengaruh."
+        },
+        {
+          "body": "<p>Seorang siswa bermassa 60 kg berdiri di atas timbangan di dalam lift. Lift bergerak ke atas dengan percepatan 2 m/s².</p><p>Angka yang ditunjukkan timbangan (dalam newton) adalah …</p>",
+          "options": ["480 N", "600 N", "720 N", "780 N", "840 N"],
+          "answer": [2],
+          "explanation": "Timbangan menunjukkan gaya normal. N − mg = ma → N = m(g + a) = 60 · 12 = 720 N. Saat lift dipercepat ke atas, berat semu lebih besar daripada berat sebenarnya (600 N)."
+        },
+        {
+          "body": "<p>Sebuah bola kasti bermassa 0,2 kg datang dengan kelajuan 20 m/s, lalu dipukul sehingga berbalik arah dengan kelajuan 30 m/s. Pemukul menyentuh bola selama 0,01 s.</p><p>Besar gaya rata-rata yang diberikan pemukul pada bola adalah …</p>",
+          "options": ["100 N", "200 N", "500 N", "1.000 N", "2.000 N"],
+          "answer": [3],
+          "explanation": "Impuls = Δp = m(v' − v) = 0,2 · (30 − (−20)) = 10 N·s (arah berbalik sehingga kecepatan awal bernilai negatif). F = Δp/Δt = 10/0,01 = 1.000 N. Jika arah diabaikan, hasilnya keliru menjadi 200 N."
+        },
+        {
+          "body": "<p>Sebuah pegas bertambah panjang 4 cm ketika diberi beban bermassa 2 kg.</p><p>Energi potensial pegas ketika pegas tersebut ditarik sejauh 10 cm adalah …</p>",
+          "options": ["0,1 J", "0,25 J", "0,5 J", "1,0 J", "2,5 J"],
+          "answer": [4],
+          "explanation": "k = F/Δx = (2 · 10)/0,04 = 500 N/m. Ep = ½ k x² = ½ · 500 · (0,1)² = 2,5 J."
+        },
+        {
+          "body": "<p>Dua pegas identik masing-masing berkonstanta 200 N/m disusun paralel. Susunan tersebut kemudian disambung seri dengan pegas ketiga yang juga berkonstanta 200 N/m. Ujung bawah susunan diberi beban 2 kg.</p><p>Pertambahan panjang total susunan pegas adalah …</p>",
+          "options": ["15 cm", "20 cm", "25 cm", "30 cm", "45 cm"],
+          "answer": [0],
+          "explanation": "Paralel: k₁ = 200 + 200 = 400 N/m. Seri dengan 200 N/m: 1/k = 1/400 + 1/200 = 3/400 → k = 400/3 N/m. Δx = F/k = 20 · 3/400 = 0,15 m = 15 cm."
+        },
+        {
+          "body": "<p>Seutas kawat logam sepanjang 2 m dengan luas penampang 2 mm² ditarik gaya 200 N sehingga bertambah panjang 1 mm.</p><p>Modulus Young kawat tersebut adalah …</p>",
+          "options": ["2 × 10<sup>9</sup> Pa", "2 × 10<sup>10</sup> Pa", "2 × 10<sup>11</sup> Pa", "2 × 10<sup>12</sup> Pa", "4 × 10<sup>11</sup> Pa"],
+          "answer": [2],
+          "explanation": "E = (F/A)/(ΔL/L) = (200/(2 × 10<sup>−6</sup>)) / (10<sup>−3</sup>/2) = 10<sup>8</sup> / (5 × 10<sup>−4</sup>) = 2 × 10<sup>11</sup> Pa (nilai khas baja). Ingat 1 mm² = 10<sup>−6</sup> m²."
+        },
+        {
+          "body": "<p>Sebuah jungkat-jungkit panjangnya 4 m dengan titik tumpu di tengah. Anak A bermassa 30 kg duduk 1,6 m dari titik tumpu.</p><p>Agar jungkat-jungkit seimbang mendatar, anak B bermassa 40 kg harus duduk pada jarak … dari titik tumpu di sisi lainnya.</p>",
+          "options": ["0,6 m", "0,8 m", "0,9 m", "1,0 m", "1,2 m"],
+          "answer": [4],
+          "explanation": "Syarat seimbang: Στ = 0 → m<sub>A</sub> g · x<sub>A</sub> = m<sub>B</sub> g · x<sub>B</sub> → 30 · 1,6 = 40 · x<sub>B</sub> → x<sub>B</sub> = 1,2 m. Anak yang lebih berat duduk lebih dekat ke titik tumpu."
+        },
+        {
+          "body": "<p>Sebuah dongkrak hidrolik memiliki penampang pengisap kecil 10 cm² dan pengisap besar 500 cm². Dongkrak digunakan untuk mengangkat mobil bermassa 1.500 kg.</p><p>Gaya minimum yang harus diberikan pada pengisap kecil adalah …</p>",
+          "options": ["300 N", "750 N", "1.500 N", "3.000 N", "7.500 N"],
+          "answer": [0],
+          "explanation": "Hukum Pascal: F₁/A₁ = F₂/A₂ → F₁ = 15.000 · (10/500) = 300 N. Dongkrak melipatgandakan gaya 50 kali."
+        },
+        {
+          "body": "<p>Pipa U mula-mula berisi air (ρ = 1.000 kg/m³). Ke salah satu kakinya dituangkan minyak hingga tinggi kolom minyak 10 cm. Setelah setimbang, permukaan air di kaki lainnya berada 8 cm di atas bidang batas minyak–air.</p><p>Massa jenis minyak tersebut adalah …</p>",
+          "options": ["500 kg/m³", "640 kg/m³", "750 kg/m³", "800 kg/m³", "1.250 kg/m³"],
+          "answer": [3],
+          "explanation": "Tekanan pada bidang batas sama: ρ<sub>m</sub> · h<sub>m</sub> = ρ<sub>a</sub> · h<sub>a</sub> → ρ<sub>m</sub> · 10 = 1.000 · 8 → ρ<sub>m</sub> = 800 kg/m³. Nilai 1.250 kg/m³ muncul jika perbandingan tinggi dibalik."
+        },
+        {
+          "body": "<p>Sebatang rel kereta dari baja panjangnya 12 m pada suhu 20 °C. Koefisien muai panjang baja 1,1 × 10<sup>−5</sup> /°C.</p><p>Celah minimum yang harus disediakan antarrel agar rel tidak melengkung saat suhu mencapai 50 °C adalah …</p>",
+          "options": ["0,33 mm", "0,40 mm", "1,32 mm", "3,30 mm", "3,96 mm"],
+          "answer": [4],
+          "explanation": "ΔL = L₀ α ΔT = 12 · 1,1 × 10<sup>−5</sup> · 30 = 3,96 × 10<sup>−3</sup> m = 3,96 mm."
+        },
+        {
+          "body": "<p>Dua batang logam P dan Q berukuran sama disambung ujung ke ujung. Konduktivitas termal P dua kali konduktivitas termal Q. Ujung bebas P bersuhu 100 °C dan ujung bebas Q bersuhu 10 °C. Kalor hanya merambat sepanjang batang.</p><p>Suhu pada sambungan kedua batang adalah …</p>",
+          "options": ["55 °C", "60 °C", "70 °C", "80 °C", "85 °C"],
+          "answer": [2],
+          "explanation": "Laju kalor yang lewat sama: k<sub>P</sub>(100 − T) = k<sub>Q</sub>(T − 10) → 2(100 − T) = T − 10 → 3T = 210 → T = 70 °C. Suhu sambungan lebih dekat ke ujung batang yang konduktivitasnya lebih besar."
+        },
+        {
+          "body": "Suhu suatu gas ideal dinaikkan dari 27 °C menjadi 327 °C. Kecepatan efektif (v<sub>rms</sub>) molekul gas tersebut menjadi … kali semula.",
+          "options": ["½", "√2", "2", "4", "12"],
+          "answer": [1],
+          "explanation": "v<sub>rms</sub> = √(3kT/m) ∝ √T dengan T dalam kelvin. T naik dari 300 K menjadi 600 K (2 kali), sehingga v<sub>rms</sub> naik √2 kali. Nilai 12 muncul jika memakai °C (327/27)."
+        },
+        {
+          "body": "<p>Gas dalam silinder berpengisap menyerap kalor 1.500 J dan memuai pada tekanan tetap 2 × 10<sup>5</sup> Pa dari volume 2 L menjadi 5 L.</p><p>Perubahan energi dalam gas adalah …</p>",
+          "options": ["600 J", "900 J", "1.500 J", "2.100 J", "2.400 J"],
+          "answer": [1],
+          "explanation": "Usaha isobarik W = P ΔV = 2 × 10<sup>5</sup> · 3 × 10<sup>−3</sup> = 600 J (dilakukan gas). Hukum I termodinamika: ΔU = Q − W = 1.500 − 600 = 900 J."
+        },
+        {
+          "body": "<p>Seutas dawai gitar sepanjang 80 cm terikat di kedua ujungnya. Cepat rambat gelombang pada dawai 320 m/s.</p><p>Frekuensi nada atas pertama dawai tersebut adalah …</p>",
+          "options": ["100 Hz", "200 Hz", "300 Hz", "400 Hz", "600 Hz"],
+          "answer": [3],
+          "explanation": "Pada dawai, fₙ = (n + 1) v/(2L). Nada dasar f₀ = 320/1,6 = 200 Hz. Nada atas pertama f₁ = 2f₀ = 400 Hz (nada atas kedua 600 Hz)."
+        },
+        {
+          "body": "<p>Sebuah benda diletakkan 15 cm di depan lensa cembung yang jarak fokusnya 10 cm.</p><p>Manakah pernyataan yang <b>benar</b> tentang bayangan yang terbentuk?</p>",
+          "options": [
+            "Bayangan terbentuk 30 cm di belakang lensa.",
+            "Bayangan diperbesar 2 kali.",
+            "Bayangan bersifat maya.",
+            "Bayangan terbalik."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "1/s' = 1/f − 1/s = 1/10 − 1/15 = 1/30 → s' = +30 cm (di belakang lensa, nyata). M = s'/s = 2. Benda di antara f dan 2f menghasilkan bayangan nyata, terbalik, dan diperbesar."
+        },
+        {
+          "body": "<p>Pada percobaan celah ganda Young, jarak antarcelah 0,2 mm dan jarak celah ke layar 1 m. Celah disinari cahaya monokromatik dengan panjang gelombang 600 nm.</p><p>Jarak antara dua garis terang yang berdekatan pada layar adalah …</p>",
+          "options": ["3 mm", "6 mm", "12 mm", "30 mm", "60 mm"],
+          "answer": [0],
+          "explanation": "Δy = λL/d = (600 × 10<sup>−9</sup> · 1)/(0,2 × 10<sup>−3</sup>) = 3 × 10<sup>−3</sup> m = 3 mm."
+        },
+        {
+          "body": "<p>Sebuah baterai dengan GGL 12 V dan hambatan dalam 1 Ω dihubungkan dengan resistor 5 Ω.</p><p>Tegangan jepit baterai saat rangkaian bekerja adalah …</p>",
+          "options": ["2 V", "10 V", "11 V", "12 V", "14 V"],
+          "answer": [1],
+          "explanation": "I = ε/(R + r) = 12/6 = 2 A. Tegangan jepit V = ε − I r = 12 − 2 · 1 = 10 V (sama dengan I · R = 2 · 5). Tegangan jepit lebih kecil daripada GGL karena sebagian tegangan hilang di hambatan dalam."
+        },
+        {
+          "body": "<p>Kapasitor 2 μF dan 3 μF disusun seri, lalu dihubungkan dengan sumber tegangan 10 V.</p><p>Energi total yang tersimpan dalam susunan kapasitor tersebut adalah …</p>",
+          "options": ["30 μJ", "60 μJ", "120 μJ", "250 μJ", "500 μJ"],
+          "answer": [1],
+          "explanation": "C<sub>seri</sub> = (2 · 3)/(2 + 3) = 1,2 μF. W = ½ C V² = ½ · 1,2 × 10<sup>−6</sup> · 100 = 6 × 10<sup>−5</sup> J = 60 μJ. Nilai 250 μJ diperoleh jika kapasitor dianggap paralel (5 μF)."
+        },
+        {
+          "body": "<p>Sebuah transformator penurun tegangan memiliki 1.000 lilitan primer dan 50 lilitan sekunder. Kumparan primer dihubungkan ke tegangan 220 V. Efisiensi transformator 80% dan daya keluarannya 44 W.</p><p>Kuat arus pada kumparan primer adalah …</p>",
+          "options": ["0,05 A", "0,16 A", "0,20 A", "4,00 A", "0,25 A"],
+          "answer": [4],
+          "explanation": "Daya masuk = P<sub>out</sub>/η = 44/0,8 = 55 W. I<sub>p</sub> = P<sub>in</sub>/V<sub>p</sub> = 55/220 = 0,25 A. (Tegangan sekunder = 220 · 50/1.000 = 11 V.) Jawaban 0,20 A lupa memperhitungkan efisiensi."
+        },
+        {
+          "body": "<p>Kawat lurus sepanjang 50 cm dialiri arus 4 A dan berada dalam medan magnet homogen 0,5 T. Arah arus tegak lurus arah medan magnet.</p><p>Besar gaya Lorentz yang dialami kawat adalah …</p>",
+          "options": ["0,5 N", "1,0 N", "2,0 N", "4,0 N", "10 N"],
+          "answer": [1],
+          "explanation": "F = B I L sin θ = 0,5 · 4 · 0,5 · sin 90° = 1,0 N. Panjang kawat harus diubah ke meter (50 cm = 0,5 m)."
+        },
+        {
+          "body": "<p>Sebuah proton dan sebuah partikel alfa (massa 4 kali dan muatan 2 kali proton) memasuki medan magnet homogen dengan kecepatan sama dan tegak lurus medan.</p><p>Perbandingan jari-jari lintasan partikel alfa terhadap proton adalah …</p>",
+          "options": ["½", "1", "2", "4", "8"],
+          "answer": [2],
+          "explanation": "Gaya Lorentz sebagai gaya sentripetal: qvB = mv²/r → r = mv/(qB). r<sub>α</sub>/r<sub>p</sub> = (m<sub>α</sub>/m<sub>p</sub>)/(q<sub>α</sub>/q<sub>p</sub>) = 4/2 = 2."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>benar</b> tentang efek fotolistrik?",
+          "options": [
+            "Menaikkan intensitas cahaya (di atas frekuensi ambang) menambah jumlah elektron yang terlepas.",
+            "Energi kinetik maksimum elektron bergantung pada frekuensi cahaya.",
+            "Cahaya dengan frekuensi di bawah frekuensi ambang tetap dapat melepaskan elektron jika intensitasnya sangat besar.",
+            "Energi kinetik maksimum elektron memenuhi E<sub>k</sub> = hf − W₀."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "Cahaya terdiri atas foton berenergi hf. Elektron lepas hanya jika hf ≥ W₀, berapa pun intensitasnya. Intensitas menentukan jumlah foton, sehingga jumlah elektron bertambah. Energi kinetik maksimum E<sub>k</sub> = hf − W₀ bergantung frekuensi, bukan intensitas."
+        },
+        {
+          "body": "<p>Sebuah sampel radioisotop untuk keperluan medis bermassa 100 g dan memiliki waktu paruh 8 hari.</p><p>Massa radioisotop yang tersisa setelah 24 hari adalah …</p>",
+          "options": ["3,125 g", "6,25 g", "12,5 g", "25 g", "50 g"],
+          "answer": [2],
+          "explanation": "24 hari = 3 kali waktu paruh. m = 100 · (½)³ = 12,5 g."
+        },
+        {
+          "body": "<p>Siswa mengukur tegangan (V) dan kuat arus (I) pada sebuah resistor dengan hasil berikut.</p><table><thead><tr><th>V (volt)</th><th>2,0</th><th>4,0</th><th>6,0</th><th>8,0</th></tr></thead><tbody><tr><td>I (ampere)</td><td>0,10</td><td>0,20</td><td>0,30</td><td>0,40</td></tr></tbody></table><p>Jika dibuat grafik V (sumbu-y) terhadap I (sumbu-x), gradien grafik menyatakan …</p>",
+          "options": ["hambatan resistor sebesar 20 Ω", "hambatan resistor sebesar 0,05 Ω", "daya resistor sebesar 20 W", "muatan listrik sebesar 20 C", "hambatan resistor sebesar 2 Ω"],
+          "answer": [0],
+          "explanation": "Hukum Ohm V = I R, sehingga gradien V terhadap I adalah R = ΔV/ΔI = 2/0,1 = 20 Ω. Grafik berupa garis lurus melalui titik asal, menunjukkan resistor ohmik. Nilai 0,05 adalah kebalikannya (gradien I terhadap V)."
+        }
+      ]
+    }
+  ]
+}

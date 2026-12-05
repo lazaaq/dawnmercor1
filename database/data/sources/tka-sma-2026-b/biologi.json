@@ -1,0 +1,259 @@
+{
+  "subject": "biologi",
+  "duration_minutes": 60,
+  "groups": [
+    {
+      "stimulus": null,
+      "questions": [
+        {
+          "body": "Sel saraf menjaga konsentrasi ion Na⁺ di luar sel tetap lebih tinggi daripada di dalam sel. Mekanisme yang memindahkan ion Na⁺ keluar sel melawan gradien konsentrasinya adalah …",
+          "options": ["difusi sederhana", "osmosis", "difusi terfasilitasi", "pompa natrium-kalium yang memerlukan ATP", "endositosis"],
+          "answer": [3],
+          "explanation": "Pemindahan zat melawan gradien konsentrasi memerlukan energi (transpor aktif). Pompa Na⁺–K⁺ menggunakan ATP untuk mengeluarkan 3 Na⁺ dan memasukkan 2 K⁺. Difusi, osmosis, dan difusi terfasilitasi berlangsung searah gradien tanpa ATP."
+        },
+        {
+          "body": "Pada pengamatan preparat ujung akar bawang, ditemukan sel yang kromosomnya tersusun berderet di bidang ekuator dan setiap kromosom terikat benang spindel. Sel tersebut berada pada tahap …",
+          "options": ["profase", "interfase", "metafase", "anafase", "telofase"],
+          "answer": [2],
+          "explanation": "Pada metafase, kromosom yang telah memadat berjajar di bidang ekuator dan sentromernya terikat benang spindel. Pada anafase kromatid saudara sudah tertarik ke kutub yang berlawanan."
+        },
+        {
+          "body": "Seorang petani menguliti melingkar (mengerat) kulit batang sebuah pohon hingga kambiumnya terbuka. Beberapa minggu kemudian, bagian batang tepat di atas keratan membengkak. Penjelasan yang paling tepat adalah …",
+          "options": [
+            "floem terputus sehingga hasil fotosintesis dari daun tertimbun di atas keratan",
+            "xilem terputus sehingga air menumpuk di atas keratan",
+            "kambium membentuk akar baru di bawah keratan",
+            "stomata menutup sehingga batang menyerap air lebih banyak",
+            "batang terserang jamur akibat luka keratan"
+          ],
+          "answer": [0],
+          "explanation": "Floem berada di bagian kulit sehingga ikut terbuang saat dikerat. Hasil fotosintesis yang diangkut dari daun ke bawah tertahan dan menumpuk di atas keratan. Xilem berada di bagian kayu sehingga transpor air ke atas tetap berlangsung."
+        },
+        {
+          "body": "Siswa mengukur laju transpirasi tanaman menggunakan potometer pada berbagai kondisi. Manakah kondisi yang akan <b>meningkatkan</b> laju transpirasi?",
+          "options": [
+            "Tanaman diletakkan di depan kipas angin.",
+            "Kelembapan udara di sekitar tanaman sangat tinggi.",
+            "Suhu udara dinaikkan dalam batas normal.",
+            "Tanaman diletakkan di tempat yang terang."
+          ],
+          "answer": [0, 2, 3],
+          "explanation": "Angin memindahkan uap air dari permukaan daun, suhu tinggi mempercepat penguapan, dan cahaya membuat stomata membuka, sehingga transpirasi meningkat. Kelembapan tinggi memperkecil selisih kadar uap air antara daun dan udara sehingga transpirasi menurun."
+        },
+        {
+          "body": "<p>Hasil pengukuran spirometer seorang atlet: volume tidal 500 mL, volume cadangan inspirasi 3.000 mL, volume cadangan ekspirasi 1.000 mL, dan volume residu 1.200 mL.</p><p>Kapasitas vital paru-paru atlet tersebut adalah …</p>",
+          "options": ["1.500 mL", "3.500 mL", "4.000 mL", "4.500 mL", "5.700 mL"],
+          "answer": [3],
+          "explanation": "Kapasitas vital = volume tidal + cadangan inspirasi + cadangan ekspirasi = 500 + 3.000 + 1.000 = 4.500 mL. Jika ditambah volume residu (1.200 mL), hasilnya kapasitas total paru-paru (5.700 mL)."
+        },
+        {
+          "body": "Urutan peristiwa yang terjadi pada fase inspirasi pernapasan perut adalah …",
+          "options": [
+            "diafragma relaksasi → rongga dada mengecil → tekanan naik → udara keluar",
+            "otot diafragma berkontraksi → rongga dada membesar → tekanan dalam paru-paru turun → udara masuk",
+            "otot antartulang rusuk relaksasi → rongga dada membesar → udara masuk",
+            "paru-paru mengembang dengan sendirinya → diafragma terdorong ke bawah → udara masuk",
+            "tekanan udara luar turun → udara masuk → diafragma mendatar"
+          ],
+          "answer": [1],
+          "explanation": "Pada inspirasi pernapasan perut, diafragma berkontraksi dan mendatar sehingga volume rongga dada membesar. Tekanan di dalam paru-paru menjadi lebih rendah daripada tekanan udara luar, sehingga udara mengalir masuk. Paru-paru tidak mengembang dengan sendirinya."
+        },
+        {
+          "body": "Menurut teori filamen bergeser (<i>sliding filament</i>), yang terjadi saat otot rangka berkontraksi adalah …",
+          "options": [
+            "filamen aktin dan miosin memendek",
+            "sarkomer memanjang karena miosin menjauhi aktin",
+            "ion kalsium dikeluarkan dari sitoplasma sel otot",
+            "pita A menghilang sepenuhnya",
+            "filamen aktin bergeser di antara filamen miosin sehingga sarkomer memendek, dengan bantuan ATP dan ion Ca²⁺"
+          ],
+          "answer": [4],
+          "explanation": "Kepala miosin mengikat aktin dan menariknya ke arah tengah sarkomer. Prosesnya memerlukan ATP, dan ion Ca²⁺ dilepas dari retikulum sarkoplasma untuk membuka situs pengikatan. Panjang filamen tetap; yang memendek adalah sarkomer."
+        },
+        {
+          "body": "Tangan seseorang tanpa sengaja menyentuh panci panas dan langsung tertarik sebelum ia menyadari rasa panasnya. Urutan jalannya impuls pada gerak tersebut adalah …",
+          "options": [
+            "reseptor → saraf sensorik → sumsum tulang belakang → saraf motorik → efektor",
+            "reseptor → saraf motorik → otak → saraf sensorik → efektor",
+            "reseptor → otak → sumsum tulang belakang → saraf sensorik → efektor",
+            "efektor → saraf motorik → sumsum tulang belakang → saraf sensorik → reseptor",
+            "reseptor → saraf sensorik → otak besar → saraf motorik → efektor"
+          ],
+          "answer": [0],
+          "explanation": "Ini gerak refleks spinal. Impuls dari reseptor dibawa saraf sensorik ke sumsum tulang belakang, diteruskan langsung (melalui neuron perantara) ke saraf motorik, lalu ke otot efektor, tanpa diolah otak besar terlebih dahulu. Karena itu responsnya sangat cepat."
+        },
+        {
+          "body": "Pada siklus menstruasi, peristiwa ovulasi (pelepasan sel telur dari folikel) dipicu oleh …",
+          "options": [
+            "penurunan kadar estrogen secara tiba-tiba",
+            "kenaikan kadar progesteron dari korpus luteum",
+            "lonjakan kadar hormon LH dari hipofisis",
+            "penurunan kadar FSH hingga nol",
+            "peningkatan hormon oksitosin"
+          ],
+          "answer": [2],
+          "explanation": "Menjelang pertengahan siklus, estrogen yang tinggi memicu lonjakan LH dari hipofisis anterior. Lonjakan LH inilah yang menyebabkan folikel de Graaf pecah dan melepaskan sel telur. Progesteron dihasilkan korpus luteum setelah ovulasi."
+        },
+        {
+          "body": "Pada tikus, gen Y (kuning) dominan terhadap y (abu-abu). Gen Y bersifat letal dalam keadaan homozigot (YY mati sebelum lahir). Perbandingan fenotipe anak yang lahir dari persilangan dua tikus kuning heterozigot adalah …",
+          "options": ["3 kuning : 1 abu-abu", "1 kuning : 2 abu-abu", "2 kuning : 1 abu-abu", "1 kuning : 1 abu-abu", "semua kuning"],
+          "answer": [2],
+          "explanation": "Yy × Yy → 1 YY : 2 Yy : 1 yy. YY mati, sehingga yang lahir 2 Yy (kuning) : 1 yy (abu-abu)."
+        },
+        {
+          "body": "Persilangan labu berbuah putih (homozigot) dengan labu berbuah hijau menghasilkan F₁ berbuah putih. F₂ menghasilkan perbandingan putih : kuning : hijau = 12 : 3 : 1 (epistasis dominan). Jika diperoleh 160 tanaman F₂, banyak tanaman berbuah kuning diperkirakan …",
+          "options": ["10", "30", "60", "90", "120"],
+          "answer": [1],
+          "explanation": "Perbandingan kuning = 3/16. 3/16 × 160 = 30 tanaman (putih 120, hijau 10)."
+        },
+        {
+          "body": "Terjadi substitusi satu basa pada DNA sehingga kodon UAC (tirosin) pada mRNA berubah menjadi UAA. Jenis mutasi tersebut dan akibatnya adalah …",
+          "options": [
+            "missense; asam amino tirosin diganti asam amino lain",
+            "nonsense; sintesis protein berhenti lebih awal karena terbentuk kodon stop",
+            "silent; protein yang dihasilkan tetap sama",
+            "frameshift; seluruh urutan kodon setelahnya bergeser",
+            "duplikasi; gen tersebut tersalin dua kali"
+          ],
+          "answer": [1],
+          "explanation": "UAA adalah kodon stop. Substitusi yang mengubah kodon asam amino menjadi kodon stop disebut mutasi nonsense, sehingga protein terpotong (tidak lengkap). Frameshift terjadi karena penambahan atau pengurangan basa, bukan substitusi."
+        },
+        {
+          "body": "Suatu mRNA memiliki urutan 5'–AUG GCA UUU–3'. Antikodon pada tRNA yang membawa asam amino kedua adalah …",
+          "options": ["3'–CGU–5'", "3'–GCA–5'", "3'–CGT–5'", "3'–GCU–5'", "3'–UGC–5'"],
+          "answer": [0],
+          "explanation": "Kodon kedua adalah GCA. Antikodon berpasangan secara komplementer dan antiparalel: G–C, C–G, A–U, sehingga antikodonnya 3'–CGU–5'. tRNA tersusun atas RNA, jadi tidak mengandung T."
+        },
+        {
+          "body": "Dalam suatu populasi yang berada dalam kesetimbangan Hardy-Weinberg, 16% individu menunjukkan sifat resesif (aa). Persentase individu heterozigot (Aa) dalam populasi tersebut adalah …",
+          "options": ["16%", "24%", "36%", "48%", "60%"],
+          "answer": [3],
+          "explanation": "q² = 0,16 → q = 0,4, p = 1 − 0,4 = 0,6. Frekuensi heterozigot 2pq = 2 × 0,6 × 0,4 = 0,48 = 48%. Homozigot dominan p² = 36%."
+        },
+        {
+          "body": "Suatu populasi burung terpisah oleh pegunungan yang terbentuk akibat aktivitas tektonik. Setelah ribuan tahun, kedua kelompok tidak lagi dapat kawin dan menghasilkan keturunan fertil meskipun dipertemukan. Proses tersebut merupakan …",
+          "options": [
+            "seleksi buatan",
+            "mutasi kromosom",
+            "migrasi musiman",
+            "adaptasi fisiologis",
+            "spesiasi alopatrik akibat isolasi geografis"
+          ],
+          "answer": [4],
+          "explanation": "Pemisahan populasi oleh penghalang geografis menyebabkan aliran gen terhenti. Masing-masing populasi mengalami mutasi, seleksi, dan hanyutan genetik yang berbeda, hingga terbentuk isolasi reproduksi. Proses ini disebut spesiasi alopatrik."
+        },
+        {
+          "body": "Beberapa tahun setelah letusan gunung berapi menutupi lahan dengan lava yang membeku, organisme pertama yang tumbuh adalah lumut kerak. Peristiwa ini merupakan bagian dari …",
+          "options": [
+            "suksesi primer, dengan lumut kerak sebagai organisme perintis",
+            "suksesi sekunder, karena tanah subur masih tersisa",
+            "klimaks, karena komunitas sudah stabil",
+            "biomagnifikasi zat beracun",
+            "eutrofikasi lahan vulkanik"
+          ],
+          "answer": [0],
+          "explanation": "Suksesi primer dimulai dari substrat tanpa tanah dan tanpa kehidupan, seperti lava beku. Lumut kerak (pionir) melapukkan batuan dan membentuk tanah awal. Suksesi sekunder terjadi bila tanah dan sebagian kehidupan masih tersisa, misalnya setelah kebakaran hutan."
+        },
+        {
+          "body": "<p>Data populasi rusa di sebuah pulau yang baru dihuni:</p><table><thead><tr><th>Tahun ke-</th><th>0</th><th>2</th><th>4</th><th>6</th><th>8</th><th>10</th></tr></thead><tbody><tr><td>Populasi</td><td>20</td><td>60</td><td>200</td><td>420</td><td>490</td><td>500</td></tr></tbody></table><p>Interpretasi yang paling tepat terhadap data tersebut adalah …</p>",
+          "options": [
+            "Populasi tumbuh eksponensial tanpa batas.",
+            "Populasi menurun karena perburuan.",
+            "Pertumbuhan melambat dan populasi mendekati daya dukung lingkungan sekitar 500 ekor.",
+            "Populasi tidak dipengaruhi ketersediaan makanan.",
+            "Daya dukung lingkungan pulau tersebut 20 ekor."
+          ],
+          "answer": [2],
+          "explanation": "Awalnya populasi tumbuh cepat, lalu pertambahannya mengecil (+70 lalu +10) dan mendatar di sekitar 500 ekor. Ini pola pertumbuhan logistik (kurva S): faktor pembatas seperti makanan dan ruang membatasi populasi pada daya dukung (K)."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>benar</b> tentang efek rumah kaca dan pemanasan global?",
+          "options": [
+            "Karbon dioksida dan metana termasuk gas rumah kaca.",
+            "Penggundulan hutan meningkatkan kadar CO₂ di atmosfer.",
+            "Penipisan lapisan ozon merupakan penyebab utama pemanasan global.",
+            "Peternakan sapi menghasilkan gas metana dari proses pencernaannya."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "CO₂ dan CH₄ menahan radiasi inframerah sehingga suhu bumi naik. Deforestasi mengurangi penyerapan CO₂ dan melepaskan karbon tersimpan. Ternak ruminansia menghasilkan metana. Penipisan ozon berkaitan dengan radiasi UV, bukan penyebab utama pemanasan global."
+        },
+        {
+          "body": "Perusahaan perkebunan memperbanyak bibit pisang unggul melalui kultur jaringan. Keunggulan utama teknik ini adalah …",
+          "options": [
+            "menghasilkan bibit dengan variasi genetik yang tinggi",
+            "bibit tidak memerlukan media dan nutrisi",
+            "menghasilkan varietas baru melalui persilangan",
+            "tanaman menjadi kebal terhadap semua penyakit",
+            "menghasilkan bibit dalam jumlah banyak dan waktu singkat dengan sifat sama seperti induknya"
+          ],
+          "answer": [4],
+          "explanation": "Kultur jaringan adalah perbanyakan vegetatif dari sel atau jaringan yang bersifat totipoten, sehingga keturunannya identik secara genetik dengan induk (seragam) dan dapat diproduksi massal dengan cepat. Karena seragam, variasi genetiknya justru rendah."
+        },
+        {
+          "body": "<p>Siswa menyusun respirometer berisi kecambah kacang hijau dan kristal KOH, lalu mengamati pergerakan setetes eosin pada pipa berskala.</p><p>Manakah pernyataan yang <b>tepat</b>?</p>",
+          "options": [
+            "Kecambah yang telah direbus akan menggerakkan eosin lebih cepat.",
+            "KOH berfungsi mengikat CO₂ yang dihasilkan kecambah.",
+            "Pergerakan eosin menunjukkan adanya O₂ yang digunakan untuk respirasi.",
+            "Suhu lingkungan dapat memengaruhi kecepatan pergerakan eosin."
+          ],
+          "answer": [1, 2, 3],
+          "explanation": "KOH mengikat CO₂ sehingga perubahan volume gas hanya disebabkan oleh O₂ yang dikonsumsi; tekanan turun dan eosin bergerak menuju kecambah. Suhu memengaruhi kerja enzim respirasi. Kecambah rebus sudah mati sehingga tidak berespirasi dan eosin hampir tidak bergerak."
+        },
+        {
+          "body": "Harimau (<i>Panthera tigris</i>) dan singa (<i>Panthera leo</i>) berada dalam genus yang sama. Pernyataan yang pasti benar adalah …",
+          "options": [
+            "keduanya merupakan spesies yang sama",
+            "keduanya juga berada dalam famili yang sama",
+            "keduanya dapat menghasilkan keturunan fertil",
+            "keduanya hidup di habitat yang sama",
+            "keduanya memiliki jumlah ciri sama yang lebih sedikit daripada dua organisme satu kelas"
+          ],
+          "answer": [1],
+          "explanation": "Hierarki takson bersifat bertingkat: organisme dalam satu genus pasti berada dalam famili, ordo, kelas, dan seterusnya yang sama. Nama spesiesnya berbeda (tigris dan leo), dan makin rendah takson, makin banyak ciri yang sama."
+        },
+        {
+          "body": "Seseorang mengalami bersin dan gatal-gatal setiap kali terpapar serbuk sari. Mekanisme yang mendasari reaksi tersebut adalah …",
+          "options": [
+            "serbuk sari menghancurkan sel darah putih",
+            "tubuh kekurangan antibodi sehingga serbuk sari masuk ke darah",
+            "sel-sel tubuh menyerang jaringan tubuh sendiri",
+            "antibodi IgE pada sel mast mengikat alergen sehingga sel mast melepaskan histamin",
+            "serbuk sari merupakan virus yang bereplikasi di saluran napas"
+          ],
+          "answer": [3],
+          "explanation": "Pada alergi, paparan pertama membentuk IgE yang menempel pada sel mast. Paparan berikutnya membuat alergen berikatan dengan IgE, dan sel mast melepaskan histamin yang menyebabkan bersin, gatal, dan peradangan. Menyerang jaringan sendiri adalah autoimun."
+        },
+        {
+          "body": "Petani anggur menyemprotkan hormon tertentu pada bunga sehingga terbentuk buah tanpa biji (partenokarpi) yang lebih besar. Hormon tersebut adalah …",
+          "options": ["asam absisat", "etilen", "sitokinin", "kalin", "giberelin"],
+          "answer": [4],
+          "explanation": "Giberelin dapat memicu pembentukan buah tanpa pembuahan (partenokarpi) dan memperbesar ukuran buah anggur. Etilen berperan dalam pematangan buah, asam absisat dalam dormansi dan penutupan stomata, dan sitokinin dalam pembelahan sel."
+        },
+        {
+          "body": "<p>Aktivitas enzim pepsin diukur pada berbagai pH:</p><table><thead><tr><th>pH</th><th>1</th><th>2</th><th>4</th><th>7</th><th>9</th></tr></thead><tbody><tr><td>Aktivitas relatif (%)</td><td>70</td><td>100</td><td>40</td><td>2</td><td>0</td></tr></tbody></table><p>Simpulan yang paling tepat berdasarkan data tersebut adalah …</p>",
+          "options": [
+            "Pepsin bekerja optimal pada pH netral seperti di usus halus.",
+            "Pepsin bekerja optimal pada suasana sangat asam, sesuai kondisi lambung.",
+            "Aktivitas pepsin meningkat seiring kenaikan pH.",
+            "Pepsin tidak dipengaruhi pH.",
+            "Pepsin bekerja optimal pada suasana basa seperti di mulut."
+          ],
+          "answer": [1],
+          "explanation": "Aktivitas tertinggi terjadi pada pH 2 dan hampir nol pada pH ≥ 7. Ini sesuai dengan lingkungan lambung yang sangat asam (HCl). Di luar pH optimum, struktur situs aktif enzim berubah sehingga aktivitas turun."
+        },
+        {
+          "body": "Manakah pasangan produk dan prosesnya yang <b>tepat</b>?",
+          "options": [
+            "Tempe dibuat dengan bantuan jamur <i>Rhizopus</i> melalui bioteknologi konvensional.",
+            "Tanaman Bt tahan hama dihasilkan dengan rekayasa genetika.",
+            "Yoghurt dibuat dengan bantuan bakteri asam laktat seperti <i>Lactobacillus</i>.",
+            "Domba Dolly dihasilkan melalui fertilisasi sel telur dan sperma secara alami."
+          ],
+          "answer": [0, 1, 2],
+          "explanation": "Tempe (<i>Rhizopus</i>) dan yoghurt (<i>Lactobacillus</i>, <i>Streptococcus</i>) adalah bioteknologi konvensional berbasis fermentasi. Tanaman Bt membawa gen toksin dari <i>Bacillus thuringiensis</i> (rekayasa genetika). Domba Dolly dihasilkan melalui kloning transfer inti sel somatik, bukan fertilisasi."
+        }
+      ]
+    }
+  ]
+}

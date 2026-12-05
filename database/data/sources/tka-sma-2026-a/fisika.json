@@ -1,0 +1,182 @@
+{
+  "subject": "fisika",
+  "duration_minutes": 60,
+  "groups": [
+    {
+      "stimulus": "<p>Gunakan g = 10 m/s² jika tidak dinyatakan lain.</p>",
+      "questions": [
+        {
+          "body": "<p>Sebuah mobil mula-mula diam, lalu dipercepat 2 m/s² selama 5 s. Mobil kemudian bergerak dengan kecepatan tetap selama 10 s, lalu direm beraturan hingga berhenti dalam 4 s.</p><p>Jarak total yang ditempuh mobil adalah …</p>",
+          "options": ["125 m", "135 m", "145 m", "155 m", "165 m"],
+          "answer": [2],
+          "explanation": "Tahap 1: v = 2·5 = 10 m/s, s₁ = ½·2·5² = 25 m. Tahap 2: s₂ = 10·10 = 100 m. Tahap 3 (perlambatan beraturan 10 → 0 m/s dalam 4 s): s₃ = ½(10 + 0)·4 = 20 m. Total = 145 m. (165 m diperoleh jika tahap 3 dihitung 10·4 tanpa memperhitungkan perlambatan.)"
+        },
+        {
+          "body": "<p>Seorang pemain menendang bola di lapangan datar dengan kecepatan awal 20 m/s dan sudut elevasi 30°. Hambatan udara diabaikan.</p><p>Jarak mendatar bola saat pertama kali menyentuh tanah adalah …</p>",
+          "options": ["10√3 m", "20 m", "40 m", "20√3 m", "40√3 m"],
+          "answer": [3],
+          "explanation": "R = v₀² sin 2θ / g = 20² · sin 60° / 10 = 400 · ½√3 / 10 = 20√3 m (≈ 34,6 m). Alternatif: waktu di udara t = 2v₀ sin θ / g = 2 s, jarak = v₀ cos θ · t = 10√3 · 2 = 20√3 m."
+        },
+        {
+          "body": "<p>Balok A (2 kg) di atas meja mendatar dihubungkan dengan tali melalui katrol licin ke balok B (3 kg) yang tergantung. Koefisien gesekan kinetik antara balok A dan meja 0,2. Massa tali dan katrol diabaikan.</p><p>Besar tegangan tali saat sistem bergerak adalah …</p>",
+          "options": ["12,0 N", "14,4 N", "16,0 N", "18,0 N", "30,0 N"],
+          "answer": [1],
+          "explanation": "Gaya gesek pada A: f = μ m_A g = 0,2 · 2 · 10 = 4 N. a = (m_B g − f)/(m_A + m_B) = (30 − 4)/5 = 5,2 m/s². Pada B: m_B g − T = m_B a → T = 3(10 − 5,2) = 14,4 N. Cek pada A: T − f = m_A a → 14,4 − 4 = 10,4 = 2 · 5,2 ✓."
+        },
+        {
+          "body": "<p>Sebuah balok bermassa 5 kg dilepas dari keadaan diam pada bidang miring licin dengan sudut kemiringan 37° (sin 37° = 0,6; cos 37° = 0,8).</p><p>Manakah pernyataan yang <b>benar</b>?</p>",
+          "options": [
+            "Percepatan balok sepanjang bidang miring adalah 6 m/s².",
+            "Jika massa balok dijadikan dua kali, percepatannya menjadi 3 m/s².",
+            "Besar gaya normal yang bekerja pada balok adalah 40 N.",
+            "Jika bidang miring diganti dengan bidang kasar (μ<sub>k</sub> = 0,25), percepatan balok menjadi 4 m/s²."
+          ],
+          "answer": [0, 2, 3],
+          "explanation": "Pada bidang licin a = g sin θ = 6 m/s², tidak bergantung massa (pernyataan massa dua kali salah). N = mg cos θ = 5 · 10 · 0,8 = 40 N. Dengan gesekan: a = g(sin θ − μ cos θ) = 10(0,6 − 0,25 · 0,8) = 4 m/s²."
+        },
+        {
+          "body": "<p>Sebuah benda bermassa 2 kg dilepas dari ketinggian 5 m pada lintasan lengkung yang licin. Di dasar lintasan, benda meluncur di lantai mendatar kasar dengan koefisien gesekan kinetik 0,25 hingga berhenti.</p><p>Jarak yang ditempuh benda di lantai kasar adalah …</p>",
+          "options": ["5 m", "8 m", "10 m", "12,5 m", "20 m"],
+          "answer": [4],
+          "explanation": "Energi potensial awal seluruhnya habis oleh kerja gaya gesek: mgh = μ mg s → s = h/μ = 5 / 0,25 = 20 m. Massa benda tidak berpengaruh."
+        },
+        {
+          "body": "<p>Sebuah peluru bermassa 20 g ditembakkan mendatar dengan kecepatan 300 m/s ke sebuah balok kayu bermassa 1,98 kg yang digantung dengan tali (ayunan balistik). Peluru bersarang di dalam balok.</p><p>Ketinggian maksimum yang dicapai balok setelah tumbukan adalah …</p>",
+          "options": ["15 cm", "22,5 cm", "30 cm", "40 cm", "45 cm"],
+          "answer": [4],
+          "explanation": "Kekekalan momentum (tumbukan tidak lenting sama sekali): 0,02 · 300 = (0,02 + 1,98) v → v = 3 m/s. Kekekalan energi setelah tumbukan: h = v²/(2g) = 9/20 = 0,45 m = 45 cm. Energi kinetik tidak kekal saat tumbukan, sehingga tidak boleh langsung memakai kecepatan peluru."
+        },
+        {
+          "body": "<p>Sebuah balok kayu terapung di air (ρ = 1.000 kg/m³) dengan 3/5 bagian volumenya tercelup. Balok yang sama kemudian diapungkan di minyak (ρ = 800 kg/m³).</p><p>Bagian volume balok yang tercelup di dalam minyak adalah …</p>",
+          "options": ["1/2", "3/5", "2/3", "3/4", "4/5"],
+          "answer": [3],
+          "explanation": "Terapung: ρ_benda · V = ρ_cair · V_celup. Di air: ρ_benda = 3/5 · 1.000 = 600 kg/m³. Di minyak: V_celup/V = 600/800 = 3/4. Cairan yang lebih ringan membuat bagian tercelup lebih besar."
+        },
+        {
+          "body": "<p>Air mengalir melalui pipa mendatar yang diameternya mengecil dari 4 cm menjadi 2 cm. Kecepatan air di bagian pipa yang besar 2 m/s (ρ air = 1.000 kg/m³).</p><p>Selisih tekanan antara bagian pipa besar dan pipa kecil adalah …</p>",
+          "options": ["30 kPa", "32 kPa", "60 kPa", "64 kPa", "120 kPa"],
+          "answer": [0],
+          "explanation": "Kontinuitas: v₂ = v₁ (d₁/d₂)² = 2 · 4 = 8 m/s. Bernoulli (mendatar): P₁ − P₂ = ½ρ(v₂² − v₁²) = 500 · (64 − 4) = 30.000 Pa = 30 kPa."
+        },
+        {
+          "body": "<p>Sebuah tangki air terbuka berdiri di atas lantai. Pada dinding tangki terdapat lubang kecil yang berada 1,8 m di bawah permukaan air dan 0,8 m di atas lantai.</p><p>Jarak mendatar tempat air dari lubang pertama kali mengenai lantai, diukur dari dinding tangki, adalah …</p>",
+          "options": ["0,8 m", "1,2 m", "1,6 m", "2,4 m", "3,6 m"],
+          "answer": [3],
+          "explanation": "Teorema Torricelli: v = √(2gh) = √(2 · 10 · 1,8) = 6 m/s. Waktu jatuh dari 0,8 m: t = √(2 · 0,8/10) = 0,4 s. Jarak mendatar x = v t = 6 · 0,4 = 2,4 m (sama dengan 2√(h₁h₂) = 2√(1,8 · 0,8))."
+        },
+        {
+          "body": "<p>Sebanyak 200 g air bersuhu 80 °C dicampur dengan 300 g air bersuhu 20 °C dalam wadah yang dianggap tidak menyerap kalor.</p><p>Suhu akhir campuran adalah …</p>",
+          "options": ["44 °C", "48 °C", "50 °C", "56 °C", "60 °C"],
+          "answer": [0],
+          "explanation": "Asas Black: 200 · (80 − T) = 300 · (T − 20) → 16.000 − 200T = 300T − 6.000 → 500T = 22.000 → T = 44 °C. Nilai 50 °C adalah rata-rata biasa yang mengabaikan perbedaan massa."
+        },
+        {
+          "body": "<p>Es bermassa 100 g bersuhu −10 °C dipanaskan hingga seluruhnya menjadi air bersuhu 20 °C. Diketahui kalor jenis es 0,5 kal/g°C, kalor lebur es 80 kal/g, dan kalor jenis air 1 kal/g°C.</p><p>Kalor total yang diperlukan adalah …</p>",
+          "options": ["2,5 kkal", "9,5 kkal", "10,0 kkal", "10,5 kkal", "11,0 kkal"],
+          "answer": [3],
+          "explanation": "Q₁ (es −10 → 0 °C) = 100 · 0,5 · 10 = 500 kal. Q₂ (melebur) = 100 · 80 = 8.000 kal. Q₃ (air 0 → 20 °C) = 100 · 1 · 20 = 2.000 kal. Total 10.500 kal = 10,5 kkal."
+        },
+        {
+          "body": "<p>Sebuah mesin Carnot bekerja di antara reservoir bersuhu 600 K dan 300 K. Setiap siklus mesin menghasilkan usaha 2.000 J.</p><p>Manakah pernyataan yang <b>benar</b>?</p>",
+          "options": [
+            "Menaikkan suhu reservoir rendah akan menaikkan efisiensi mesin.",
+            "Efisiensi mesin adalah 50%.",
+            "Kalor yang dibuang ke reservoir rendah setiap siklus adalah 2.000 J.",
+            "Agar efisiensinya 60% dengan suhu reservoir tinggi tetap, suhu reservoir rendah harus diturunkan menjadi 240 K."
+          ],
+          "answer": [1, 2, 3],
+          "explanation": "η = 1 − T₂/T₁ = 1 − 300/600 = 50%. Q₁ = W/η = 4.000 J, sehingga Q₂ = Q₁ − W = 2.000 J. Untuk η = 60%: T₂ = (1 − 0,6) · 600 = 240 K. Menaikkan T₂ memperkecil selisih suhu, sehingga efisiensi justru turun."
+        },
+        {
+          "body": "<p>Gas ideal di dalam tabung tertutup (volume tetap) bersuhu 27 °C dan bertekanan 2 atm. Tabung kemudian terpapar sinar matahari hingga suhu gas menjadi 127 °C.</p><p>Tekanan gas sekarang mendekati …</p>",
+          "options": ["1,50 atm", "2,25 atm", "2,67 atm", "3,00 atm", "9,41 atm"],
+          "answer": [2],
+          "explanation": "Isokhorik: P₁/T₁ = P₂/T₂ dengan suhu mutlak. P₂ = 2 · (400/300) ≈ 2,67 atm. Nilai 9,41 atm muncul jika suhu dipakai dalam °C (2 · 127/27), padahal hukum gas memerlukan kelvin."
+        },
+        {
+          "body": "<p>Persamaan simpangan gelombang berjalan pada seutas tali adalah y = 0,05 sin (4πt − 0,5πx), dengan y dan x dalam meter serta t dalam sekon.</p><p>Manakah pernyataan yang <b>benar</b>?</p>",
+          "options": [
+            "Amplitudo gelombang adalah 5 cm.",
+            "Frekuensi gelombang adalah 2 Hz.",
+            "Panjang gelombang adalah 2 m.",
+            "Cepat rambat gelombang adalah 8 m/s.",
+            "Gelombang merambat ke arah sumbu x negatif."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "A = 0,05 m = 5 cm. ω = 4π → f = 2 Hz. k = 0,5π → λ = 2π/k = 4 m (bukan 2 m). v = ω/k = 8 m/s (= λf). Bentuk sin(ωt − kx) menunjukkan gelombang merambat ke arah x positif."
+        },
+        {
+          "body": "<p>Sebuah ambulans membunyikan sirene berfrekuensi 680 Hz sambil bergerak mendekati seorang pejalan kaki yang diam dengan kecepatan 20 m/s. Cepat rambat bunyi di udara 340 m/s.</p><p>Frekuensi sirene yang didengar pejalan kaki adalah …</p>",
+          "options": ["640 Hz", "660 Hz", "680 Hz", "700 Hz", "722,5 Hz"],
+          "answer": [4],
+          "explanation": "Efek Doppler, sumber mendekati pendengar diam: f_p = f_s · v/(v − v_s) = 680 · 340/320 = 722,5 Hz. Frekuensi terdengar lebih tinggi karena sumber mendekat."
+        },
+        {
+          "body": "<p>Taraf intensitas bunyi sebuah mesin diesel pada jarak 10 m adalah 60 dB. Bunyi menyebar ke segala arah (sumber titik).</p><p>Taraf intensitas bunyi mesin tersebut pada jarak 100 m adalah …</p>",
+          "options": ["40 dB", "45 dB", "50 dB", "54 dB", "57 dB"],
+          "answer": [0],
+          "explanation": "Untuk sumber titik I ∝ 1/r², sehingga TI₂ = TI₁ − 20 log (r₂/r₁) = 60 − 20 log 10 = 60 − 20 = 40 dB. Jawaban 50 dB muncul jika intensitas dianggap sebanding 1/r."
+        },
+        {
+          "body": "<p>Dua muatan listrik titik terpisah pada jarak r dan saling tolak-menolak dengan gaya F. Kemudian, besar masing-masing muatan dijadikan 2 kali semula dan jarak keduanya dijadikan 3 kali semula.</p><p>Gaya tolak-menolak kedua muatan sekarang adalah …</p>",
+          "options": ["2/3 F", "4/9 F", "4/3 F", "2/9 F", "9/4 F"],
+          "answer": [1],
+          "explanation": "F = kq₁q₂/r². F' = k(2q₁)(2q₂)/(3r)² = 4/9 · kq₁q₂/r² = 4/9 F."
+        },
+        {
+          "body": "<p>Resistor 6 Ω dan 3 Ω disusun paralel, lalu rangkaian paralel itu disusun seri dengan resistor 4 Ω. Ujung-ujung rangkaian dihubungkan ke baterai 12 V yang hambatan dalamnya diabaikan.</p><p>Kuat arus yang mengalir melalui resistor 3 Ω adalah …</p>",
+          "options": ["0,67 A", "1,00 A", "1,33 A", "2,00 A", "4,00 A"],
+          "answer": [2],
+          "explanation": "R paralel = (6·3)/(6+3) = 2 Ω; R total = 2 + 4 = 6 Ω; I total = 12/6 = 2 A. Tegangan pada rangkaian paralel = 2 A · 2 Ω = 4 V. Arus melalui 3 Ω = 4/3 ≈ 1,33 A (yang melalui 6 Ω = 0,67 A)."
+        },
+        {
+          "body": "<p>Sebuah lampu bertuliskan 60 W/220 V dipasang pada tegangan 110 V. Hambatan lampu dianggap tetap.</p><p>Daya yang diserap lampu adalah …</p>",
+          "options": ["15 W", "30 W", "60 W", "120 W", "240 W"],
+          "answer": [0],
+          "explanation": "R = V²/P = 220²/60. Pada 110 V: P' = V'²/R = (110/220)² · 60 = ¼ · 60 = 15 W. Daya tidak turun setengah karena daya sebanding kuadrat tegangan."
+        },
+        {
+          "body": "<p>Setiap hari sebuah rumah memakai: 4 lampu LED 10 W selama 10 jam, televisi 100 W selama 5 jam, dan penanak nasi 300 W selama 2 jam. Tarif listrik Rp1.500/kWh.</p><p>Biaya listrik rumah tersebut selama 30 hari adalah …</p>",
+          "options": ["Rp37.500", "Rp45.000", "Rp52.500", "Rp60.000", "Rp67.500"],
+          "answer": [4],
+          "explanation": "Energi per hari: lampu 4 · 10 · 10 = 400 Wh; TV 100 · 5 = 500 Wh; penanak nasi 300 · 2 = 600 Wh. Total 1.500 Wh = 1,5 kWh. Selama 30 hari: 45 kWh × Rp1.500 = Rp67.500."
+        },
+        {
+          "body": "<p>Sebuah kawat lurus panjang dialiri arus listrik 10 A (μ₀ = 4π × 10<sup>−7</sup> Wb/A·m).</p><p>Besar induksi magnetik pada titik yang berjarak 5 cm dari kawat adalah …</p>",
+          "options": ["2 × 10<sup>−5</sup> T", "4 × 10<sup>−5</sup> T", "4 × 10<sup>−6</sup> T", "2 × 10<sup>−6</sup> T", "8 × 10<sup>−5</sup> T"],
+          "answer": [1],
+          "explanation": "B = μ₀ I / (2πa) = (4π × 10<sup>−7</sup> · 10) / (2π · 0,05) = (2 × 10<sup>−6</sup>)/0,05 = 4 × 10<sup>−5</sup> T."
+        },
+        {
+          "body": "<p>Sebuah kumparan 200 lilitan berada dalam medan magnet. Fluks magnetik yang menembus kumparan berkurang dari 0,05 Wb menjadi 0,01 Wb dalam waktu 0,2 s.</p><p>Besar GGL induksi rata-rata pada kumparan adalah …</p>",
+          "options": ["4 V", "8 V", "20 V", "40 V", "80 V"],
+          "answer": [3],
+          "explanation": "Hukum Faraday: |ε| = N · ΔΦ/Δt = 200 · (0,05 − 0,01)/0,2 = 200 · 0,2 = 40 V."
+        },
+        {
+          "body": "<p>Siswa menyelidiki pengaruh panjang tali terhadap periode bandul sederhana. Mereka mengukur waktu 10 ayunan untuk panjang tali 20 cm, 40 cm, 60 cm, 80 cm, dan 100 cm dengan simpangan awal kecil.</p><p>Manakah pernyataan yang <b>tepat</b> tentang penyelidikan tersebut?</p>",
+          "options": [
+            "Variabel bebasnya adalah panjang tali.",
+            "Massa beban dan sudut simpangan awal sebaiknya dijaga tetap.",
+            "Variabel terikatnya adalah sudut simpangan awal.",
+            "Grafik kuadrat periode (T²) terhadap panjang tali (L) akan mendekati garis lurus."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "Panjang tali diubah-ubah (variabel bebas) dan periode diukur (variabel terikat). Massa dan simpangan awal adalah variabel kontrol. Dari T = 2π√(L/g), T² = (4π²/g) L, sehingga grafik T² terhadap L linear (gradiennya dapat dipakai menghitung g)."
+        },
+        {
+          "body": "<p>Sebuah panel surya seluas 2 m² menerima intensitas cahaya matahari rata-rata 800 W/m² selama 5 jam sehari. Efisiensi panel 20%.</p><p>Energi listrik yang dihasilkan panel dalam sehari adalah …</p>",
+          "options": ["0,32 kWh", "1,6 kWh", "3,2 kWh", "8,0 kWh", "16 kWh"],
+          "answer": [1],
+          "explanation": "Daya masuk = 800 · 2 = 1.600 W. Daya listrik = 20% · 1.600 = 320 W. Energi = 320 W · 5 h = 1.600 Wh = 1,6 kWh. Jawaban 8,0 kWh lupa memperhitungkan efisiensi."
+        },
+        {
+          "body": "<p>Seorang penyelam berada pada kedalaman 20 m di laut (ρ air laut = 1.025 kg/m³). Tekanan udara di permukaan laut 1,01 × 10<sup>5</sup> Pa.</p><p>Tekanan total (mutlak) yang dialami penyelam adalah …</p>",
+          "options": ["1,01 × 10<sup>5</sup> Pa", "2,05 × 10<sup>5</sup> Pa", "3,06 × 10<sup>5</sup> Pa", "4,10 × 10<sup>5</sup> Pa", "2,06 × 10<sup>6</sup> Pa"],
+          "answer": [2],
+          "explanation": "Tekanan hidrostatis = ρgh = 1.025 · 10 · 20 = 2,05 × 10<sup>5</sup> Pa. Tekanan mutlak = tekanan udara + hidrostatis = 1,01 × 10<sup>5</sup> + 2,05 × 10<sup>5</sup> ≈ 3,06 × 10<sup>5</sup> Pa, sekitar tiga kali tekanan di permukaan."
+        }
+      ]
+    }
+  ]
+}

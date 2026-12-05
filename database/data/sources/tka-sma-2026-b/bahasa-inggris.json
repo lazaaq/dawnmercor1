@@ -1,0 +1,402 @@
+{
+  "subject": "bahasa-inggris",
+  "duration_minutes": 75,
+  "groups": [
+    {
+      "stimulus": "<p><b>The Borrowed Violin</b></p><p>Ayu had practised for months for the regional music competition, but two days before the event, the neck of her old violin cracked. Her family could not afford a new one.</p><p>That evening, Mrs. Tan, the elderly woman who lived next door and rarely spoke to anyone, knocked on the door. In her hands was a worn violin case. “It belonged to my daughter,” she said quietly. “Nobody has played it for twenty years. Instruments are not meant to stay silent.”</p><p>Ayu hesitated. The violin looked expensive, and she was afraid of damaging it. But Mrs. Tan simply placed the case in her arms and walked back home.</p><p>On the day of the competition, Ayu did not win first prize. She came third. Still, when she walked off the stage, she saw a familiar figure in the back row: Mrs. Tan, wearing her best dress, clapping harder than anyone else in the hall.</p><p>The following Sunday, Ayu returned the violin. Mrs. Tan shook her head and pushed it back gently. “Play it for me on Sundays,” she said. “That is all the rent I ask.”</p>",
+      "questions": [
+        {
+          "body": "Why did Ayu hesitate to accept the violin?",
+          "options": [
+            "She did not like the sound of the violin.",
+            "She was afraid of damaging an instrument that looked expensive.",
+            "She had already bought a new violin.",
+            "She did not want to talk to Mrs. Tan.",
+            "She had decided not to join the competition."
+          ],
+          "answer": [1],
+          "explanation": "The text says: “The violin looked expensive, and she was afraid of damaging it.” Her own violin had cracked and her family could not afford a new one."
+        },
+        {
+          "body": "What does Mrs. Tan mean by saying “Instruments are not meant to stay silent”?",
+          "options": [
+            "The violin is too old to be played.",
+            "Ayu should practise more quietly.",
+            "She wants to sell the violin soon.",
+            "A violin should be played rather than kept unused.",
+            "Her daughter will come back to play it."
+          ],
+          "answer": [3],
+          "explanation": "The violin had not been played for twenty years. Mrs. Tan believes an instrument has value only when someone plays it, so she lends it to Ayu."
+        },
+        {
+          "body": "Which statements are <b>true</b> according to the story?",
+          "options": [
+            "Ayu’s violin was damaged two days before the competition.",
+            "Ayu won first prize in the competition.",
+            "Mrs. Tan came to watch Ayu perform.",
+            "Mrs. Tan asked Ayu to pay her money every month.",
+            "The violin had belonged to Mrs. Tan’s daughter."
+          ],
+          "answer": [0, 2, 4],
+          "explanation": "The violin cracked two days before the event, Mrs. Tan sat in the back row clapping, and she said the violin belonged to her daughter. Ayu came third, and the only “rent” Mrs. Tan asked for was music on Sundays."
+        },
+        {
+          "body": "What can be inferred about Mrs. Tan at the end of the story?",
+          "options": [
+            "She valued Ayu’s company and music more than the violin itself.",
+            "She was disappointed that Ayu did not win first prize.",
+            "She wanted the violin back as soon as possible.",
+            "She planned to teach Ayu to play the violin.",
+            "She was angry that Ayu returned the violin."
+          ],
+          "answer": [0],
+          "explanation": "A lonely neighbour who “rarely spoke to anyone” gives the violin away and asks only that Ayu play for her on Sundays. This shows she values the music and the relationship, not the object. Clapping “harder than anyone” shows she was proud, not disappointed."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>WE’RE HIRING — Weekend Library Assistant (Part-time)</b></p><p>Greenfield Community Library is looking for a friendly and organised weekend assistant.</p><p><b>Responsibilities:</b> shelve returned books, help visitors find materials, and run the children’s reading corner on Sunday mornings.</p><p><b>Requirements:</b> at least 17 years old; comfortable using a computer; good communication skills. Experience with children is an advantage but not required.</p><p><b>Working hours:</b> Saturday and Sunday, 8 a.m.–1 p.m.</p><p>Send your CV and a short letter explaining why you are interested to jobs@greenfieldlib.org before 30 June. Only shortlisted applicants will be contacted for an interview.</p>",
+      "questions": [
+        {
+          "body": "What is the main purpose of the text?",
+          "options": [
+            "To announce new library opening hours.",
+            "To invite children to a reading corner.",
+            "To find a part-time assistant to work at the library on weekends.",
+            "To explain how to borrow books from the library.",
+            "To ask volunteers to donate books."
+          ],
+          "answer": [2],
+          "explanation": "The heading “WE’RE HIRING” and the sections on responsibilities, requirements, working hours, and how to apply show that it is a job vacancy for a weekend assistant."
+        },
+        {
+          "body": "Which applicants meet <b>all</b> the stated requirements?",
+          "options": [
+            "An 18-year-old student who uses a computer every day and communicates well.",
+            "A 16-year-old who has experience teaching children.",
+            "A 20-year-old with good communication skills who is comfortable with computers but has never worked with children.",
+            "A 25-year-old with good computer skills who can only work on weekdays."
+          ],
+          "answer": [0, 2],
+          "explanation": "Required: age 17+, computer skills, and communication skills. Experience with children is optional. The 16-year-old is too young, and the job is on weekends, so someone who can only work on weekdays is unsuitable."
+        },
+        {
+          "body": "The phrase “an advantage but not required” means that experience with children …",
+          "options": [
+            "is the most important requirement",
+            "must be proven with a certificate",
+            "will be tested during the interview",
+            "is not allowed for this job",
+            "is helpful, but applicants without it can still apply"
+          ],
+          "answer": [4],
+          "explanation": "“Advantage” means something that helps an applicant, while “not required” means it is not a condition for applying. Applicants without such experience are still eligible."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Coral Bleaching</b></p><p>Coral reefs look like colourful rocks, but they are built by tiny animals called coral polyps. Most of their colour comes from microscopic algae that live inside the coral’s tissue. The relationship benefits both: the algae get shelter, while the coral receives up to 90 percent of its food from the sugars the algae produce through photosynthesis.</p><p>When seawater becomes too warm for several weeks, this partnership breaks down. Stressed corals expel the algae, and the white skeleton becomes visible through the transparent tissue. This is called coral bleaching. A bleached coral is not dead, but it is starving. If temperatures return to normal quickly, the algae can recolonise the coral. If the heat lasts too long, the coral dies and is soon covered by seaweed.</p><p>Bleaching events have become more frequent as ocean temperatures rise. Scientists warn that reefs need time to recover between events, usually ten years or more, but the gaps between marine heatwaves are getting shorter.</p>",
+      "questions": [
+        {
+          "body": "What is the text mainly about?",
+          "options": [
+            "What coral bleaching is, why it happens, and why it is a growing threat.",
+            "How to grow coral in an aquarium.",
+            "The different types of seaweed in the ocean.",
+            "Why coral reefs are popular with tourists.",
+            "How algae produce sugar through photosynthesis."
+          ],
+          "answer": [0],
+          "explanation": "Paragraph 1 explains the coral–algae relationship, paragraph 2 describes bleaching and its causes, and paragraph 3 explains why it is becoming more frequent and dangerous. Photosynthesis is only a supporting detail."
+        },
+        {
+          "body": "The word “expel” in paragraph 2 is closest in meaning to …",
+          "options": [
+            "absorb",
+            "push out",
+            "feed",
+            "protect",
+            "multiply"
+          ],
+          "answer": [1],
+          "explanation": "When the coral expels the algae, its white skeleton becomes visible, meaning the coloured algae are no longer inside. “Expel” means to force out or push out."
+        },
+        {
+          "body": "Why is a bleached coral described as “starving”?",
+          "options": [
+            "Because seaweed eats all its food.",
+            "Because warm water contains no nutrients.",
+            "Because its skeleton becomes too heavy.",
+            "Because it has lost the algae that provide most of its food.",
+            "Because fish stop visiting the reef."
+          ],
+          "answer": [3],
+          "explanation": "Paragraph 1 says the coral gets up to 90 percent of its food from the algae. After the algae are expelled, the coral loses this main food source, so it is starving, though not yet dead."
+        },
+        {
+          "body": "Which conclusions are <b>supported</b> by the text?",
+          "options": [
+            "A bleached coral can still survive if the water cools down quickly.",
+            "The colour of coral comes mostly from its skeleton.",
+            "Shorter gaps between heatwaves make it harder for reefs to recover.",
+            "The algae also benefit from living inside the coral.",
+            "Coral bleaching happens mainly when the water is too cold."
+          ],
+          "answer": [0, 2, 3],
+          "explanation": "Paragraph 2: algae can recolonise if temperatures return to normal quickly. Paragraph 3: reefs need 10+ years to recover, but gaps are getting shorter. Paragraph 1: algae get shelter. The colour comes from algae (the skeleton is white), and bleaching is caused by warm water."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Should Homework Be Banned?</b></p><p>Homework has long been part of school life, but some educators now question its value.</p><p>Those who support homework argue that it helps students practise skills learned in class and develops habits such as time management. Teachers can also use homework to see which topics students still find difficult.</p><p>On the other hand, critics point out that too much homework leaves students with little time for rest, family, and physical activity. They also note that students without a quiet place to study or parents who can help are disadvantaged, so homework may widen the gap between students.</p><p>A middle path may be the best solution. Short, purposeful tasks that students can complete independently, such as reading or reviewing notes, may offer the benefits of practice without the drawbacks of long assignments.</p>",
+      "questions": [
+        {
+          "body": "What is the main purpose of the text?",
+          "options": [
+            "To tell a story about a student who refused to do homework.",
+            "To explain how to finish homework quickly.",
+            "To present arguments for and against homework before suggesting a solution.",
+            "To persuade the government to ban homework immediately.",
+            "To describe the history of homework."
+          ],
+          "answer": [2],
+          "explanation": "The text gives the supporters’ view (paragraph 2), the critics’ view (paragraph 3), and then a recommendation (paragraph 4). This is the structure of a discussion text."
+        },
+        {
+          "body": "Which of the following is an argument <b>against</b> homework mentioned in the text?",
+          "options": [
+            "It helps students practise skills learned in class.",
+            "It develops time-management habits.",
+            "It shows teachers which topics are difficult.",
+            "It can be done independently.",
+            "It may disadvantage students who lack support or a quiet place to study at home."
+          ],
+          "answer": [4],
+          "explanation": "Critics say students without a quiet place or parental help are disadvantaged, so homework may widen the gap between students. The first three options are arguments for homework."
+        },
+        {
+          "body": "What does the writer recommend?",
+          "options": [
+            "Banning all homework.",
+            "Giving short, purposeful tasks that students can complete on their own.",
+            "Giving more homework to improve discipline.",
+            "Letting parents decide the amount of homework.",
+            "Replacing homework with longer school hours."
+          ],
+          "answer": [1],
+          "explanation": "The last paragraph proposes “a middle path”: short, purposeful tasks such as reading or reviewing notes that students can complete independently."
+        },
+        {
+          "body": "Which statements are <b>consistent</b> with the text?",
+          "options": [
+            "The writer recommends banning homework completely.",
+            "Homework can help teachers identify topics students find difficult.",
+            "Critics believe heavy homework limits students’ time for physical activity.",
+            "The writer suggests tasks that students can do independently."
+          ],
+          "answer": [1, 2, 3],
+          "explanation": "Paragraph 2 mentions identifying difficult topics, paragraph 3 mentions less time for physical activity, and paragraph 4 suggests independent tasks. The writer proposes a middle path, not a complete ban."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p>Subject: Invitation – Science Club Open Day</p><p>Dear parents and guardians,</p><p>The Science Club of SMA Harapan Bangsa is pleased to invite you to our Open Day on Saturday, 16 August, from 9 a.m. to 12 noon in the school hall.</p><p>Students will present projects they have worked on this semester, including a solar-powered phone charger, a water-quality test kit, and a small weather station. At 10.30 a.m., our guest speaker, Dr. Laila Hasan from the National Research Agency, will give a short talk on careers in science.</p><p>Light refreshments will be served. As seating for the talk is limited to 80 people, please confirm your attendance by replying to this email before 12 August.</p><p>We look forward to seeing you.</p><p>Warm regards,<br>Rio Santoso<br>Chair of the Science Club</p>",
+      "questions": [
+        {
+          "body": "What is the purpose of the email?",
+          "options": [
+            "To invite parents and guardians to the Science Club Open Day.",
+            "To ask parents to donate money for science projects.",
+            "To announce the winners of a science competition.",
+            "To invite students to join the Science Club.",
+            "To inform parents that the school hall is being renovated."
+          ],
+          "answer": [0],
+          "explanation": "The email opens with “pleased to invite you to our Open Day” and gives the date, time, place, programme, and how to confirm attendance."
+        },
+        {
+          "body": "Why are parents asked to reply before 12 August?",
+          "options": [
+            "Because the projects must be submitted by then.",
+            "Because the event has been moved to 12 August.",
+            "Because refreshments must be paid for in advance.",
+            "Because the number of seats for the talk is limited.",
+            "Because the guest speaker needs a list of questions."
+          ],
+          "answer": [3],
+          "explanation": "The email states: “As seating for the talk is limited to 80 people, please confirm your attendance … before 12 August.”"
+        },
+        {
+          "body": "What will happen at 10.30 a.m.?",
+          "options": [
+            "Students will start presenting their projects.",
+            "Refreshments will be served to the guests.",
+            "A guest speaker will give a talk about careers in science.",
+            "The Open Day will end.",
+            "Parents will test the weather station."
+          ],
+          "answer": [2],
+          "explanation": "“At 10.30 a.m., our guest speaker, Dr. Laila Hasan … will give a short talk on careers in science.” Project presentations take place throughout the event, which runs until 12 noon."
+        },
+        {
+          "body": "Which statements are <b>true</b> according to the email?",
+          "options": [
+            "The Open Day will be held in the school hall.",
+            "The Open Day lasts the whole day.",
+            "One of the projects is a small weather station.",
+            "The guest speaker is a student of the school.",
+            "Refreshments will be provided."
+          ],
+          "answer": [0, 2, 4],
+          "explanation": "The event is in the school hall, the projects include a small weather station, and light refreshments will be served. It runs only from 9 a.m. to 12 noon, and the speaker is from the National Research Agency."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>How Students Get to School: Survey of 500 Students at SMA Nusa Bakti</b></p><table><thead><tr><th>Mode of transport</th><th>2023 (%)</th><th>2026 (%)</th></tr></thead><tbody><tr><td>Riding a motorbike themselves</td><td>34</td><td>22</td></tr><tr><td>Dropped off by parents</td><td>28</td><td>25</td></tr><tr><td>School bus</td><td>10</td><td>24</td></tr><tr><td>Bicycle</td><td>8</td><td>13</td></tr><tr><td>Walking</td><td>20</td><td>16</td></tr></tbody></table><p>Notes: The school bus service was expanded from 2 to 5 routes in 2024. Since 2025, students under 17 have not been allowed to ride motorbikes to school.</p>",
+      "questions": [
+        {
+          "body": "Which mode of transport increased the most from 2023 to 2026?",
+          "options": [
+            "Bicycle",
+            "Walking",
+            "Dropped off by parents",
+            "Riding a motorbike",
+            "School bus"
+          ],
+          "answer": [4],
+          "explanation": "School bus: 10% → 24% (+14 points). Bicycle increased by only 5 points, while walking, parents dropping off, and motorbikes decreased."
+        },
+        {
+          "body": "Which explanation is best supported by the information given?",
+          "options": [
+            "Students prefer walking because it is healthier.",
+            "The expansion of bus routes probably contributed to the rise in school bus use.",
+            "Parents no longer have time to drive their children.",
+            "Bicycles became cheaper in 2025.",
+            "The school bus is free for all students."
+          ],
+          "answer": [1],
+          "explanation": "The notes say the bus service grew from 2 to 5 routes in 2024, which matches the large rise in bus use. The other options mention health, parents’ time, prices, and fees, none of which appear in the data or notes."
+        },
+        {
+          "body": "Which statements are <b>true</b> according to the survey?",
+          "options": [
+            "In 2026, the school bus was the second most common way to get to school.",
+            "The percentage of students who walk to school increased.",
+            "In 2026, 65 of the 500 students cycled to school.",
+            "The percentage of students dropped off by parents changed the most."
+          ],
+          "answer": [0, 2],
+          "explanation": "2026 order: parents 25%, school bus 24%, motorbike 22%, so the bus is second. 13% × 500 = 65 students cycled. Walking decreased (20% → 16%), and the biggest change was the school bus (+14 points), not parents (−3 points)."
+        },
+        {
+          "body": "A student claims, “Fewer students walk to school because the school bus is cheaper than walking.” What is the best response?",
+          "options": [
+            "The claim is correct because bus use increased.",
+            "The claim is correct because walking decreased by 4 points.",
+            "The claim is wrong because walking actually increased.",
+            "The survey gives no information about cost, so the reason cannot be concluded from these data.",
+            "The claim is wrong because motorbike use decreased."
+          ],
+          "answer": [3],
+          "explanation": "The data show that walking fell and bus use rose, but they contain no information about cost. Walking also costs nothing, so “cheaper than walking” is not logical. The reason cannot be concluded from this survey."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>How to Make a Simple Compost Bin</b></p><p><b>Materials:</b> a large plastic bucket with a lid, a drill, dry leaves, kitchen scraps (fruit and vegetable peels), and soil.</p><p><b>Steps:</b></p><ol><li>Drill several small holes in the bottom, sides, and lid of the bucket so that air can flow and excess water can drain.</li><li>Put a layer of dry leaves about 10 cm thick at the bottom.</li><li>Add a layer of kitchen scraps, then cover it with a thin layer of soil to reduce smells and flies.</li><li>Repeat the layers until the bucket is about three-quarters full.</li><li>Stir the contents once a week and keep them slightly moist, like a wrung-out sponge.</li><li>After six to eight weeks, the compost is ready when it is dark, crumbly, and smells like earth.</li></ol><p><b>Tip:</b> Do not add meat, bones, or oily food, as they attract pests and produce bad odours.</p>",
+      "questions": [
+        {
+          "body": "Why should holes be drilled in the bucket?",
+          "options": [
+            "To allow air to flow and extra water to drain.",
+            "To make the bucket lighter to carry.",
+            "To let insects enter and eat the scraps.",
+            "To check whether the compost is ready.",
+            "To add soil more easily."
+          ],
+          "answer": [0],
+          "explanation": "Step 1 says the holes are made “so that air can flow and excess water can drain.” Composting needs oxygen, and too much water causes bad smells."
+        },
+        {
+          "body": "What is the purpose of covering the kitchen scraps with a thin layer of soil?",
+          "options": [
+            "To make the compost darker.",
+            "To fill the bucket faster.",
+            "To reduce smells and flies.",
+            "To keep the compost completely dry.",
+            "To replace the dry leaves."
+          ],
+          "answer": [2],
+          "explanation": "Step 3: “cover it with a thin layer of soil to reduce smells and flies.”"
+        },
+        {
+          "body": "The phrase “slightly moist, like a wrung-out sponge” in step 5 means the compost should be …",
+          "options": [
+            "completely dry",
+            "covered with water",
+            "frozen",
+            "hot to the touch",
+            "a little damp but not dripping wet"
+          ],
+          "answer": [4],
+          "explanation": "A sponge that has been squeezed (wrung out) still feels damp, but water no longer drips from it. The compost should have the same level of moisture."
+        },
+        {
+          "body": "Which items can be put into the compost bin according to the text?",
+          "options": [
+            "Chicken bones",
+            "Banana peels",
+            "Dry leaves",
+            "Leftover fried rice with a lot of oil",
+            "Vegetable scraps"
+          ],
+          "answer": [1, 2, 4],
+          "explanation": "Fruit peels, vegetable scraps, and dry leaves are listed as materials. Bones and oily food should not be added because they attract pests and produce bad odours."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Ines Lauw: The Engine Doctor</b></p><p>Ines Lauw grew up on a small island where electricity was available only six hours a day. As a teenager, she noticed that fishermen threw away broken boat engines because spare parts were expensive. She began repairing them in her uncle’s workshop and soon became known as the island’s “engine doctor”.</p><p>After winning a scholarship to study mechanical engineering, Ines designed a small turbine that generates electricity from tidal currents. The turbine is built from recycled boat parts, so local mechanics can maintain it. Today, it supplies power to a clinic and a school on her home island 24 hours a day.</p><p>“I did not invent anything new,” Ines once said. “I just looked at what people already had and asked what else it could do.”</p>",
+      "questions": [
+        {
+          "body": "What first led Ines to repair engines?",
+          "options": [
+            "She wanted to win a scholarship.",
+            "Her teacher gave her an engineering project.",
+            "The clinic on her island needed electricity.",
+            "She saw fishermen throwing away broken engines because spare parts were expensive.",
+            "She wanted to build a turbine."
+          ],
+          "answer": [3],
+          "explanation": "Paragraph 1: “she noticed that fishermen threw away broken boat engines because spare parts were expensive. She began repairing them…” The scholarship and turbine came later."
+        },
+        {
+          "body": "What does Ines’s statement at the end suggest?",
+          "options": [
+            "Inventions must always use brand-new materials.",
+            "She regrets not inventing something original.",
+            "Innovation can come from finding new uses for things that already exist.",
+            "Only engineers can solve problems on small islands.",
+            "Recycled parts are not reliable."
+          ],
+          "answer": [2],
+          "explanation": "She says she looked at “what people already had and asked what else it could do.” Her turbine reuses boat parts, so her idea of innovation is creative reuse of existing resources."
+        },
+        {
+          "body": "Which statements are <b>true</b> according to the text?",
+          "options": [
+            "Electricity on her island used to be available for only six hours a day.",
+            "Ines studied mechanical engineering on a scholarship.",
+            "The turbine is made from new imported parts.",
+            "The turbine supplies electricity to a clinic and a school."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "All three true statements are stated in the text. The turbine is built from recycled boat parts so that local mechanics can maintain it, not from new imported parts."
+        }
+      ]
+    }
+  ]
+}

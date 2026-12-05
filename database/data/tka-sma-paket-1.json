@@ -1,0 +1,1205 @@
+{
+  "tryout": {
+    "slug": "tka-sma-paket-1",
+    "title": "Tryout TKA SMA Paket 1",
+    "description": "Simulasi Tes Kemampuan Akademik SMA: 3 mapel wajib (Bahasa Indonesia, Matematika, Bahasa Inggris) dan 2 mapel pilihan sesuai minat.",
+    "elective_count": 2,
+    "is_published": true
+  },
+  "sections": [
+    {
+      "subject": "bahasa-indonesia",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "type": "single",
+          "stimulus": "<p>Indonesia menghasilkan jutaan ton sampah plastik setiap tahun. Sebagian besar sampah tersebut tidak terkelola dengan baik dan berakhir di sungai hingga laut. Kondisi ini mengancam biota laut dan kesehatan manusia karena mikroplastik dapat masuk ke rantai makanan. Oleh karena itu, pengurangan plastik sekali pakai dan peningkatan daur ulang menjadi langkah yang mendesak.</p>",
+          "body": "Gagasan utama paragraf tersebut adalah ...",
+          "explanation": "Paragraf diawali fakta lalu dampak, dan ditutup dengan ajakan penanganan. Gagasan yang mencakup seluruh isi adalah opsi B.",
+          "options": [
+            {
+              "body": "Indonesia menghasilkan banyak sampah plastik",
+              "correct": false
+            },
+            {
+              "body": "Sampah plastik yang tidak terkelola mengancam lingkungan dan kesehatan sehingga perlu ditangani segera",
+              "correct": true
+            },
+            {
+              "body": "Mikroplastik masuk ke rantai makanan",
+              "correct": false
+            },
+            {
+              "body": "Daur ulang plastik mahal",
+              "correct": false
+            },
+            {
+              "body": "Biota laut terancam punah",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": "<p>Indonesia menghasilkan jutaan ton sampah plastik setiap tahun. Sebagian besar sampah tersebut tidak terkelola dengan baik dan berakhir di sungai hingga laut. Kondisi ini mengancam biota laut dan kesehatan manusia karena mikroplastik dapat masuk ke rantai makanan. Oleh karena itu, pengurangan plastik sekali pakai dan peningkatan daur ulang menjadi langkah yang mendesak.</p>",
+          "body": "Simpulan yang tepat berdasarkan paragraf tersebut adalah ...",
+          "explanation": "Kalimat terakhir paragraf memuat simpulan: langkah mendesak berupa pengurangan plastik sekali pakai dan daur ulang.",
+          "options": [
+            {
+              "body": "Plastik sebaiknya dilarang total",
+              "correct": false
+            },
+            {
+              "body": "Laut Indonesia sudah tidak dapat dipulihkan",
+              "correct": false
+            },
+            {
+              "body": "Pengurangan plastik sekali pakai dan daur ulang perlu segera dilakukan",
+              "correct": true
+            },
+            {
+              "body": "Mikroplastik hanya berbahaya bagi ikan",
+              "correct": false
+            },
+            {
+              "body": "Sungai adalah sumber utama sampah plastik",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "complex",
+          "stimulus": "<p>Indonesia menghasilkan jutaan ton sampah plastik setiap tahun. Sebagian besar sampah tersebut tidak terkelola dengan baik dan berakhir di sungai hingga laut. Kondisi ini mengancam biota laut dan kesehatan manusia karena mikroplastik dapat masuk ke rantai makanan. Oleh karena itu, pengurangan plastik sekali pakai dan peningkatan daur ulang menjadi langkah yang mendesak.</p>",
+          "body": "Pilihlah <b>semua</b> pernyataan yang sesuai dengan isi paragraf.",
+          "explanation": "Pernyataan C salah karena paragraf menyebut sampah berakhir di sungai hingga laut.",
+          "options": [
+            {
+              "body": "Sebagian besar sampah plastik tidak terkelola dengan baik",
+              "correct": true
+            },
+            {
+              "body": "Mikroplastik dapat masuk ke rantai makanan",
+              "correct": true
+            },
+            {
+              "body": "Sampah plastik hanya ditemukan di laut",
+              "correct": false
+            },
+            {
+              "body": "Daur ulang perlu ditingkatkan",
+              "correct": true
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Kalimat berikut yang efektif adalah ...",
+          "explanation": "Opsi C tidak mengandung pemborosan kata (para + bentuk ulang, agar supaya) dan subjeknya jelas.",
+          "options": [
+            {
+              "body": "Para siswa-siswa berkumpul di lapangan.",
+              "correct": false
+            },
+            {
+              "body": "Kepada peserta dimohon untuk mengisi daftar hadir.",
+              "correct": false
+            },
+            {
+              "body": "Peserta dimohon mengisi daftar hadir.",
+              "correct": true
+            },
+            {
+              "body": "Banyak para guru yang hadir dalam rapat.",
+              "correct": false
+            },
+            {
+              "body": "Agar supaya lulus, ia belajar giat.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Kata <i>signifikan</i> dalam kalimat \"Terjadi peningkatan signifikan pada nilai siswa\" bermakna ...",
+          "explanation": "Signifikan berarti penting atau berarti (KBBI).",
+          "options": [
+            {
+              "body": "sedikit",
+              "correct": false
+            },
+            {
+              "body": "berarti atau penting",
+              "correct": true
+            },
+            {
+              "body": "lambat",
+              "correct": false
+            },
+            {
+              "body": "tidak terduga",
+              "correct": false
+            },
+            {
+              "body": "sementara",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Hujan turun sangat deras. ___ pertandingan sepak bola ditunda. Konjungsi yang tepat untuk melengkapi kalimat tersebut adalah ...",
+          "explanation": "Hubungan kedua kalimat adalah sebab-akibat, sehingga konjungsi antarkalimat yang tepat adalah 'Oleh karena itu'.",
+          "options": [
+            {
+              "body": "Meskipun demikian,",
+              "correct": false
+            },
+            {
+              "body": "Oleh karena itu,",
+              "correct": true
+            },
+            {
+              "body": "Sebaliknya,",
+              "correct": false
+            },
+            {
+              "body": "Selain itu,",
+              "correct": false
+            },
+            {
+              "body": "Bahkan,",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "matematika",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Nilai x yang memenuhi persamaan 2x + 5 = 17 adalah ...",
+          "explanation": "2x = 17 − 5 = 12, sehingga x = 6.",
+          "options": [
+            {
+              "body": "4",
+              "correct": false
+            },
+            {
+              "body": "5",
+              "correct": false
+            },
+            {
+              "body": "6",
+              "correct": true
+            },
+            {
+              "body": "7",
+              "correct": false
+            },
+            {
+              "body": "11",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Rata-rata dari data 70, 80, 90, dan 60 adalah ...",
+          "explanation": "(70 + 80 + 90 + 60) : 4 = 300 : 4 = 75.",
+          "options": [
+            {
+              "body": "70",
+              "correct": false
+            },
+            {
+              "body": "72,5",
+              "correct": false
+            },
+            {
+              "body": "75",
+              "correct": true
+            },
+            {
+              "body": "77,5",
+              "correct": false
+            },
+            {
+              "body": "80",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "complex",
+          "stimulus": null,
+          "body": "Pilihlah <b>semua</b> akar dari persamaan x² − 4x + 3 = 0.",
+          "explanation": "x² − 4x + 3 = (x − 1)(x − 3) = 0, sehingga x = 1 atau x = 3.",
+          "options": [
+            {
+              "body": "x = 1",
+              "correct": true
+            },
+            {
+              "body": "x = 3",
+              "correct": true
+            },
+            {
+              "body": "x = −1",
+              "correct": false
+            },
+            {
+              "body": "x = −3",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Sebuah dadu dilempar sekali. Peluang muncul mata dadu bilangan prima adalah ...",
+          "explanation": "Bilangan prima pada dadu: 2, 3, 5 (3 dari 6 kemungkinan) = 1/2.",
+          "options": [
+            {
+              "body": "1/6",
+              "correct": false
+            },
+            {
+              "body": "1/3",
+              "correct": false
+            },
+            {
+              "body": "1/2",
+              "correct": true
+            },
+            {
+              "body": "2/3",
+              "correct": false
+            },
+            {
+              "body": "5/6",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Suku ke-10 dari barisan aritmetika 3, 7, 11, 15, ... adalah ...",
+          "explanation": "U₁₀ = a + 9b = 3 + 9 × 4 = 39.",
+          "options": [
+            {
+              "body": "35",
+              "correct": false
+            },
+            {
+              "body": "39",
+              "correct": true
+            },
+            {
+              "body": "40",
+              "correct": false
+            },
+            {
+              "body": "43",
+              "correct": false
+            },
+            {
+              "body": "47",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Luas lingkaran dengan jari-jari 7 cm (π = 22/7) adalah ...",
+          "explanation": "L = πr² = 22/7 × 7 × 7 = 154 cm².",
+          "options": [
+            {
+              "body": "44 cm²",
+              "correct": false
+            },
+            {
+              "body": "88 cm²",
+              "correct": false
+            },
+            {
+              "body": "144 cm²",
+              "correct": false
+            },
+            {
+              "body": "154 cm²",
+              "correct": true
+            },
+            {
+              "body": "308 cm²",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "bahasa-inggris",
+      "duration_minutes": 30,
+      "questions": [
+        {
+          "type": "single",
+          "stimulus": "<p><b>Announcement</b></p><p>All students of grade 12 are invited to join the Science Fair on Saturday, 14 March, at the school hall. Each class must present one project. Registration closes on Wednesday. Please contact Mr. Arif in the science lab for more information.</p>",
+          "body": "What is the purpose of the text?",
+          "explanation": "The text is an announcement inviting grade 12 students to the Science Fair.",
+          "options": [
+            {
+              "body": "To describe the school hall",
+              "correct": false
+            },
+            {
+              "body": "To inform students about the Science Fair",
+              "correct": true
+            },
+            {
+              "body": "To explain how to make a project",
+              "correct": false
+            },
+            {
+              "body": "To introduce Mr. Arif",
+              "correct": false
+            },
+            {
+              "body": "To report the result of the Science Fair",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "complex",
+          "stimulus": "<p><b>Announcement</b></p><p>All students of grade 12 are invited to join the Science Fair on Saturday, 14 March, at the school hall. Each class must present one project. Registration closes on Wednesday. Please contact Mr. Arif in the science lab for more information.</p>",
+          "body": "Choose <b>all</b> statements that are TRUE according to the text.",
+          "explanation": "Registration closes on Wednesday, not Saturday.",
+          "options": [
+            {
+              "body": "The Science Fair is held on Saturday",
+              "correct": true
+            },
+            {
+              "body": "Each class must present one project",
+              "correct": true
+            },
+            {
+              "body": "Registration closes on Saturday",
+              "correct": false
+            },
+            {
+              "body": "Mr. Arif can give more information",
+              "correct": true
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "The word <i>reluctant</i> in \"He was reluctant to leave\" is closest in meaning to ...",
+          "explanation": "Reluctant = unwilling, not wanting to do something.",
+          "options": [
+            {
+              "body": "eager",
+              "correct": false
+            },
+            {
+              "body": "unwilling",
+              "correct": true
+            },
+            {
+              "body": "happy",
+              "correct": false
+            },
+            {
+              "body": "ready",
+              "correct": false
+            },
+            {
+              "body": "proud",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "If I had studied harder, I ___ the test.",
+          "explanation": "Conditional type 3: If + past perfect, would have + V3.",
+          "options": [
+            {
+              "body": "pass",
+              "correct": false
+            },
+            {
+              "body": "will pass",
+              "correct": false
+            },
+            {
+              "body": "would pass",
+              "correct": false
+            },
+            {
+              "body": "would have passed",
+              "correct": true
+            },
+            {
+              "body": "had passed",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "She has lived in Bandung ___ 2010.",
+          "explanation": "'Since' is used with a point in time in the present perfect.",
+          "options": [
+            {
+              "body": "for",
+              "correct": false
+            },
+            {
+              "body": "since",
+              "correct": true
+            },
+            {
+              "body": "at",
+              "correct": false
+            },
+            {
+              "body": "during",
+              "correct": false
+            },
+            {
+              "body": "on",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "\"The students ___ their homework when the teacher came.\"",
+          "explanation": "Past continuous for an action in progress interrupted by another past action.",
+          "options": [
+            {
+              "body": "do",
+              "correct": false
+            },
+            {
+              "body": "did",
+              "correct": false
+            },
+            {
+              "body": "were doing",
+              "correct": true
+            },
+            {
+              "body": "have done",
+              "correct": false
+            },
+            {
+              "body": "are doing",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "fisika",
+      "duration_minutes": 20,
+      "questions": [
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Sebuah mobil menempuh jarak 100 m dalam 20 s. Kelajuan rata-rata mobil adalah ...",
+          "explanation": "v = s/t = 100/20 = 5 m/s.",
+          "options": [
+            {
+              "body": "2 m/s",
+              "correct": false
+            },
+            {
+              "body": "5 m/s",
+              "correct": true
+            },
+            {
+              "body": "10 m/s",
+              "correct": false
+            },
+            {
+              "body": "20 m/s",
+              "correct": false
+            },
+            {
+              "body": "2.000 m/s",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Benda bermassa 2 kg dipercepat 3 m/s². Besar gaya yang bekerja adalah ...",
+          "explanation": "F = m × a = 2 × 3 = 6 N.",
+          "options": [
+            {
+              "body": "1,5 N",
+              "correct": false
+            },
+            {
+              "body": "5 N",
+              "correct": false
+            },
+            {
+              "body": "6 N",
+              "correct": true
+            },
+            {
+              "body": "9 N",
+              "correct": false
+            },
+            {
+              "body": "12 N",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "complex",
+          "stimulus": null,
+          "body": "Pilihlah <b>semua</b> yang termasuk besaran vektor.",
+          "explanation": "Besaran vektor memiliki nilai dan arah: kecepatan dan gaya.",
+          "options": [
+            {
+              "body": "Kecepatan",
+              "correct": true
+            },
+            {
+              "body": "Gaya",
+              "correct": true
+            },
+            {
+              "body": "Massa",
+              "correct": false
+            },
+            {
+              "body": "Suhu",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Energi kinetik benda bermassa 4 kg yang bergerak 3 m/s adalah ...",
+          "explanation": "Ek = ½mv² = ½ × 4 × 9 = 18 J.",
+          "options": [
+            {
+              "body": "6 J",
+              "correct": false
+            },
+            {
+              "body": "12 J",
+              "correct": false
+            },
+            {
+              "body": "18 J",
+              "correct": true
+            },
+            {
+              "body": "24 J",
+              "correct": false
+            },
+            {
+              "body": "36 J",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "kimia",
+      "duration_minutes": 20,
+      "questions": [
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Unsur dengan nomor atom 11 terletak pada golongan ...",
+          "explanation": "Konfigurasi 2 8 1: elektron valensi 1 → golongan IA.",
+          "options": [
+            {
+              "body": "IA",
+              "correct": true
+            },
+            {
+              "body": "IIA",
+              "correct": false
+            },
+            {
+              "body": "IIIA",
+              "correct": false
+            },
+            {
+              "body": "VIIA",
+              "correct": false
+            },
+            {
+              "body": "VIIIA",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "pH larutan HCl 0,01 M adalah ...",
+          "explanation": "[H⁺] = 10⁻² M sehingga pH = 2.",
+          "options": [
+            {
+              "body": "1",
+              "correct": false
+            },
+            {
+              "body": "2",
+              "correct": true
+            },
+            {
+              "body": "3",
+              "correct": false
+            },
+            {
+              "body": "12",
+              "correct": false
+            },
+            {
+              "body": "13",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "complex",
+          "stimulus": null,
+          "body": "Pilihlah <b>semua</b> senyawa ion.",
+          "explanation": "NaCl dan KBr terbentuk dari logam dan nonlogam (ikatan ion); H₂O dan CO₂ kovalen.",
+          "options": [
+            {
+              "body": "NaCl",
+              "correct": true
+            },
+            {
+              "body": "KBr",
+              "correct": true
+            },
+            {
+              "body": "H₂O",
+              "correct": false
+            },
+            {
+              "body": "CO₂",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Massa molekul relatif (Mr) H₂O jika Ar H = 1 dan O = 16 adalah ...",
+          "explanation": "Mr = 2(1) + 16 = 18.",
+          "options": [
+            {
+              "body": "17",
+              "correct": false
+            },
+            {
+              "body": "18",
+              "correct": true
+            },
+            {
+              "body": "19",
+              "correct": false
+            },
+            {
+              "body": "32",
+              "correct": false
+            },
+            {
+              "body": "34",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "biologi",
+      "duration_minutes": 20,
+      "questions": [
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Organel sel yang berfungsi sebagai tempat respirasi sel dan penghasil energi adalah ...",
+          "explanation": "Mitokondria adalah tempat respirasi sel yang menghasilkan ATP.",
+          "options": [
+            {
+              "body": "Ribosom",
+              "correct": false
+            },
+            {
+              "body": "Mitokondria",
+              "correct": true
+            },
+            {
+              "body": "Lisosom",
+              "correct": false
+            },
+            {
+              "body": "Badan Golgi",
+              "correct": false
+            },
+            {
+              "body": "Vakuola",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "complex",
+          "stimulus": null,
+          "body": "Pilihlah <b>semua</b> hasil dari fotosintesis.",
+          "explanation": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. CO₂ dan air adalah bahan baku.",
+          "options": [
+            {
+              "body": "Oksigen",
+              "correct": true
+            },
+            {
+              "body": "Glukosa",
+              "correct": true
+            },
+            {
+              "body": "Karbon dioksida",
+              "correct": false
+            },
+            {
+              "body": "Air",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Pembuluh darah yang membawa darah keluar dari jantung adalah ...",
+          "explanation": "Arteri membawa darah meninggalkan jantung.",
+          "options": [
+            {
+              "body": "Vena",
+              "correct": false
+            },
+            {
+              "body": "Kapiler",
+              "correct": false
+            },
+            {
+              "body": "Arteri",
+              "correct": true
+            },
+            {
+              "body": "Venula",
+              "correct": false
+            },
+            {
+              "body": "Limfa",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Persilangan Aa × Aa (A dominan penuh) menghasilkan rasio fenotipe ...",
+          "explanation": "Genotipe AA : Aa : aa = 1 : 2 : 1, fenotipe dominan : resesif = 3 : 1.",
+          "options": [
+            {
+              "body": "1 : 1",
+              "correct": false
+            },
+            {
+              "body": "1 : 2 : 1",
+              "correct": false
+            },
+            {
+              "body": "2 : 1",
+              "correct": false
+            },
+            {
+              "body": "3 : 1",
+              "correct": true
+            },
+            {
+              "body": "9 : 3 : 3 : 1",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "ekonomi",
+      "duration_minutes": 20,
+      "questions": [
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Menurut hukum permintaan, jika harga suatu barang naik (ceteris paribus), maka ...",
+          "explanation": "Hubungan harga dan jumlah yang diminta berbanding terbalik.",
+          "options": [
+            {
+              "body": "permintaan naik",
+              "correct": false
+            },
+            {
+              "body": "permintaan turun",
+              "correct": true
+            },
+            {
+              "body": "penawaran turun",
+              "correct": false
+            },
+            {
+              "body": "permintaan tetap",
+              "correct": false
+            },
+            {
+              "body": "harga keseimbangan turun",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Kenaikan harga barang secara umum dan terus-menerus disebut ...",
+          "explanation": "Inflasi adalah kenaikan tingkat harga umum secara terus-menerus.",
+          "options": [
+            {
+              "body": "Deflasi",
+              "correct": false
+            },
+            {
+              "body": "Inflasi",
+              "correct": true
+            },
+            {
+              "body": "Devaluasi",
+              "correct": false
+            },
+            {
+              "body": "Resesi",
+              "correct": false
+            },
+            {
+              "body": "Depresiasi",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "complex",
+          "stimulus": null,
+          "body": "Pilihlah <b>semua</b> yang termasuk faktor produksi.",
+          "explanation": "Harga jual bukan faktor produksi.",
+          "options": [
+            {
+              "body": "Tanah (sumber daya alam)",
+              "correct": true
+            },
+            {
+              "body": "Tenaga kerja",
+              "correct": true
+            },
+            {
+              "body": "Modal",
+              "correct": true
+            },
+            {
+              "body": "Harga jual",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Lembaga yang berwenang menjalankan kebijakan moneter di Indonesia adalah ...",
+          "explanation": "Kebijakan moneter dijalankan oleh Bank Indonesia sebagai bank sentral.",
+          "options": [
+            {
+              "body": "Kementerian Keuangan",
+              "correct": false
+            },
+            {
+              "body": "Bank Indonesia",
+              "correct": true
+            },
+            {
+              "body": "OJK",
+              "correct": false
+            },
+            {
+              "body": "BPS",
+              "correct": false
+            },
+            {
+              "body": "DPR",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "geografi",
+      "duration_minutes": 20,
+      "questions": [
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Garis lintang 0° disebut ...",
+          "explanation": "Lintang 0° adalah ekuator atau khatulistiwa.",
+          "options": [
+            {
+              "body": "Garis bujur utama",
+              "correct": false
+            },
+            {
+              "body": "Garis khatulistiwa",
+              "correct": true
+            },
+            {
+              "body": "Garis balik utara",
+              "correct": false
+            },
+            {
+              "body": "Garis balik selatan",
+              "correct": false
+            },
+            {
+              "body": "Garis penanggalan internasional",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Lapisan atmosfer tempat terjadinya fenomena cuaca adalah ...",
+          "explanation": "Hampir seluruh uap air dan proses cuaca berada di troposfer.",
+          "options": [
+            {
+              "body": "Troposfer",
+              "correct": true
+            },
+            {
+              "body": "Stratosfer",
+              "correct": false
+            },
+            {
+              "body": "Mesosfer",
+              "correct": false
+            },
+            {
+              "body": "Termosfer",
+              "correct": false
+            },
+            {
+              "body": "Eksosfer",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "complex",
+          "stimulus": null,
+          "body": "Pilihlah <b>semua</b> yang termasuk tenaga endogen.",
+          "explanation": "Erosi termasuk tenaga eksogen.",
+          "options": [
+            {
+              "body": "Vulkanisme",
+              "correct": true
+            },
+            {
+              "body": "Tektonisme",
+              "correct": true
+            },
+            {
+              "body": "Gempa bumi",
+              "correct": true
+            },
+            {
+              "body": "Erosi",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Jarak dua kota pada peta berskala 1 : 100.000 adalah 5 cm. Jarak sebenarnya adalah ...",
+          "explanation": "5 cm × 100.000 = 500.000 cm = 5 km.",
+          "options": [
+            {
+              "body": "0,5 km",
+              "correct": false
+            },
+            {
+              "body": "5 km",
+              "correct": true
+            },
+            {
+              "body": "50 km",
+              "correct": false
+            },
+            {
+              "body": "500 m",
+              "correct": false
+            },
+            {
+              "body": "50 m",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "sejarah",
+      "duration_minutes": 20,
+      "questions": [
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Proklamasi kemerdekaan Indonesia dibacakan pada tanggal ...",
+          "explanation": "Proklamasi dibacakan 17 Agustus 1945 di Jalan Pegangsaan Timur 56.",
+          "options": [
+            {
+              "body": "16 Agustus 1945",
+              "correct": false
+            },
+            {
+              "body": "17 Agustus 1945",
+              "correct": true
+            },
+            {
+              "body": "18 Agustus 1945",
+              "correct": false
+            },
+            {
+              "body": "1 Juni 1945",
+              "correct": false
+            },
+            {
+              "body": "28 Oktober 1928",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Sumpah Pemuda diikrarkan pada tahun ...",
+          "explanation": "Sumpah Pemuda diikrarkan 28 Oktober 1928.",
+          "options": [
+            {
+              "body": "1908",
+              "correct": false
+            },
+            {
+              "body": "1912",
+              "correct": false
+            },
+            {
+              "body": "1926",
+              "correct": false
+            },
+            {
+              "body": "1928",
+              "correct": true
+            },
+            {
+              "body": "1945",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "complex",
+          "stimulus": null,
+          "body": "Pilihlah <b>semua</b> tokoh yang menyampaikan gagasan dasar negara dalam sidang pertama BPUPKI.",
+          "explanation": "Gagasan dasar negara pada sidang 29 Mei–1 Juni 1945 disampaikan oleh Yamin, Soepomo, dan Soekarno.",
+          "options": [
+            {
+              "body": "Ir. Soekarno",
+              "correct": true
+            },
+            {
+              "body": "Mohammad Yamin",
+              "correct": true
+            },
+            {
+              "body": "Soepomo",
+              "correct": true
+            },
+            {
+              "body": "Ki Hajar Dewantara",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "stimulus": null,
+          "body": "Kerajaan bercorak Hindu tertua di Indonesia adalah ...",
+          "explanation": "Kerajaan Kutai di Kalimantan Timur dikenal dari prasasti Yupa (abad ke-4 M).",
+          "options": [
+            {
+              "body": "Majapahit",
+              "correct": false
+            },
+            {
+              "body": "Sriwijaya",
+              "correct": false
+            },
+            {
+              "body": "Kutai",
+              "correct": true
+            },
+            {
+              "body": "Tarumanegara",
+              "correct": false
+            },
+            {
+              "body": "Mataram Kuno",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

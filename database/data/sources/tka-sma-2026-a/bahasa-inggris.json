@@ -1,0 +1,401 @@
+{
+  "subject": "bahasa-inggris",
+  "duration_minutes": 75,
+  "groups": [
+    {
+      "stimulus": "<p><b>The Last Lamp</b></p><p>Every evening for forty years, Mr. Halim climbed the ninety-two steps of the Tanjung Batu lighthouse to light the lamp. When the government installed an automatic light in 2019, he was told his job was over. Most people expected him to move to the city with his son. Instead, he stayed in the small house at the foot of the tower.</p><p>Nadia, a twelve-year-old girl from the fishing village, often saw him sitting on the rocks with a notebook. One afternoon she asked what he was writing. “The names of the boats,” he said. “Every boat that came home safely while I was on duty.” The notebook had more than three thousand names.</p><p>A month later, a storm knocked out the power on the island, and the automatic light went dark. Nadia’s father was still at sea. Nadia ran to Mr. Halim’s house. Without a word, the old man took an oil lamp from his cupboard, climbed the steps more slowly than he once had, and kept the flame burning until dawn. In the morning, nine boats returned to the harbour. Mr. Halim opened his notebook and, with a shaking hand, added nine new names.</p>",
+      "questions": [
+        {
+          "body": "Why did Mr. Halim keep a notebook?",
+          "options": [
+            "To write a book about the history of the lighthouse.",
+            "To count how many times he climbed the steps.",
+            "To record the boats that returned safely while he was on duty.",
+            "To list the fishermen who owed him money.",
+            "To teach Nadia the names of different boats."
+          ],
+          "answer": [2],
+          "explanation": "Mr. Halim says he writes “the names of the boats… every boat that came home safely while I was on duty.” The notebook is a record of the boats his work helped guide home."
+        },
+        {
+          "body": "What can be inferred about Mr. Halim’s attitude toward his former job?",
+          "options": [
+            "He saw it as a responsibility to the fishermen, not just as work.",
+            "He was relieved when the automatic light replaced him.",
+            "He was angry with the government for installing the new light.",
+            "He wanted to be paid again for working during the storm.",
+            "He thought the job was too difficult for an old man."
+          ],
+          "answer": [0],
+          "explanation": "He keeps a record of every boat that returned safely and, years after losing the job, lights the lamp again “without a word” during the storm. These actions show he felt responsible for the fishermen’s safety. Nothing in the text suggests relief, anger, or a wish for payment."
+        },
+        {
+          "body": "Which of the following statements are <b>true</b> according to the story?",
+          "options": [
+            "The automatic light was installed in 2019.",
+            "Mr. Halim moved to the city to live with his son.",
+            "The storm caused the automatic light to stop working.",
+            "Nadia’s father was at sea when the storm happened.",
+            "Mr. Halim climbed the steps faster than he used to."
+          ],
+          "answer": [0, 2, 3],
+          "explanation": "True: the light was installed in 2019, the storm “knocked out the power” so the automatic light went dark, and Nadia’s father “was still at sea”. False: Mr. Halim stayed instead of moving, and he climbed “more slowly than he once had”."
+        },
+        {
+          "body": "What is the moral value of the story?",
+          "options": [
+            "Modern technology is always better than old methods.",
+            "Children should not go out during a storm.",
+            "Old people should live with their children in the city.",
+            "Keeping records is the most important part of any job.",
+            "Dedication to helping others does not have to end when an official role ends."
+          ],
+          "answer": [4],
+          "explanation": "Although Mr. Halim no longer had the job, he still acted to protect the fishermen when they needed him. The story values continued dedication, not technology or record-keeping for its own sake; in fact, the modern light failed."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>NOTICE — Riverside Public Library</b></p><p>From 2 to 27 February, the second floor of the library will be closed for renovation. During this period:</p><ul><li>The children’s section will move temporarily to the ground-floor meeting room.</li><li>Computers will be available for a maximum of 1 hour per person per day.</li><li>Borrowed books may be returned at the drop box near the main entrance, which is open 24 hours.</li><li>Study rooms cannot be booked. Group study is allowed in the garden area from 9 a.m. to 3 p.m.</li></ul><p>The library will remain open from 8 a.m. to 6 p.m. We apologise for the inconvenience.</p>",
+      "questions": [
+        {
+          "body": "What is the main purpose of the notice?",
+          "options": [
+            "To invite people to help renovate the library.",
+            "To inform visitors about temporary changes during the renovation.",
+            "To announce that the library will close for a month.",
+            "To explain the rules for borrowing books.",
+            "To advertise the new children’s section."
+          ],
+          "answer": [1],
+          "explanation": "The notice lists how services will change while the second floor is renovated (children’s section moved, computer limits, drop box, study areas). The library itself “will remain open”, so it is not closing for a month."
+        },
+        {
+          "body": "A group of students wants to study together at the library at 4 p.m. on 10 February. What will most likely happen?",
+          "options": [
+            "They can book a study room on the second floor.",
+            "They can study in the garden area until the library closes.",
+            "They can use the ground-floor meeting room for group study.",
+            "They will need to find another place, because study rooms cannot be booked and garden group study ends at 3 p.m.",
+            "They can use the computers together for as long as they want."
+          ],
+          "answer": [3],
+          "explanation": "During the renovation study rooms cannot be booked, and group study in the garden is allowed only from 9 a.m. to 3 p.m. At 4 p.m. neither option is available. The meeting room is used by the children’s section, and computers are limited to 1 hour per person."
+        },
+        {
+          "body": "On 15 February, which of the following can a visitor do?",
+          "options": [
+            "Return a borrowed book at 9 p.m. using the drop box.",
+            "Take a child to the children’s section on the second floor.",
+            "Use a library computer for two hours on the same day.",
+            "Enter the library at 8 a.m."
+          ],
+          "answer": [0, 3],
+          "explanation": "The drop box is open 24 hours, and the library opens at 8 a.m. during the renovation. The children’s section has moved to the ground floor, and computer use is limited to 1 hour per person per day."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Mangroves: Guardians of the Coast</b></p><p>Mangroves are trees and shrubs that grow in the salty, muddy water along tropical coastlines. Unlike most plants, they can survive in conditions that would kill other trees. Some species filter out up to 90 percent of the salt in seawater through their roots, while others get rid of salt through special glands in their leaves.</p><p>Their tangled roots do more than hold the trees in place. They slow down waves and trap sediment, which protects coastal villages from erosion and storm surges. The roots also create shelter for young fish, crabs, and shrimp; scientists estimate that a large share of the fish caught near tropical coasts spend part of their lives among mangroves.</p><p>Mangroves are also remarkable carbon stores. Because their soil is waterlogged, dead leaves and roots decompose very slowly, so carbon stays locked in the mud for centuries. Per hectare, mangrove forests can store several times more carbon than many tropical forests on land.</p><p>Despite these benefits, mangroves are disappearing as coastlines are cleared for shrimp ponds, ports, and housing. Once the trees are cleared, the stored carbon is released back into the atmosphere.</p>",
+      "questions": [
+        {
+          "body": "What is the main idea of the second paragraph?",
+          "options": [
+            "Mangrove roots protect the coast and provide shelter for marine animals.",
+            "Mangrove roots can filter salt from seawater.",
+            "Fishermen catch most of their fish among mangroves.",
+            "Storm surges often destroy coastal villages.",
+            "Sediment makes coastal water muddy."
+          ],
+          "answer": [0],
+          "explanation": "The paragraph opens with “Their tangled roots do more than hold the trees in place” and then gives two functions: protecting villages from erosion and storm surges, and sheltering young fish, crabs, and shrimp. Salt filtering is in paragraph 1."
+        },
+        {
+          "body": "The word “remarkable” in paragraph 3 is closest in meaning to …",
+          "options": [
+            "ordinary",
+            "impressive",
+            "fragile",
+            "temporary",
+            "expensive"
+          ],
+          "answer": [1],
+          "explanation": "“Remarkable” means worth noticing because it is unusual or impressive. The paragraph supports this by saying mangroves store several times more carbon than many land forests."
+        },
+        {
+          "body": "Why can mangrove soil keep carbon for a very long time?",
+          "options": [
+            "Because mangroves grow faster than other trees.",
+            "Because the salt in the water kills the bacteria in the soil completely.",
+            "Because mangrove leaves never fall off the trees.",
+            "Because the waterlogged soil makes dead plant material decompose very slowly.",
+            "Because fish and crabs eat the dead leaves and roots."
+          ],
+          "answer": [3],
+          "explanation": "Paragraph 3 states: “Because their soil is waterlogged, dead leaves and roots decompose very slowly, so carbon stays locked in the mud for centuries.”"
+        },
+        {
+          "body": "Which conclusions are <b>supported</b> by the text?",
+          "options": [
+            "Clearing mangroves can contribute to climate change.",
+            "Mangroves can only survive in fresh water.",
+            "Losing mangroves may reduce fish catches near tropical coasts.",
+            "All mangrove species remove salt in the same way.",
+            "Mangroves help reduce the damage caused by storm surges."
+          ],
+          "answer": [0, 2, 4],
+          "explanation": "Clearing releases stored carbon (paragraph 4); many fish spend part of their lives among mangroves, so losing them can reduce catches (paragraph 2); roots slow waves and protect against storm surges (paragraph 2). Mangroves grow in salty water, and species remove salt in different ways (roots or leaf glands)."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Should School Start Later?</b></p><p>Many secondary schools begin lessons as early as 6.30 a.m. Supporters of early start times argue that it gives students more time for activities in the afternoon. However, there are strong reasons to start school later.</p><p>First, the body clock of teenagers naturally shifts during puberty, so most teenagers find it hard to fall asleep before 11 p.m. When school starts early, they lose sleep they cannot easily make up. A study of several schools that moved their start time one hour later found that students slept, on average, 34 minutes more each night.</p><p>Second, better sleep is linked to better learning. Students who are well rested concentrate longer and remember information more effectively. Some schools that adopted later start times also reported fewer students arriving late.</p><p>Of course, a later start may create problems for parents who go to work early and for school bus schedules. These challenges are real, but they can be solved with careful planning. Students’ health and learning should come first.</p>",
+      "questions": [
+        {
+          "body": "What is the writer’s position on the issue?",
+          "options": [
+            "Schools should start as early as possible.",
+            "Students should sleep at school during the afternoon.",
+            "Schools should start later in the morning.",
+            "Parents should decide what time school starts.",
+            "School start times do not affect students."
+          ],
+          "answer": [2],
+          "explanation": "The thesis is stated at the end of paragraph 1: “there are strong reasons to start school later,” and repeated in the conclusion that students’ health and learning should come first."
+        },
+        {
+          "body": "What is the function of the sentence about the study in paragraph 2?",
+          "options": [
+            "To introduce the opposing argument.",
+            "To describe how teenagers’ body clocks work.",
+            "To show that the study was not reliable.",
+            "To conclude the whole text.",
+            "To provide evidence supporting the writer’s first argument."
+          ],
+          "answer": [4],
+          "explanation": "The first argument is that early start times cause teenagers to lose sleep. The study (34 more minutes of sleep after a later start) is data that supports this argument."
+        },
+        {
+          "body": "The phrase “These challenges” in the last paragraph refers to …",
+          "options": [
+            "problems for working parents and for bus schedules",
+            "students arriving late to school",
+            "teenagers’ difficulty falling asleep",
+            "afternoon activities at school",
+            "the results of the study"
+          ],
+          "answer": [0],
+          "explanation": "The previous sentence mentions problems “for parents who go to work early and for school bus schedules”. “These challenges” points back to those problems."
+        },
+        {
+          "body": "Which statements are <b>consistent</b> with the text?",
+          "options": [
+            "The writer acknowledges an argument from the opposing side.",
+            "Teenagers’ body clocks change during puberty.",
+            "The writer claims that a later start has no disadvantages.",
+            "Students in the study slept about one hour more each night."
+          ],
+          "answer": [0, 1],
+          "explanation": "The writer mentions that supporters of early starts value afternoon time, and admits a later start may cause problems. The body clock “naturally shifts during puberty”. The study found 34 minutes more sleep, not one hour, and the writer does not deny disadvantages."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Email 1</b></p><p>To: customercare@lumatech.co.id<br>Subject: Refund request for order #LT-20581</p><p>Dear Customer Care Team,</p><p>On 3 May I ordered a pair of wireless earphones from your online store. The package arrived on 9 May, three days later than promised. More importantly, the left earphone does not produce any sound, even after I followed every step in the troubleshooting guide.</p><p>I would like to return the product and receive a full refund rather than a replacement, as I need earphones for an online exam next week and cannot wait for another delivery.</p><p>I have attached photos of the product and the receipt. I look forward to your reply.</p><p>Regards,<br>Dimas Pratama</p><p><b>Email 2</b></p><p>Dear Mr. Pratama,</p><p>Thank you for contacting us, and we are sorry for the trouble. We have approved your request. Please return the earphones within 7 days using the prepaid shipping label attached to this email. Your refund will be transferred to your original payment method within 3 working days after we receive the item.</p><p>As an apology for the late delivery, we have also added a voucher worth Rp50,000 to your account.</p><p>Best regards,<br>Sari, LumaTech Customer Care</p>",
+      "questions": [
+        {
+          "body": "Why does Dimas ask for a refund instead of a replacement?",
+          "options": [
+            "He wants to buy a cheaper product.",
+            "He thinks the store sells low-quality products.",
+            "He has lost the receipt for the earphones.",
+            "He needs earphones soon and cannot wait for another delivery.",
+            "He wants to receive a voucher from the company."
+          ],
+          "answer": [3],
+          "explanation": "Dimas writes that he needs earphones “for an online exam next week and cannot wait for another delivery”. He actually attached the receipt, and the voucher was the company’s own idea."
+        },
+        {
+          "body": "What problems does Dimas report in his email?",
+          "options": [
+            "The wrong colour was sent and the box was damaged.",
+            "The package arrived late and one earphone does not work.",
+            "The price was higher than advertised and the delivery was late.",
+            "The troubleshooting guide was missing and the battery was weak.",
+            "The order was cancelled and the payment failed."
+          ],
+          "answer": [1],
+          "explanation": "He mentions two problems: the package arrived three days later than promised, and the left earphone produces no sound."
+        },
+        {
+          "body": "According to the reply, what should Dimas do next?",
+          "options": [
+            "Wait for a new pair of earphones to be delivered.",
+            "Send more photos of the damaged earphone.",
+            "Send the earphones back within 7 days using the prepaid label.",
+            "Use the voucher to buy another product first.",
+            "Call customer care to confirm the refund."
+          ],
+          "answer": [2],
+          "explanation": "Sari writes: “Please return the earphones within 7 days using the prepaid shipping label attached to this email.” The refund follows after the item is received."
+        },
+        {
+          "body": "Which statements are <b>true</b> based on the two emails?",
+          "options": [
+            "The company gave Dimas a voucher because the delivery was late.",
+            "Dimas will receive the refund before he sends the earphones back.",
+            "Dimas sent photos as evidence of the problem.",
+            "The company offered a replacement instead of a refund.",
+            "The refund will be sent to the payment method Dimas originally used."
+          ],
+          "answer": [0, 2, 4],
+          "explanation": "The voucher is “an apology for the late delivery”; Dimas attached photos of the product and receipt; the refund goes to the “original payment method”. The refund is paid after the item is received, and the company approved the refund, not a replacement."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Survey: Daily Screen Time of 400 Senior High School Students (2026)</b></p><table><thead><tr><th>Activity (average hours per day)</th><th>Weekdays</th><th>Weekends</th></tr></thead><tbody><tr><td>Social media</td><td>2.4</td><td>3.6</td></tr><tr><td>Online gaming</td><td>1.1</td><td>2.5</td></tr><tr><td>Studying online</td><td>1.5</td><td>0.6</td></tr><tr><td>Watching videos</td><td>1.2</td><td>2.0</td></tr><tr><td><b>Total</b></td><td><b>6.2</b></td><td><b>8.7</b></td></tr></tbody></table><p>Note: 71% of the students said they use their phones within 30 minutes before going to sleep.</p>",
+      "questions": [
+        {
+          "body": "Which activity shows the biggest increase from weekdays to weekends?",
+          "options": [
+            "Social media",
+            "Studying online",
+            "Watching videos",
+            "All activities increase equally",
+            "Online gaming"
+          ],
+          "answer": [4],
+          "explanation": "Increases: social media +1.2 hours, online gaming +1.4 hours, watching videos +0.8 hours. Studying online actually decreases (−0.9 hours). Online gaming has the biggest increase."
+        },
+        {
+          "body": "Which statement is <b>supported</b> by the data?",
+          "options": [
+            "Students do not study online on weekends.",
+            "Students spend less time studying online on weekends than on weekdays.",
+            "Most students play online games every day.",
+            "Students watch more videos than they use social media.",
+            "Screen time on weekends is twice as long as on weekdays."
+          ],
+          "answer": [1],
+          "explanation": "Studying online drops from 1.5 to 0.6 hours. The others are not supported: 0.6 hours is not zero, the table shows averages (not how many students play daily), social media is higher than videos, and 8.7 is not twice 6.2."
+        },
+        {
+          "body": "Which statements are <b>true</b> according to the survey?",
+          "options": [
+            "On weekdays, students spend more time on social media than on any other activity.",
+            "Total screen time on weekends is more than two hours higher than on weekdays.",
+            "Most of the students reported using their phones shortly before sleeping.",
+            "Studying online is the activity with the least time on weekdays."
+          ],
+          "answer": [0, 1, 2],
+          "explanation": "Social media (2.4 h) is the highest on weekdays; 8.7 − 6.2 = 2.5 hours; 71% is a majority. On weekdays the smallest activity is online gaming (1.1 h), not studying online (1.5 h)."
+        },
+        {
+          "body": "A teacher concludes, “Social media is the cause of students’ poor sleep.” Which response is the most appropriate?",
+          "options": [
+            "The conclusion is correct because social media has the highest screen time.",
+            "The conclusion is correct because 71% of students use phones before sleeping.",
+            "The conclusion is wrong because students only use social media on weekends.",
+            "The survey does not measure sleep quality or what students do before sleeping, so the conclusion is not supported.",
+            "The conclusion is wrong because online gaming increases the most."
+          ],
+          "answer": [3],
+          "explanation": "The survey reports time spent on activities and phone use before sleep, but it does not measure sleep quality or which app is used at night. A cause-and-effect claim needs evidence the data do not provide."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Students Turn Muddy River Water into Clean Water</b></p><p>KUPANG — Three students from a vocational school in Kupang have built a low-cost water filter that can turn muddy river water into water that is safe for washing and, after boiling, for drinking. The filter uses layers of sand, gravel, charcoal made from coconut shells, and a thin cloth.</p><p>The idea came after a long dry season in 2025, when many families in their village had to buy water from trucks at high prices. “We wanted something people could build themselves with materials from around the house,” said Yohana, one of the students.</p><p>Tests at a local health laboratory showed that the filter removed most of the mud and a large share of bacteria. However, the laboratory stressed that the water must still be boiled before drinking. The students are now teaching villagers how to build and clean the filters. Each filter costs less than Rp150,000 to make.</p>",
+      "questions": [
+        {
+          "body": "What led the students to create the water filter?",
+          "options": [
+            "A long dry season made families buy expensive water from trucks.",
+            "Their teacher gave them a science assignment.",
+            "The river in their village was polluted by a factory.",
+            "A health laboratory asked them to design a filter.",
+            "They wanted to win a national competition."
+          ],
+          "answer": [0],
+          "explanation": "The text says “The idea came after a long dry season in 2025, when many families in their village had to buy water from trucks at high prices.”"
+        },
+        {
+          "body": "According to the laboratory, what must people do before drinking the filtered water?",
+          "options": [
+            "Add more charcoal to the filter.",
+            "Filter the water twice.",
+            "Boil the water.",
+            "Let the water stand for one day.",
+            "Mix the water with rainwater."
+          ],
+          "answer": [2],
+          "explanation": "The laboratory “stressed that the water must still be boiled before drinking”, because the filter removes a large share, but not all, of the bacteria."
+        },
+        {
+          "body": "The word “stressed” in paragraph 3 is closest in meaning to …",
+          "options": [
+            "worried",
+            "denied",
+            "doubted",
+            "forgot",
+            "emphasized"
+          ],
+          "answer": [4],
+          "explanation": "In this context “stressed” means said something firmly to show it is important, that is, emphasized. It is not about feeling worried."
+        },
+        {
+          "body": "Which statements are <b>true</b> according to the news?",
+          "options": [
+            "The filter uses charcoal made from coconut shells.",
+            "The filtered water can be drunk safely without boiling.",
+            "The students are teaching villagers to build the filters.",
+            "Each filter costs more than Rp150,000 to make."
+          ],
+          "answer": [0, 2],
+          "explanation": "The filter includes “charcoal made from coconut shells”, and the students are “teaching villagers how to build and clean the filters”. The water must be boiled before drinking, and each filter costs less than Rp150,000."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Book Review: <i>The Salt Road</i></b></p><p><i>The Salt Road</i> follows Ratri, a seventeen-year-old who travels across three islands to find her missing brother. The first half of the novel is slow; the author spends many pages describing landscapes, and some readers may give up. Patient readers, however, will be rewarded. The second half is tense and moving, and the relationship between Ratri and the stranger who helps her is written with great warmth.</p><p>The novel’s greatest strength is its dialogue, which feels natural and is often funny. Its weakness is the ending, which is resolved too quickly after such a long build-up. Even so, <i>The Salt Road</i> is one of the most memorable young-adult novels of the year, and I would recommend it to readers who enjoy character-driven stories rather than fast action.</p>",
+      "questions": [
+        {
+          "body": "What is the reviewer’s overall opinion of the novel?",
+          "options": [
+            "Completely negative; the novel is not worth reading.",
+            "Generally positive, although the reviewer notes some weaknesses.",
+            "Neutral; the reviewer only summarizes the story.",
+            "Very negative about the characters but positive about the ending.",
+            "Positive only about the descriptions of landscapes."
+          ],
+          "answer": [1],
+          "explanation": "The reviewer calls it “one of the most memorable young-adult novels of the year” and recommends it, while criticising the slow first half and the rushed ending."
+        },
+        {
+          "body": "Which reader would the reviewer most likely recommend this book to?",
+          "options": [
+            "Someone who wants a short, fast-paced adventure.",
+            "Someone who only reads non-fiction.",
+            "Someone who dislikes stories about family.",
+            "Someone who enjoys stories focused on characters and relationships, even if the pace is slow.",
+            "Someone who prefers books with surprising, detailed endings."
+          ],
+          "answer": [3],
+          "explanation": "The reviewer recommends it “to readers who enjoy character-driven stories rather than fast action” and warns that the first half is slow and the ending is rushed."
+        },
+        {
+          "body": "According to the reviewer, which statements are <b>true</b>?",
+          "options": [
+            "The first half of the novel moves slowly.",
+            "The ending is the strongest part of the novel.",
+            "The dialogue feels natural and is sometimes humorous.",
+            "The novel is mainly suitable for readers who want fast action."
+          ],
+          "answer": [0, 2],
+          "explanation": "The reviewer says the first half is slow and that the dialogue is the greatest strength (“natural and often funny”). The ending is called a weakness, and the book is recommended for readers who prefer character-driven stories rather than fast action."
+        }
+      ]
+    }
+  ]
+}

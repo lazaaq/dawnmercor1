@@ -1,0 +1,17 @@
+# Edge proxy + HTTPS otomatis.
+# SITE_ADDRESS=":80" untuk HTTP lokal, atau isi domain (mis. tka.lanasa.web.id) untuk HTTPS Let's Encrypt.
+{$SITE_ADDRESS::80} {
+	encode zstd gzip
+
+	# Aset hasil build Vite boleh di-cache lama (nama file sudah ber-hash).
+	header /build/* Cache-Control "public, max-age=31536000, immutable"
+
+	# Load balancing ke semua replika service "app" (docker compose up --scale app=N).
+	reverse_proxy {
+		dynamic a app 8080 {
+			refresh 10s
+		}
+		lb_policy round_robin
+		lb_try_duration 5s
+	}
+}

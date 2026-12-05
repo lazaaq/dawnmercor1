@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .bg-dot-pattern {
+        background-image: radial-gradient(rgba(116, 128, 143, 0.3) 1.5px, transparent 1.5px);
+        background-size: 24px 24px;
+    }
+
+    .soal-content p {
+        margin-bottom: 0.5rem;
+    }
+
+    .soal-content img {
+        max-width: 100%;
+        border-radius: 0.75rem;
+    }
+
+    /* Tabel data & daftar pada stimulus soal (preflight Tailwind menghapus gaya bawaan). */
+    .soal-content table {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+        border-collapse: collapse;
+        margin: 0.5rem 0 0.75rem;
+        font-size: 0.875rem;
+    }
+
+    .soal-content th,
+    .soal-content td {
+        border: 1px solid #dbe4ee;
+        padding: 0.4rem 0.75rem;
+        text-align: left;
+        white-space: nowrap;
+    }
+
+    .soal-content th {
+        background: #eef6fc;
+        font-weight: 600;
+    }
+
+    .soal-content ul {
+        list-style: disc;
+        padding-left: 1.25rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .soal-content ol {
+        list-style: decimal;
+        padding-left: 1.25rem;
+        margin-bottom: 0.5rem;
+    }
+}
+
+input::-ms-reveal,
+input::-ms-clear {
+    display: none;
+}
+
+/* CKEditor di form soal: selaras dengan gaya input lain & kembalikan gaya daftar yang dihapus preflight Tailwind. */
+.rich-editor .ck.ck-editor__main > .ck-editor__editable {
+    min-height: 140px;
+    max-height: 480px;
+    overflow-y: auto;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    background: rgb(248 250 252 / 0.7);
+}
+
+.rich-editor .ck.ck-editor__main > .ck-editor__editable.ck-focused {
+    background: #fff;
+    border-color: #2a8ac9;
+    box-shadow: none;
+}
+
+.rich-editor .ck.ck-toolbar {
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+
+.rich-editor .ck-content ul,
+.soal-content ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+}
+
+.rich-editor .ck-content ol,
+.soal-content ol {
+    list-style: decimal;
+    padding-left: 1.25rem;
+}
+
+.soal-content figure.table {
+    margin: 0.5rem 0 0.75rem;
+}
+
+.soal-content blockquote {
+    border-left: 3px solid #dbe4ee;
+    padding-left: 0.75rem;
+    color: #475569;
+}
+
+.rich-editor .ck-content {
+    font-family: inherit;
+    font-size: 0.875rem;
+    line-height: 1.75;
+    color: #334155;
+}
+
+.rich-editor-compact .ck.ck-editor__main > .ck-editor__editable {
+    min-height: 56px;
+    max-height: 240px;
+}
+
+.rich-editor-compact .ck.ck-toolbar {
+    border-top-left-radius: 0.75rem;
+    border-top-right-radius: 0.75rem;
+}
+
+.rich-editor-compact .ck.ck-editor__main > .ck-editor__editable {
+    border-bottom-left-radius: 0.75rem;
+    border-bottom-right-radius: 0.75rem;
+}

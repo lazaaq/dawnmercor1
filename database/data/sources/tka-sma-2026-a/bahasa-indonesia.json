@@ -1,0 +1,404 @@
+{
+  "subject": "bahasa-indonesia",
+  "duration_minutes": 75,
+  "groups": [
+    {
+      "stimulus": "<p><b>Pulau Panas di Tengah Kota</b></p><p>(1) Pada siang hari yang terik, suhu di pusat kota sering terasa lebih panas daripada di pinggiran yang masih banyak ditumbuhi pepohonan. Selisihnya bisa mencapai 3–5 °C. Fenomena ini dikenal sebagai pulau panas perkotaan (<i>urban heat island</i>).</p><p>(2) Penyebab utamanya adalah perubahan permukaan lahan. Aspal, beton, dan atap seng menyerap radiasi matahari pada siang hari, lalu melepaskannya kembali secara perlahan pada malam hari. Akibatnya, udara kota tidak sempat mendingin. Di sisi lain, berkurangnya pohon dan ruang terbuka hijau membuat penguapan, yang seharusnya mendinginkan udara, berlangsung lebih sedikit.</p><p>(3) Aktivitas manusia memperparah keadaan. Mesin kendaraan, pendingin ruangan, dan pabrik melepaskan panas buangan ke udara. Ironisnya, makin panas udara kota, makin banyak pendingin ruangan dinyalakan, dan makin banyak pula panas buangan yang dihasilkan.</p><p>(4) Dampaknya tidak sepele. Konsumsi listrik melonjak, kualitas udara menurun karena pembentukan ozon permukaan berlangsung lebih cepat pada suhu tinggi, dan kelompok rentan seperti lansia lebih mudah mengalami kelelahan akibat panas. Beberapa kota mulai mengecat atap dengan warna terang, memperbanyak taman, dan menanam pohon di tepi jalan untuk menekan suhu.</p>",
+      "questions": [
+        {
+          "body": "Gagasan utama paragraf (2) adalah …",
+          "options": [
+            "Aspal dan beton menyerap radiasi matahari pada siang hari.",
+            "Perubahan permukaan lahan menjadi penyebab utama suhu kota lebih tinggi.",
+            "Udara kota tidak sempat mendingin pada malam hari.",
+            "Penguapan dapat mendinginkan udara di sekitar pepohonan.",
+            "Ruang terbuka hijau di kota terus berkurang."
+          ],
+          "answer": [1],
+          "explanation": "Kalimat utama paragraf (2) terletak di awal: “Penyebab utamanya adalah perubahan permukaan lahan.” Kalimat-kalimat berikutnya (aspal menyerap panas, udara tidak sempat mendingin, berkurangnya penguapan) hanyalah penjelas yang merinci bagaimana perubahan permukaan lahan menaikkan suhu."
+        },
+        {
+          "body": "Manakah pernyataan berikut yang <b>sesuai</b> dengan isi teks?",
+          "options": [
+            "Panas yang diserap aspal dilepaskan secara perlahan pada malam hari.",
+            "Selisih suhu pusat kota dan pinggiran selalu tepat 5 °C.",
+            "Penggunaan pendingin ruangan dapat menambah panas udara kota.",
+            "Ozon permukaan terbentuk lebih lambat ketika suhu tinggi.",
+            "Mengecat atap dengan warna terang merupakan salah satu upaya menekan suhu kota."
+          ],
+          "answer": [0, 2, 4],
+          "explanation": "Sesuai: pelepasan panas perlahan pada malam hari (par. 2), panas buangan pendingin ruangan (par. 3), dan atap berwarna terang sebagai upaya (par. 4). Tidak sesuai: selisih suhu disebut 3–5 °C, bukan selalu 5 °C; ozon permukaan justru terbentuk <i>lebih cepat</i> pada suhu tinggi."
+        },
+        {
+          "body": "Hubungan antarperistiwa yang digambarkan dalam paragraf (3) paling tepat disebut …",
+          "options": [
+            "sebab-akibat yang berputar dan saling memperparah",
+            "perbandingan dua penyebab panas yang sama besar",
+            "pertentangan antara kebutuhan listrik dan kesehatan warga",
+            "urutan waktu munculnya sumber panas di kota",
+            "pengecualian terhadap penyebab utama pada paragraf (2)"
+          ],
+          "answer": [0],
+          "explanation": "Udara panas → pendingin ruangan dinyalakan → panas buangan bertambah → udara makin panas. Akibat kembali menjadi sebab sehingga membentuk lingkaran yang saling memperparah. Kata “ironisnya” menandai bahwa upaya mendinginkan ruangan justru memperburuk suhu luar."
+        },
+        {
+          "body": "Seorang wali kota ingin menurunkan suhu pusat kota dengan dana terbatas. Berdasarkan teks, kebijakan yang paling tepat sasaran terhadap <b>penyebab utama</b> fenomena tersebut adalah …",
+          "options": [
+            "memberi subsidi pembelian pendingin ruangan hemat energi",
+            "memindahkan pabrik-pabrik ke luar kota",
+            "mengganti sebagian permukaan beton dengan taman dan pohon peneduh",
+            "membatasi jam operasional kendaraan pribadi",
+            "menambah pembangkit listrik untuk memenuhi lonjakan konsumsi"
+          ],
+          "answer": [2],
+          "explanation": "Teks menyebut penyebab utama adalah perubahan permukaan lahan (par. 2). Mengganti permukaan beton dengan taman dan pohon langsung menyasar penyebab itu: mengurangi permukaan penyerap panas sekaligus menambah penguapan. Pabrik dan kendaraan disebut hanya “memperparah” (par. 3), sedangkan pembangkit listrik dan subsidi AC tidak menurunkan suhu."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Teks 1 — Pendapat Raka</b></p><p>Larangan membawa ponsel ke sekolah perlu diterapkan secara tegas. Survei di sekolah kami pada awal semester menunjukkan 62% siswa mengaku pernah membuka media sosial saat pelajaran berlangsung. Konsentrasi yang terpecah membuat materi sulit dipahami. Selain itu, ponsel kerap memicu perundungan daring di lingkungan sekolah. Menurut saya, sekolah adalah tempat belajar berinteraksi secara langsung, bukan melalui layar.</p><p><b>Teks 2 — Pendapat Sinta</b></p><p>Melarang ponsel sepenuhnya bukan jalan keluar. Di sekolah kami, 9 dari 12 mata pelajaran memberikan tugas yang mengharuskan siswa mengakses sumber daring, kamus digital, atau kuis interaktif. Yang diperlukan adalah aturan pemakaian: ponsel disimpan di loker selama pelajaran dan hanya digunakan atas izin guru. Dengan cara itu, siswa belajar mengendalikan diri, suatu kemampuan yang tidak akan terbentuk jika ponsel sekadar dijauhkan.</p>",
+      "questions": [
+        {
+          "body": "Perbedaan pandangan kedua teks tersebut adalah …",
+          "options": [
+            "Teks 1 menolak ponsel karena harganya mahal, sedangkan teks 2 mendukung ponsel karena harganya terjangkau.",
+            "Teks 1 membahas perundungan, sedangkan teks 2 membahas prestasi belajar.",
+            "Teks 1 didasarkan pada pengalaman pribadi, sedangkan teks 2 didasarkan pada hasil survei.",
+            "Teks 1 menghendaki larangan tegas, sedangkan teks 2 menghendaki pengaturan pemakaian ponsel.",
+            "Teks 1 ditujukan kepada guru, sedangkan teks 2 ditujukan kepada orang tua."
+          ],
+          "answer": [3],
+          "explanation": "Raka meminta larangan membawa ponsel “diterapkan secara tegas”, sedangkan Sinta menolak larangan total dan mengusulkan aturan pemakaian (ponsel di loker, dipakai atas izin guru). Pilihan lain keliru: teks 1 justru memakai data survei, dan kedua teks tidak membahas harga maupun sasaran pembaca tertentu."
+        },
+        {
+          "body": "Manakah pernyataan dari kedua teks yang merupakan <b>fakta</b>?",
+          "options": [
+            "62% siswa mengaku pernah membuka media sosial saat pelajaran berlangsung.",
+            "Sekolah adalah tempat belajar berinteraksi secara langsung, bukan melalui layar.",
+            "Sembilan dari dua belas mata pelajaran memberikan tugas yang mengharuskan akses sumber daring.",
+            "Melarang ponsel sepenuhnya bukan jalan keluar.",
+            "Kemampuan mengendalikan diri tidak akan terbentuk jika ponsel sekadar dijauhkan."
+          ],
+          "answer": [0, 2],
+          "explanation": "Fakta dapat dibuktikan kebenarannya, misalnya data survei (62%) dan jumlah mata pelajaran (9 dari 12). Pernyataan lain adalah opini: “sekolah adalah tempat…” (didahului “menurut saya”), “bukan jalan keluar”, dan “tidak akan terbentuk” merupakan penilaian/prediksi penulis."
+        },
+        {
+          "body": "Bagian teks 2 yang paling langsung menjawab kekhawatiran teks 1 tentang <b>konsentrasi siswa saat pelajaran</b> adalah …",
+          "options": [
+            "tugas sekolah menuntut akses sumber daring",
+            "siswa memerlukan kamus digital",
+            "kuis interaktif membuat pembelajaran menarik",
+            "larangan total tidak membentuk kemampuan mengendalikan diri",
+            "ponsel disimpan di loker selama pelajaran dan hanya digunakan atas izin guru"
+          ],
+          "answer": [4],
+          "explanation": "Raka khawatir siswa membuka media sosial saat pelajaran sehingga konsentrasinya terpecah. Usulan Sinta agar ponsel disimpan di loker selama pelajaran langsung menghilangkan sumber gangguan itu tanpa larangan total. Pilihan lain membahas manfaat ponsel, bukan masalah konsentrasi."
+        },
+        {
+          "body": "Misalkan ditemukan data bahwa nilai rata-rata siswa di sekolah yang menyimpan ponsel di loker selama pelajaran setara dengan nilai siswa di sekolah yang melarang ponsel sepenuhnya. Data tersebut paling mendukung …",
+          "options": [
+            "pendapat Raka, karena larangan total terbukti meningkatkan nilai",
+            "pendapat Raka, karena perundungan daring pasti berkurang",
+            "pendapat Sinta, karena pengaturan pemakaian tidak menurunkan hasil belajar dibandingkan larangan total",
+            "kedua pendapat secara sama kuat",
+            "tidak satu pun pendapat, karena nilai tidak berkaitan dengan ponsel"
+          ],
+          "answer": [2],
+          "explanation": "Jika hasil belajar setara, alasan Raka bahwa ponsel menurunkan pemahaman tidak lagi menjadi pembeda, sedangkan cara Sinta tetap memberi manfaat lain (akses sumber daring, latihan mengendalikan diri). Data tidak menyebut perundungan, dan tidak menunjukkan larangan total meningkatkan nilai."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Sampah Terkelola Bank Sampah Desa Sukamaju (ton per tahun)</b></p><table><thead><tr><th>Jenis sampah</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th></tr></thead><tbody><tr><td>Plastik</td><td>12</td><td>15</td><td>19</td><td>18</td></tr><tr><td>Kertas</td><td>8</td><td>9</td><td>9</td><td>10</td></tr><tr><td>Organik</td><td>20</td><td>26</td><td>35</td><td>44</td></tr><tr><td>Logam</td><td>3</td><td>3</td><td>4</td><td>4</td></tr><tr><td><b>Total</b></td><td><b>43</b></td><td><b>53</b></td><td><b>67</b></td><td><b>76</b></td></tr></tbody></table><p>Sejak pertengahan 2023, bank sampah bekerja sama dengan kelompok tani sehingga sampah organik yang diterima tidak lagi dibatasi.</p>",
+      "questions": [
+        {
+          "body": "Simpulan yang sesuai dengan data tersebut adalah …",
+          "options": [
+            "Kenaikan jumlah sampah terkelola selama 2022–2025 terutama disumbang oleh sampah organik.",
+            "Sampah plastik yang terkelola terus meningkat setiap tahun.",
+            "Sampah kertas tidak pernah mengalami kenaikan.",
+            "Pada 2025, sampah plastik merupakan setengah dari total sampah terkelola.",
+            "Sampah logam meningkat dua kali lipat selama empat tahun."
+          ],
+          "answer": [0],
+          "explanation": "Total naik 76 − 43 = 33 ton; sampah organik saja naik 44 − 20 = 24 ton (sekitar 73% dari kenaikan). Plastik turun pada 2025, kertas naik dari 8 ke 10, plastik 2025 hanya 18/76 ≈ 24%, dan logam naik dari 3 ke 4 (bukan dua kali lipat)."
+        },
+        {
+          "body": "Berdasarkan tabel, manakah pernyataan yang <b>benar</b>?",
+          "options": [
+            "Total sampah terkelola pada 2025 lebih dari 1,5 kali total pada 2022.",
+            "Pada 2024, sampah organik mencakup lebih dari separuh total sampah terkelola.",
+            "Kenaikan sampah plastik terbesar terjadi pada periode 2023–2024.",
+            "Pada 2025, sampah kertas merupakan jenis sampah yang paling sedikit."
+          ],
+          "answer": [0, 1, 2],
+          "explanation": "76 : 43 ≈ 1,77 (lebih dari 1,5 kali). Organik 2024 = 35/67 ≈ 52%. Kenaikan plastik: +3 (2022–2023), +4 (2023–2024), −1 (2024–2025), jadi terbesar 2023–2024. Pada 2025 yang paling sedikit adalah logam (4 ton), bukan kertas (10 ton)."
+        },
+        {
+          "body": "Seorang pengurus menyatakan, “Kesadaran warga memilah sampah plastik menurun pada 2025.” Tanggapan yang paling tepat terhadap pernyataan itu adalah …",
+          "options": [
+            "Benar, karena volume plastik turun dari 19 menjadi 18 ton.",
+            "Salah, karena total sampah pada 2025 justru meningkat.",
+            "Benar, karena kenaikan sampah organik membuktikan warga lebih senang memilah organik.",
+            "Belum tentu benar, karena penurunan volume plastik dapat disebabkan oleh berkurangnya pemakaian plastik, bukan menurunnya kesadaran memilah.",
+            "Salah, karena plastik pada 2025 masih lebih banyak daripada 2022."
+          ],
+          "answer": [3],
+          "explanation": "Data volume tidak cukup untuk menyimpulkan tingkat kesadaran. Penurunan 1 ton bisa terjadi karena warga memakai lebih sedikit plastik (yang justru positif), sehingga simpulan pengurus belum didukung data yang memadai. Ini menguji evaluasi kecukupan bukti."
+        },
+        {
+          "body": "Informasi di bawah tabel paling membantu menjelaskan …",
+          "options": [
+            "mengapa sampah logam relatif tetap",
+            "mengapa sampah kertas naik pada 2025",
+            "mengapa total sampah 2022 merupakan yang terkecil",
+            "mengapa sampah plastik turun pada 2025",
+            "mengapa kenaikan sampah organik makin besar sejak 2023"
+          ],
+          "answer": [4],
+          "explanation": "Kerja sama dengan kelompok tani sejak pertengahan 2023 membuat penerimaan sampah organik tidak dibatasi. Ini selaras dengan kenaikan organik yang makin besar: +6 (2023), +9 (2024), +9 (2025). Informasi itu tidak berkaitan dengan logam, kertas, atau plastik."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p>Sudah tiga musim Pak Darma tidak menanam padi. Sawah warisan ayahnya kini ditumbuhi rumput liar setinggi pinggang. Setiap pagi ia tetap berjalan ke pematang, duduk di gubuk bambu, dan memandangi petak-petak itu seperti orang menunggu tamu.</p><p>“Jual saja, Pak,” kata Wulan, putrinya, suatu sore. “Pengembang perumahan itu menawar dua kali harga pasar. Uangnya bisa untuk berobat Bapak.”</p><p>Pak Darma tidak menjawab. Ia memungut segenggam tanah, meremasnya, lalu membiarkannya jatuh di antara jari-jarinya. “Tanah ini masih bisa ditanami,” katanya pelan. “Yang hilang cuma orang yang mau menanam.”</p><p>Wulan menunduk. Sejak bekerja di kota, ia hanya pulang dua kali setahun. Ia tahu, tawaran itu bukan sekadar soal uang bagi ayahnya.</p><p>Malam itu Wulan tidak bisa tidur. Di layar ponselnya terbuka dua pesan: surel dari kantornya tentang promosi jabatan di Jakarta, dan pengumuman pelatihan pertanian organik di kecamatan. Ia memandangi keduanya lama sekali, sampai azan subuh terdengar dari surau di ujung desa.</p>",
+      "questions": [
+        {
+          "body": "Watak Pak Darma yang tergambar dalam kutipan cerpen tersebut adalah …",
+          "options": [
+            "keras kepala dan tidak peduli pada kesehatannya sendiri",
+            "putus asa karena sawahnya tidak lagi subur",
+            "serakah karena menunggu tawaran harga yang lebih tinggi",
+            "teguh mempertahankan sawahnya karena masih berharap ada yang menggarapnya",
+            "pemalas karena membiarkan sawahnya ditumbuhi rumput"
+          ],
+          "answer": [3],
+          "explanation": "Pak Darma tetap datang ke sawah setiap pagi “seperti orang menunggu tamu” dan berkata tanahnya masih bisa ditanami, “yang hilang cuma orang yang mau menanam”. Ia bertahan karena harapan, bukan karena malas, serakah, atau putus asa (ia justru yakin tanahnya masih subur)."
+        },
+        {
+          "body": "Konflik batin yang dialami Wulan di akhir kutipan adalah pertentangan antara …",
+          "options": [
+            "keinginan membeli rumah atau menabung untuk berobat ayahnya",
+            "rasa marah kepada ayahnya atau rasa bersalah kepada pengembang",
+            "keinginan menjual sawah atau menyewakannya kepada orang lain",
+            "keinginan tinggal di desa atau mengajak ayahnya pindah ke kota",
+            "mengejar promosi karier di kota atau mengikuti pelatihan pertanian untuk menggarap sawah ayahnya"
+          ],
+          "answer": [4],
+          "explanation": "Dua pesan di ponsel melambangkan dua pilihan hidup: promosi jabatan di Jakarta atau pelatihan pertanian organik di kecamatan. Pelatihan itu berkaitan dengan ucapan ayahnya bahwa yang hilang adalah orang yang mau menanam. Wulan bimbang hingga tidak tidur semalaman."
+        },
+        {
+          "body": "Makna ucapan Pak Darma, “Yang hilang cuma orang yang mau menanam,” adalah …",
+          "options": [
+            "Masalah sawah itu bukan pada kesuburan tanah, melainkan tidak ada lagi yang mau menggarapnya.",
+            "Para petani di desa itu telah meninggal dunia.",
+            "Bibit padi sudah sulit diperoleh di desa tersebut.",
+            "Pak Darma kehilangan alat-alat untuk bercocok tanam.",
+            "Tanah di desa itu sudah dijual kepada pengembang."
+          ],
+          "answer": [0],
+          "explanation": "Kalimat sebelumnya, “Tanah ini masih bisa ditanami,” menegaskan tanah masih subur. Yang hilang adalah generasi penggarap, termasuk anaknya sendiri yang bekerja di kota. Ucapan itu sekaligus sindiran halus kepada Wulan."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>sesuai</b> dengan kutipan cerpen tersebut?",
+          "options": [
+            "Cerita disampaikan dengan sudut pandang orang ketiga.",
+            "Pengembang menawar sawah di bawah harga pasar.",
+            "Wulan memahami bahwa tawaran itu menyangkut hal lain selain uang bagi ayahnya.",
+            "Akhir kutipan menunjukkan Wulan telah memutuskan menerima promosi.",
+            "Peristiwa terakhir berlangsung sepanjang malam hingga menjelang subuh."
+          ],
+          "answer": [0, 2, 4],
+          "explanation": "Narator memakai “ia”, “Pak Darma”, “Wulan” (orang ketiga). Wulan “tahu, tawaran itu bukan sekadar soal uang bagi ayahnya”. Wulan memandangi pesan “sampai azan subuh terdengar”. Tawaran pengembang justru dua kali harga pasar, dan kutipan berakhir tanpa keputusan."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Pulang</b></p><p>Aku pulang membawa kota di saku kemeja:<br>riuh klakson, lampu yang tak pernah tidur,<br>dan jam dinding yang selalu tergesa.</p><p>Ibu menyambutku dengan secangkir teh<br>yang uapnya pelan, sepelan sore di beranda,<br>sepelan doa yang tak pernah ia ucapkan keras-keras.</p><p>Di sini waktu tak berlari, Nak, katanya,<br>ia duduk bersama kita, menunggu hujan reda.</p>",
+      "questions": [
+        {
+          "body": "Makna larik “Aku pulang membawa kota di saku kemeja” adalah …",
+          "options": [
+            "Aku lirik membawa oleh-oleh dari kota untuk ibunya.",
+            "Aku lirik pulang dengan pakaian khas orang kota.",
+            "Kebiasaan dan suasana serba tergesa kehidupan kota masih melekat pada diri aku lirik.",
+            "Aku lirik merasa bangga karena telah sukses di kota.",
+            "Aku lirik ingin segera kembali ke kota."
+          ],
+          "answer": [2],
+          "explanation": "“Kota” tidak mungkin dibawa secara harfiah; larik berikutnya merinci apa yang “dibawa”: riuh klakson, lampu yang tak pernah tidur, jam yang selalu tergesa. Semua itu adalah kesibukan dan ketergesaan kota yang masih terbawa dalam diri aku lirik."
+        },
+        {
+          "body": "Majas yang dominan pada larik “ia duduk bersama kita, menunggu hujan reda” (ia = waktu) adalah …",
+          "options": [
+            "metafora",
+            "hiperbola",
+            "simile",
+            "personifikasi",
+            "litotes"
+          ],
+          "answer": [3],
+          "explanation": "Waktu (benda abstrak) digambarkan dapat duduk dan menunggu seperti manusia. Pemberian sifat atau perilaku manusia kepada benda bukan manusia disebut personifikasi."
+        },
+        {
+          "body": "Perubahan suasana dari bait pertama ke bait kedua dan ketiga adalah …",
+          "options": [
+            "dari riuh dan tergesa menjadi tenang dan hangat",
+            "dari gembira menjadi sedih dan kehilangan",
+            "dari tenang menjadi tegang dan mencekam",
+            "dari marah menjadi penuh penyesalan",
+            "dari sepi menjadi ramai dan meriah"
+          ],
+          "answer": [0],
+          "explanation": "Bait pertama penuh citraan kota yang bising dan tergesa. Bait kedua dan ketiga menghadirkan teh hangat, sore di beranda, doa yang lembut, dan waktu yang “tak berlari”, sehingga suasananya tenang dan hangat."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Laporan Kegiatan Bakti Sosial OSIS</b></p><p>(1) Kegiatan bakti sosial OSIS dilaksanakan pada hari Sabtu, 14 Maret 2026, di Desa Cikaret. (2) Kegiatan ini diikuti oleh 45 orang siswa-siswa kelas XI. (3) Para peserta membersihkan saluran air, menanam bibit pohon, dan pembagian paket sembako kepada warga. (4) Meskipun cuaca sempat hujan, tetapi kegiatan tetap berjalan lancar. (5) Panitia berharap kegiatan serupa dapat diadakan secara rutin setiap semester.</p>",
+      "questions": [
+        {
+          "body": "Kalimat yang mengandung kesalahan karena penggunaan bentuk jamak yang berlebihan adalah kalimat …",
+          "options": [
+            "(1)",
+            "(2)",
+            "(3)",
+            "(4)",
+            "(5)"
+          ],
+          "answer": [1],
+          "explanation": "Pada kalimat (2), makna jamak sudah dinyatakan oleh numeralia “45 orang”, sehingga kata ulang “siswa-siswa” berlebihan. Bentuk yang tepat: “diikuti oleh 45 orang siswa kelas XI”."
+        },
+        {
+          "body": "Perbaikan kalimat (3) yang paling tepat adalah …",
+          "options": [
+            "Para peserta membersihkan saluran air, penanaman bibit pohon, dan pembagian paket sembako kepada warga.",
+            "Para peserta-peserta membersihkan saluran air, menanam bibit pohon, dan membagikan paket sembako kepada warga.",
+            "Para peserta pembersihan saluran air, menanam bibit pohon, dan membagi paket sembako kepada warga.",
+            "Para peserta membersihkan saluran air, menanam bibit pohon, dan pembagian paket sembako untuk kepada warga.",
+            "Para peserta membersihkan saluran air, menanam bibit pohon, dan membagikan paket sembako kepada warga."
+          ],
+          "answer": [4],
+          "explanation": "Kalimat (3) tidak paralel: dua unsur berbentuk verba (membersihkan, menanam), satu berbentuk nomina (pembagian). Kesejajaran diperoleh dengan mengubah “pembagian” menjadi verba “membagikan”. Pilihan lain masih tidak paralel atau menambah kesalahan baru (“para peserta-peserta”, “untuk kepada”)."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>tepat</b> tentang kalimat (4)?",
+          "options": [
+            "Kalimat (4) tidak efektif karena memakai dua konjungsi sekaligus, yaitu “meskipun” dan “tetapi”.",
+            "Kalimat (4) dapat diperbaiki menjadi “Meskipun cuaca sempat hujan, kegiatan tetap berjalan lancar.”",
+            "Kalimat (4) dapat diperbaiki menjadi “Cuaca sempat hujan, tetapi kegiatan tetap berjalan lancar.”",
+            "Kalimat (4) sudah efektif karena konjungsinya lengkap."
+          ],
+          "answer": [0, 1, 2],
+          "explanation": "“Meskipun” (konjungsi subordinatif) dan “tetapi” (konjungsi koordinatif) tidak dipakai bersamaan dalam satu kalimat. Perbaikannya: pertahankan salah satu, misalnya “Meskipun…, kegiatan…” atau “Cuaca…, tetapi kegiatan…”."
+        },
+        {
+          "body": "Fungsi kalimat (5) dalam teks laporan tersebut adalah …",
+          "options": [
+            "menjelaskan latar waktu kegiatan",
+            "merinci jumlah peserta kegiatan",
+            "menyampaikan harapan sebagai penutup laporan",
+            "menguraikan hambatan selama kegiatan",
+            "memberikan alasan diadakannya kegiatan"
+          ],
+          "answer": [2],
+          "explanation": "Kalimat (5) berisi harapan panitia agar kegiatan dilakukan rutin. Kalimat seperti ini lazim menjadi penutup laporan kegiatan setelah uraian waktu, peserta, rincian kegiatan, dan kendala."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p><b>Piring Kita, Ketahanan Kita</b></p><p>(1) Indonesia memiliki puluhan jenis sumber karbohidrat selain beras, mulai dari sagu, sorgum, jagung, hingga beragam umbi. Namun, beras masih mendominasi pola makan sebagian besar rumah tangga.</p><p>(2) Ketergantungan pada satu komoditas membuat ketahanan pangan rentan. Ketika produksi padi terganggu kemarau panjang, harga beras melonjak dan daya beli masyarakat berpendapatan rendah langsung tertekan.</p><p>(3) Diversifikasi pangan sudah lama dikampanyekan, tetapi hasilnya lambat. Penyebabnya bukan semata selera. Produk olahan pangan lokal sulit ditemukan di pasar modern, harganya belum bersaing, dan sebagian masyarakat masih menganggap makanan nonberas sebagai “makanan orang susah”.</p><p>(4) Karena itu, kampanye perlu disertai kebijakan yang konkret: insentif bagi usaha kecil pengolah pangan lokal, masuknya menu pangan lokal dalam program makan di sekolah, serta riset untuk meningkatkan daya simpan produk olahannya.</p>",
+      "questions": [
+        {
+          "body": "Hubungan isi paragraf (3) dan paragraf (4) adalah …",
+          "options": [
+            "Paragraf (4) memberikan contoh dari pernyataan umum dalam paragraf (3).",
+            "Paragraf (4) membantah pendapat yang dikemukakan dalam paragraf (3).",
+            "Paragraf (4) mengulang hambatan dalam paragraf (3) dengan kata-kata lain.",
+            "Paragraf (4) menawarkan jalan keluar atas hambatan yang diuraikan dalam paragraf (3).",
+            "Paragraf (4) menjelaskan latar belakang masalah dalam paragraf (3)."
+          ],
+          "answer": [3],
+          "explanation": "Paragraf (3) menguraikan penyebab lambatnya diversifikasi (ketersediaan, harga, anggapan masyarakat). Paragraf (4) dibuka dengan “Karena itu” lalu mengusulkan kebijakan konkret, sehingga hubungannya adalah masalah–solusi."
+        },
+        {
+          "body": "Menurut teks, apa saja hambatan diversifikasi pangan?",
+          "options": [
+            "Produk olahan pangan lokal sulit ditemukan di pasar modern.",
+            "Harga produk olahan pangan lokal belum bersaing.",
+            "Indonesia hanya memiliki sedikit sumber karbohidrat selain beras.",
+            "Masih ada anggapan bahwa makanan nonberas identik dengan kemiskinan.",
+            "Produksi padi nasional selalu berlebih."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "Paragraf (3) menyebut tiga hambatan: sulit ditemukan di pasar modern, harga belum bersaing, dan anggapan “makanan orang susah”. Teks justru menyatakan Indonesia memiliki puluhan sumber karbohidrat, dan tidak menyebut produksi padi selalu berlebih."
+        },
+        {
+          "body": "Usulan dalam paragraf (4) yang paling langsung menjawab hambatan berupa anggapan “makanan orang susah” adalah …",
+          "options": [
+            "insentif bagi usaha kecil pengolah pangan lokal",
+            "masuknya menu pangan lokal dalam program makan di sekolah",
+            "riset untuk meningkatkan daya simpan produk olahan",
+            "penambahan impor beras saat kemarau panjang",
+            "kenaikan harga beras agar masyarakat beralih"
+          ],
+          "answer": [1],
+          "explanation": "Anggapan adalah soal citra dan kebiasaan. Menyajikan pangan lokal secara rutin di sekolah membiasakan generasi muda dan menormalkannya sebagai makanan bergizi untuk semua kalangan. Insentif dan riset lebih menjawab hambatan harga, ketersediaan, dan daya simpan; dua pilihan terakhir tidak diusulkan teks."
+        },
+        {
+          "body": "Kalimat utama paragraf (2) adalah …",
+          "options": [
+            "Produksi padi dapat terganggu kemarau panjang.",
+            "Harga beras melonjak ketika produksi terganggu.",
+            "Daya beli masyarakat berpendapatan rendah tertekan.",
+            "Masyarakat berpendapatan rendah paling dirugikan.",
+            "Ketergantungan pada satu komoditas membuat ketahanan pangan rentan."
+          ],
+          "answer": [4],
+          "explanation": "Kalimat pertama paragraf (2) memuat gagasan umum (ketergantungan membuat rentan), sedangkan kalimat kedua menjadi contoh/penjelas bagaimana kerentanan itu terjadi (kemarau → harga naik → daya beli tertekan)."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p>Laksmi Pratiwi tumbuh di tepi sungai yang dipenuhi sampah. Saat duduk di bangku SMK, ia dan dua temannya merakit perahu kecil bertenaga surya yang dapat menjaring sampah plastik di permukaan sungai. Purwarupa pertamanya tenggelam dalam uji coba karena baterainya terlalu berat. Alih-alih menyerah, Laksmi mempelajari ulang rancangan lambung perahu dan mengganti baterai dengan jenis yang lebih ringan.</p><p>Tiga tahun kemudian, perahu rancangannya dipakai di lima desa dan mampu mengangkut hingga 200 kilogram sampah per hari. Kini ia melatih remaja desa untuk merawat perahu itu sendiri. “Teknologi yang baik,” katanya, “adalah teknologi yang bisa dirawat oleh orang yang memakainya.”</p>",
+      "questions": [
+        {
+          "body": "Keteladanan tokoh yang paling menonjol dalam teks tersebut adalah …",
+          "options": [
+            "gemar bekerja sendiri tanpa bantuan orang lain",
+            "berani mengambil keputusan tanpa perhitungan",
+            "tidak menyerah dan belajar dari kegagalan",
+            "mengutamakan keuntungan dari hasil karyanya",
+            "selalu berhasil pada percobaan pertama"
+          ],
+          "answer": [2],
+          "explanation": "Purwarupa pertama tenggelam, tetapi Laksmi “alih-alih menyerah” mempelajari ulang rancangan dan mengganti baterai. Teks juga menyebut ia bekerja bersama dua temannya, sehingga pilihan “bekerja sendiri” keliru."
+        },
+        {
+          "body": "Makna pernyataan Laksmi pada akhir teks adalah …",
+          "options": [
+            "Teknologi bermanfaat dalam jangka panjang jika penggunanya mampu memeliharanya sendiri.",
+            "Teknologi yang mahal selalu lebih awet daripada teknologi murah.",
+            "Pengguna teknologi sebaiknya tidak memperbaikinya sendiri.",
+            "Teknologi yang baik harus dibuat oleh lulusan perguruan tinggi.",
+            "Setiap desa wajib memiliki perahu pengangkut sampah."
+          ],
+          "answer": [0],
+          "explanation": "Pernyataan itu menjelaskan alasan Laksmi melatih remaja desa: teknologi akan terus berfungsi bila orang yang memakainya bisa merawatnya, tanpa bergantung pada pembuatnya."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>sesuai</b> dengan isi teks?",
+          "options": [
+            "Purwarupa pertama gagal karena baterainya terlalu berat.",
+            "Laksmi merancang perahu itu seorang diri.",
+            "Perahu rancangan Laksmi mampu mengangkut hingga 200 kilogram sampah per hari.",
+            "Laksmi melatih remaja desa untuk merawat perahu tersebut.",
+            "Perahu tersebut digerakkan dengan bahan bakar bensin."
+          ],
+          "answer": [0, 2, 3],
+          "explanation": "Sesuai teks: baterai terlalu berat, kapasitas hingga 200 kg per hari, dan pelatihan remaja desa. Tidak sesuai: Laksmi bekerja bersama dua temannya, dan perahu bertenaga surya, bukan bensin."
+        }
+      ]
+    }
+  ]
+}

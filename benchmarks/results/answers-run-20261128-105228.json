@@ -1,0 +1,21 @@
+{
+    "label": "run",
+    "measured_at": "2026-11-28T10:52:28+00:00",
+    "count": 500,
+    "insert": {
+        "n": 376,
+        "avg_ms": 1.81,
+        "p50_ms": 1.47,
+        "p95_ms": 2.75,
+        "max_ms": 15.06,
+        "queries": 5
+    },
+    "update": {
+        "n": 124,
+        "avg_ms": 1.91,
+        "p50_ms": 1.6,
+        "p95_ms": 2.65,
+        "max_ms": 16.75,
+        "queries": 5
+    }
+}

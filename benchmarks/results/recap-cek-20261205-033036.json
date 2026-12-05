@@ -1,0 +1,76 @@
+{
+    "label": "cek",
+    "measured_at": "2026-12-05T03:30:36+00:00",
+    "endpoint": "GET /admin/event/bench-recap/rekap",
+    "env": {
+        "php": "8.3.32",
+        "db": "mysql 13.0.2-MariaDB",
+        "opcache": false,
+        "app_debug": true
+    },
+    "dataset": {
+        "participants": 2000,
+        "finished": 1808,
+        "attempt_answers": 225736
+    },
+    "response": {
+        "bytes": 632083,
+        "sha256": "1a28639566d9a8205ea2ba4344d8df7087084ba7d23af77a3e3541077e21e474",
+        "snapshot": "identical"
+    },
+    "stats": {
+        "ms_median": 2354.6,
+        "ms_max": 2428.3,
+        "peak_mb_max": 62.9,
+        "queries": 11
+    },
+    "targets": {
+        "ms": 500,
+        "peak_mb": 128,
+        "queries": 10
+    },
+    "pass": {
+        "time": false,
+        "memory": true,
+        "queries": false,
+        "json": true,
+        "all": false
+    },
+    "runs": [
+        {
+            "ms": 2327.2,
+            "peak_mb": 61.7,
+            "delta_mb": 31.1,
+            "queries": 11,
+            "query_ms": 575.8
+        },
+        {
+            "ms": 2322.7,
+            "peak_mb": 62,
+            "delta_mb": 31.1,
+            "queries": 11,
+            "query_ms": 569.4
+        },
+        {
+            "ms": 2428.3,
+            "peak_mb": 62.3,
+            "delta_mb": 31.1,
+            "queries": 11,
+            "query_ms": 574.6
+        },
+        {
+            "ms": 2354.6,
+            "peak_mb": 62.6,
+            "delta_mb": 31.1,
+            "queries": 11,
+            "query_ms": 580.2
+        },
+        {
+            "ms": 2423.4,
+            "peak_mb": 62.9,
+            "delta_mb": 31.1,
+            "queries": 11,
+            "query_ms": 651.3
+        }
+    ]
+}

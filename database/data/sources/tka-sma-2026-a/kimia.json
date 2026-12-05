@@ -1,0 +1,197 @@
+{
+  "subject": "kimia",
+  "duration_minutes": 60,
+  "groups": [
+    {
+      "stimulus": "<p>Data yang dapat digunakan: Ar H = 1, C = 12, O = 16, Na = 23, Al = 27, Cl = 35,5, Cu = 63,5; volume molar gas pada STP = 22,4 L/mol; 1 F = 96.500 C/mol.</p>",
+      "questions": [
+        {
+          "body": "<p>Unsur besi memiliki nomor atom 26.</p><p>Letak unsur besi dalam sistem periodik adalah …</p>",
+          "options": ["periode 3, golongan VIIIA", "periode 4, golongan VIB", "periode 4, golongan VIIIB", "periode 4, golongan IIA", "periode 3, golongan VIB"],
+          "answer": [2],
+          "explanation": "Konfigurasi ₂₆Fe: [Ar] 3d⁶ 4s². Kulit terluar n = 4 → periode 4. Elektron terakhir mengisi subkulit d (unsur transisi), dengan elektron valensi 4s² 3d⁶ = 8 → golongan VIIIB (golongan 8)."
+        },
+        {
+          "body": "<p>Perhatikan molekul CO₂, H₂O, BF₃, dan CH₄ (nomor atom: H = 1, B = 5, C = 6, O = 8, F = 9).</p><p>Manakah pernyataan yang <b>benar</b> tentang bentuk dan kepolaran molekul-molekul tersebut?</p>",
+          "options": [
+            "CO₂ berbentuk linear dan bersifat nonpolar.",
+            "H₂O berbentuk bengkok (V) dan bersifat polar.",
+            "BF₃ berbentuk piramida trigonal.",
+            "CH₄ berbentuk tetrahedral dan bersifat nonpolar."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "CO₂ (AX₂) linear, momen dipol saling meniadakan → nonpolar. H₂O (AX₂E₂) bengkok → polar. BF₃ (AX₃, tanpa pasangan elektron bebas pada B) berbentuk segitiga datar (trigonal planar), bukan piramida. CH₄ (AX₄) tetrahedral simetris → nonpolar."
+        },
+        {
+          "body": "<p>Titik didih HF (20 °C) jauh lebih tinggi daripada HCl (−85 °C), HBr (−67 °C), dan HI (−35 °C), padahal massa molekul HF paling kecil.</p><p>Penjelasan yang paling tepat untuk data tersebut adalah …</p>",
+          "options": [
+            "Antarmolekul HF terdapat ikatan hidrogen yang lebih kuat daripada gaya antarmolekul pada HCl, HBr, dan HI.",
+            "Ikatan kovalen H–F lebih mudah putus daripada ikatan H–I.",
+            "Molekul HF bersifat nonpolar sehingga gaya Londonnya besar.",
+            "HF merupakan senyawa ion, sedangkan HCl, HBr, dan HI senyawa kovalen.",
+            "Makin kecil massa molekul, makin tinggi titik didih senyawa."
+          ],
+          "answer": [0],
+          "explanation": "F sangat elektronegatif dan kecil, sehingga antarmolekul HF membentuk ikatan hidrogen (gaya antarmolekul terkuat). Pada HCl → HI titik didih naik seiring massa molekul (gaya London), tetapi HF menyimpang karena ikatan hidrogen. Mendidih memutus gaya antarmolekul, bukan ikatan kovalen."
+        },
+        {
+          "body": "<p>Sebanyak 5,4 g logam aluminium direaksikan dengan larutan HCl berlebih menurut reaksi:</p><p>2Al(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂(g)</p><p>Volume gas hidrogen yang dihasilkan pada keadaan STP adalah …</p>",
+          "options": ["2,24 L", "3,36 L", "4,48 L", "6,72 L", "13,44 L"],
+          "answer": [3],
+          "explanation": "mol Al = 5,4/27 = 0,2 mol. Perbandingan koefisien Al : H₂ = 2 : 3 → mol H₂ = 0,3 mol. V = 0,3 × 22,4 = 6,72 L. Jawaban 4,48 L diperoleh jika perbandingan mol dianggap 1 : 1."
+        },
+        {
+          "body": "<p>Sebanyak 4 g gas hidrogen direaksikan dengan 16 g gas oksigen menurut reaksi 2H₂(g) + O₂(g) → 2H₂O(l).</p><p>Massa air maksimum yang dapat terbentuk adalah …</p>",
+          "options": ["9 g", "18 g", "27 g", "36 g", "40 g"],
+          "answer": [1],
+          "explanation": "mol H₂ = 4/2 = 2 mol; mol O₂ = 16/32 = 0,5 mol. 2 mol H₂ memerlukan 1 mol O₂, padahal hanya ada 0,5 mol, sehingga O₂ adalah pereaksi pembatas. H₂O = 2 × 0,5 = 1 mol = 18 g. Jawaban 36 g muncul jika H₂ dianggap habis bereaksi."
+        },
+        {
+          "body": "<p>Suatu senyawa organik tersusun atas 40% karbon, 6,67% hidrogen, dan 53,33% oksigen (persen massa). Massa molekul relatif senyawa tersebut 180.</p><p>Rumus molekul senyawa tersebut adalah …</p>",
+          "options": ["CH₂O", "C₂H₄O₂", "C₃H₆O₃", "C₅H₁₀O₅", "C₆H₁₂O₆"],
+          "answer": [4],
+          "explanation": "Perbandingan mol C : H : O = 40/12 : 6,67/1 : 53,33/16 = 3,33 : 6,67 : 3,33 = 1 : 2 : 1 → rumus empiris CH₂O (Mr 30). n = 180/30 = 6, sehingga rumus molekul C₆H₁₂O₆."
+        },
+        {
+          "body": "<p>Sebanyak 5,85 g NaCl dilarutkan dalam air hingga volume larutan 500 mL. Kemudian 50 mL larutan tersebut diambil dan diencerkan dengan air hingga volumenya 250 mL.</p><p>Konsentrasi larutan NaCl setelah pengenceran adalah …</p>",
+          "options": ["0,02 M", "0,04 M", "0,05 M", "0,10 M", "0,40 M"],
+          "answer": [1],
+          "explanation": "mol NaCl = 5,85/58,5 = 0,1 mol; M₁ = 0,1/0,5 = 0,2 M. Pengenceran: M₁V₁ = M₂V₂ → 0,2 · 50 = M₂ · 250 → M₂ = 0,04 M."
+        },
+        {
+          "body": "<p>Cuka dapur dianggap sebagai larutan asam asetat 0,1 M dengan K<sub>a</sub> = 1 × 10<sup>−5</sup>.</p><p>pH larutan tersebut adalah …</p>",
+          "options": ["1", "1,5", "2,5", "3", "5"],
+          "answer": [3],
+          "explanation": "Asam lemah: [H⁺] = √(K<sub>a</sub> · M) = √(10<sup>−5</sup> · 10<sup>−1</sup>) = 10<sup>−3</sup> M, sehingga pH = 3. pH 1 hanya berlaku jika asamnya kuat (terionisasi sempurna)."
+        },
+        {
+          "body": "<p>Sebanyak 100 mL larutan CH₃COOH 0,2 M (K<sub>a</sub> = 10<sup>−5</sup>) dicampur dengan 100 mL larutan NaOH 0,1 M.</p><p>pH campuran yang terbentuk adalah …</p>",
+          "options": ["3", "4", "5", "6", "9"],
+          "answer": [2],
+          "explanation": "mol CH₃COOH = 20 mmol, mol NaOH = 10 mmol. Setelah reaksi tersisa 10 mmol CH₃COOH dan terbentuk 10 mmol CH₃COONa → larutan penyangga. [H⁺] = K<sub>a</sub> · (mol asam/mol garam) = 10<sup>−5</sup> · 1 → pH = 5."
+        },
+        {
+          "body": "<p>Sebanyak 25 mL larutan HCl dititrasi dengan larutan NaOH 0,1 M menggunakan indikator fenolftalein. Titik akhir titrasi tercapai setelah penambahan 20 mL NaOH.</p><p>Konsentrasi larutan HCl adalah …</p>",
+          "options": ["0,05 M", "0,08 M", "0,10 M", "0,125 M", "0,20 M"],
+          "answer": [1],
+          "explanation": "HCl dan NaOH bereaksi 1 : 1, sehingga M<sub>HCl</sub> · V<sub>HCl</sub> = M<sub>NaOH</sub> · V<sub>NaOH</sub> → M · 25 = 0,1 · 20 → M = 0,08 M. Nilai 0,125 M muncul jika volume tertukar."
+        },
+        {
+          "body": "<p>Beberapa garam dilarutkan dalam air: NH₄Cl, CH₃COONa, NaCl, dan Na₂CO₃.</p><p>Manakah pernyataan yang <b>benar</b> tentang sifat larutan garam tersebut?</p>",
+          "options": [
+            "Larutan NH₄Cl bersifat asam.",
+            "Larutan CH₃COONa bersifat basa.",
+            "Larutan NaCl bersifat netral.",
+            "Larutan Na₂CO₃ bersifat asam."
+          ],
+          "answer": [0, 1, 2],
+          "explanation": "NH₄Cl (asam kuat + basa lemah) → NH₄⁺ terhidrolisis menghasilkan H₃O⁺ → asam. CH₃COONa dan Na₂CO₃ (basa kuat + asam lemah) → anionnya terhidrolisis menghasilkan OH⁻ → basa. NaCl (asam kuat + basa kuat) tidak terhidrolisis → netral."
+        },
+        {
+          "body": "<p>Diketahui entalpi pembentukan standar: CO₂(g) = −394 kJ/mol, H₂O(l) = −286 kJ/mol, dan C₂H₅OH(l) = −278 kJ/mol.</p><p>Perubahan entalpi pembakaran sempurna 1 mol etanol, C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l), adalah …</p>",
+          "options": ["−1.368 kJ", "−1.646 kJ", "−1.924 kJ", "−580 kJ", "+1.368 kJ"],
+          "answer": [0],
+          "explanation": "ΔH = ΣΔH<sub>f</sub> produk − ΣΔH<sub>f</sub> pereaksi = [2(−394) + 3(−286)] − [(−278) + 0] = (−788 − 858) + 278 = −1.368 kJ. ΔH<sub>f</sub> O₂ = 0 karena unsur dalam keadaan standar."
+        },
+        {
+          "body": "<p>Diketahui energi ikatan rata-rata: H–H = 436 kJ/mol, Cl–Cl = 242 kJ/mol, dan H–Cl = 431 kJ/mol.</p><p>Perubahan entalpi reaksi H₂(g) + Cl₂(g) → 2HCl(g) adalah …</p>",
+          "options": ["+184 kJ", "−92 kJ", "−184 kJ", "−247 kJ", "−431 kJ"],
+          "answer": [2],
+          "explanation": "ΔH = Σ energi ikatan yang diputus − Σ energi ikatan yang dibentuk = (436 + 242) − 2(431) = 678 − 862 = −184 kJ. Nilai −92 kJ adalah ΔH per mol HCl."
+        },
+        {
+          "body": "<p>Sebanyak 50 mL HCl 1 M dicampur dengan 50 mL NaOH 1 M dalam kalorimeter. Suhu larutan naik 6,8 °C. Kalor jenis larutan 4,2 J/g°C dan massa jenis larutan 1 g/mL. Kapasitas kalor kalorimeter diabaikan.</p><p>Perubahan entalpi netralisasi per mol air yang terbentuk adalah …</p>",
+          "options": ["+57,1 kJ/mol", "−2,86 kJ/mol", "−28,6 kJ/mol", "−57,1 kJ/mol", "−114,2 kJ/mol"],
+          "answer": [3],
+          "explanation": "q = m c ΔT = 100 · 4,2 · 6,8 = 2.856 J. mol H₂O = 0,05 mol. ΔH = −2.856 J / 0,05 mol = −57.120 J/mol ≈ −57,1 kJ/mol. Tanda negatif karena suhu naik (reaksi eksoterm)."
+        },
+        {
+          "body": "<p>Data percobaan laju reaksi A + B → C:</p><table><thead><tr><th>[A] (M)</th><th>[B] (M)</th><th>Laju (M/s)</th></tr></thead><tbody><tr><td>0,1</td><td>0,1</td><td>2 × 10<sup>−3</sup></td></tr><tr><td>0,2</td><td>0,1</td><td>8 × 10<sup>−3</sup></td></tr><tr><td>0,1</td><td>0,2</td><td>4 × 10<sup>−3</sup></td></tr></tbody></table><p>Jika konsentrasi A dan B masing-masing dinaikkan menjadi 3 kali semula, laju reaksi menjadi … kali semula.</p>",
+          "options": ["3", "6", "9", "18", "27"],
+          "answer": [4],
+          "explanation": "[A] 2× → laju 4× → orde A = 2. [B] 2× → laju 2× → orde B = 1. v = k[A]²[B]. Jika keduanya 3×: 3² · 3 = 27 kali."
+        },
+        {
+          "body": "<p>Manakah pernyataan yang <b>benar</b> tentang faktor-faktor yang memengaruhi laju reaksi?</p>",
+          "options": [
+            "Kenaikan suhu memperbesar energi kinetik partikel sehingga tumbukan efektif bertambah.",
+            "Katalis mempercepat reaksi dengan menurunkan energi aktivasi.",
+            "Katalis mengubah nilai ΔH reaksi menjadi lebih negatif.",
+            "Memperkecil ukuran kepingan zat padat memperluas permukaan sentuh sehingga reaksi lebih cepat."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "Suhu menaikkan fraksi partikel yang energinya melampaui energi aktivasi. Katalis menyediakan jalur reaksi dengan energi aktivasi lebih rendah, tetapi tidak mengubah ΔH (keadaan awal dan akhir sama). Permukaan sentuh yang lebih luas memperbanyak tumbukan."
+        },
+        {
+          "body": "<p>Pada pembuatan amonia menurut proses Haber-Bosch berlaku kesetimbangan:</p><p>N₂(g) + 3H₂(g) ⇌ 2NH₃(g) ΔH = −92 kJ</p><p>Manakah tindakan yang menggeser kesetimbangan ke arah pembentukan NH₃?</p>",
+          "options": [
+            "Memperbesar tekanan sistem.",
+            "Menaikkan suhu sistem.",
+            "Menambahkan gas N₂ ke dalam sistem.",
+            "Menambahkan katalis besi."
+          ],
+          "answer": [0, 2],
+          "explanation": "Tekanan diperbesar → bergeser ke jumlah mol gas lebih kecil (4 → 2), yaitu ke kanan. Menambah N₂ → bergeser menjauhi zat yang ditambah, yaitu ke kanan. Reaksi ke kanan eksoterm, sehingga menaikkan suhu menggeser ke kiri. Katalis hanya mempercepat tercapainya kesetimbangan tanpa menggesernya."
+        },
+        {
+          "body": "<p>Sebanyak 1 mol PCl₅ dimasukkan ke dalam wadah 1 L dan terurai menurut reaksi PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). Saat setimbang, 40% PCl₅ telah terurai.</p><p>Nilai tetapan kesetimbangan K<sub>c</sub> mendekati …</p>",
+          "options": ["0,27", "0,40", "0,67", "1,07", "1,60"],
+          "answer": [0],
+          "explanation": "Terurai 0,4 mol. Setimbang: PCl₅ = 0,6 M, PCl₃ = 0,4 M, Cl₂ = 0,4 M. K<sub>c</sub> = (0,4 · 0,4)/0,6 = 0,16/0,6 ≈ 0,27."
+        },
+        {
+          "body": "<p>Sebanyak 18 g glukosa (Mr = 180) dilarutkan dalam 250 g air. Tetapan penurunan titik beku molal air K<sub>f</sub> = 1,86 °C/m.</p><p>Titik beku larutan tersebut adalah …</p>",
+          "options": ["−7,44 °C", "−1,488 °C", "−0,372 °C", "−0,186 °C", "−0,744 °C"],
+          "answer": [4],
+          "explanation": "Molalitas = (18/180)/0,25 kg = 0,4 m. ΔT<sub>f</sub> = K<sub>f</sub> · m = 1,86 · 0,4 = 0,744 °C. Titik beku = 0 − 0,744 = −0,744 °C. Glukosa nonelektrolit, sehingga i = 1."
+        },
+        {
+          "body": "<p>Manakah larutan berikut yang memiliki titik beku paling rendah?</p>",
+          "options": ["Glukosa 0,25 m", "Urea 0,2 m", "NaCl 0,1 m", "CaCl₂ 0,1 m", "Al₂(SO₄)₃ 0,05 m"],
+          "answer": [3],
+          "explanation": "Penurunan titik beku sebanding dengan i · m. Glukosa 0,25; urea 0,2; NaCl 2 × 0,1 = 0,2; CaCl₂ 3 × 0,1 = 0,3; Al₂(SO₄)₃ 5 × 0,05 = 0,25. Nilai i·m terbesar (0,3) dimiliki CaCl₂, sehingga titik bekunya paling rendah."
+        },
+        {
+          "body": "<p>Dalam suasana asam, ion permanganat mengoksidasi ion besi(II) menurut reaksi (belum setara):</p><p>MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺</p><p>Jumlah mol ion Fe²⁺ yang dapat dioksidasi oleh 0,1 mol ion MnO₄⁻ adalah …</p>",
+          "options": ["0,1 mol", "0,2 mol", "0,25 mol", "0,4 mol", "0,5 mol"],
+          "answer": [4],
+          "explanation": "Biloks Mn turun dari +7 menjadi +2 (menerima 5 elektron); biloks Fe naik dari +2 menjadi +3 (melepas 1 elektron). Agar elektron setara, 1 MnO₄⁻ : 5 Fe²⁺. Jadi 0,1 mol MnO₄⁻ mengoksidasi 0,5 mol Fe²⁺."
+        },
+        {
+          "body": "<p>Sebuah sel Volta disusun dari elektrode Zn dalam larutan Zn²⁺ dan elektrode Cu dalam larutan Cu²⁺. Diketahui E° Zn²⁺/Zn = −0,76 V dan E° Cu²⁺/Cu = +0,34 V.</p><p>Manakah pernyataan yang <b>benar</b>?</p>",
+          "options": [
+            "Potensial sel standarnya adalah +1,10 V.",
+            "Logam Zn bertindak sebagai anode.",
+            "Elektron mengalir dari elektrode Cu ke elektrode Zn melalui kabel.",
+            "Massa elektrode Cu bertambah selama sel bekerja."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "E°sel = E°katode − E°anode = 0,34 − (−0,76) = 1,10 V. Zn (E° lebih kecil) teroksidasi → anode. Elektron mengalir dari anode (Zn) ke katode (Cu), bukan sebaliknya. Di katode Cu²⁺ tereduksi menjadi Cu yang mengendap, sehingga massa Cu bertambah."
+        },
+        {
+          "body": "<p>Larutan CuSO₄ dielektrolisis menggunakan elektrode karbon dengan arus 2 A selama 9.650 sekon.</p><p>Massa tembaga yang mengendap di katode adalah …</p>",
+          "options": ["0,635 g", "3,175 g", "6,35 g", "12,7 g", "63,5 g"],
+          "answer": [2],
+          "explanation": "mol elektron = I · t / F = 2 · 9.650 / 96.500 = 0,2 mol. Cu²⁺ + 2e⁻ → Cu, sehingga mol Cu = 0,1 mol. Massa = 0,1 × 63,5 = 6,35 g."
+        },
+        {
+          "body": "<p>Pentana (C₅H₁₂) merupakan salah satu komponen bensin.</p><p>Banyaknya isomer struktur yang dimiliki C₅H₁₂ adalah …</p>",
+          "options": ["2", "3", "4", "5", "6"],
+          "answer": [1],
+          "explanation": "Isomer C₅H₁₂: n-pentana (rantai lurus), 2-metilbutana (isopentana), dan 2,2-dimetilpropana (neopentana). Jumlahnya 3. Penamaan lain seperti “3-metilbutana” sebenarnya adalah 2-metilbutana yang sama."
+        },
+        {
+          "body": "<p>Air hujan normal bersifat sedikit asam (pH sekitar 5,6). Di kawasan industri, pH air hujan dapat turun hingga di bawah 5.</p><p>Manakah pernyataan yang <b>benar</b> tentang hujan asam?</p>",
+          "options": [
+            "Gas SO₂ dari pembakaran batu bara merupakan salah satu penyebab hujan asam.",
+            "Gas NOₓ dari mesin kendaraan bermotor turut menyebabkan hujan asam.",
+            "CO₂ merupakan penyebab utama air hujan memiliki pH di bawah 5.",
+            "Hujan asam dapat merusak bangunan dan patung yang terbuat dari marmer (CaCO₃)."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "SO₂ dan NOₓ di udara bereaksi membentuk H₂SO₄ dan HNO₃ yang menurunkan pH hujan di bawah 5,6. CO₂ hanya menyebabkan keasaman alami (pH ≈ 5,6) melalui H₂CO₃ yang lemah. Asam bereaksi dengan CaCO₃ (marmer) sehingga bangunan terkikis."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "subject": "ekonomi",
+  "duration_minutes": 60,
+  "groups": [
+    {
+      "stimulus": null,
+      "questions": [
+        {
+          "body": "Di negara X, sebagian besar kegiatan produksi dilakukan oleh swasta melalui mekanisme pasar, tetapi pemerintah menguasai cabang produksi yang penting bagi hajat hidup orang banyak seperti listrik dan air bersih. Sistem ekonomi yang dianut negara X adalah …",
+          "options": ["sistem ekonomi campuran", "sistem ekonomi tradisional", "sistem ekonomi komando", "sistem ekonomi pasar murni", "sistem ekonomi barter"],
+          "answer": [0],
+          "explanation": "Sistem ekonomi campuran menggabungkan peran pasar (swasta) dan peran pemerintah, terutama pada sektor strategis. Pada sistem komando hampir semua produksi diatur pemerintah, sedangkan pada sistem pasar murni pemerintah tidak campur tangan dalam produksi."
+        },
+        {
+          "body": "<p>Fungsi permintaan suatu barang adalah Qd = 100 − 2P (P dalam ribu rupiah). Harga pasar barang tersebut Rp20 ribu.</p><p>Besar surplus konsumen adalah …</p>",
+          "options": ["Rp600 ribu", "Rp900 ribu", "Rp1.200 ribu", "Rp1.800 ribu", "Rp3.000 ribu"],
+          "answer": [1],
+          "explanation": "Pada P = 20: Q = 60. Harga tertinggi yang mau dibayar (saat Q = 0) adalah P = 50. Surplus konsumen = luas segitiga = ½ × 60 × (50 − 20) = 900 (ribu rupiah)."
+        },
+        {
+          "body": "<p>Pasar suatu barang memiliki fungsi Qd = 100 − 2P dan Qs = −20 + 4P (P dalam ribu rupiah). Pemerintah menetapkan harga eceran tertinggi (HET) Rp15 ribu.</p><p>Akibat kebijakan tersebut adalah …</p>",
+          "options": [
+            "kelebihan penawaran sebanyak 30 unit",
+            "pasar tetap seimbang pada 60 unit",
+            "kelebihan penawaran sebanyak 40 unit",
+            "kelangkaan (kelebihan permintaan) sebanyak 30 unit",
+            "kelangkaan sebanyak 70 unit"
+          ],
+          "answer": [3],
+          "explanation": "Keseimbangan pasar terjadi pada P = 20. HET 15 berada di bawah harga keseimbangan: Qd = 100 − 30 = 70, Qs = −20 + 60 = 40. Permintaan melebihi penawaran 30 unit sehingga barang langka."
+        },
+        {
+          "body": "Ketika pendapatan masyarakat naik 10%, jumlah permintaan terhadap barang X justru turun 5%. Berdasarkan data tersebut, barang X tergolong …",
+          "options": ["barang mewah", "barang normal", "barang komplementer", "barang substitusi", "barang inferior"],
+          "answer": [4],
+          "explanation": "Elastisitas pendapatan = %ΔQ/%ΔY = −5%/10% = −0,5. Nilai negatif berarti permintaan turun ketika pendapatan naik, sehingga barang X adalah barang inferior (misalnya beralih dari barang murah ke barang yang lebih baik)."
+        },
+        {
+          "body": "Harga kopi naik 20%, sedangkan permintaan teh naik 10%. Koefisien elastisitas silang dan hubungan kedua barang adalah …",
+          "options": ["−0,5; komplementer", "2; komplementer", "0,5; substitusi", "2; substitusi", "0; tidak berhubungan"],
+          "answer": [2],
+          "explanation": "Elastisitas silang = %ΔQ<sub>teh</sub>/%ΔP<sub>kopi</sub> = 10%/20% = 0,5. Nilai positif menunjukkan barang substitusi: ketika kopi mahal, konsumen beralih ke teh."
+        },
+        {
+          "body": "<p>Biaya total sebuah perusahaan dinyatakan dengan TC = 1.000 + 20Q + Q² (ribu rupiah).</p><p>Biaya rata-rata (ATC) pada saat memproduksi 10 unit adalah …</p>",
+          "options": ["Rp40 ribu", "Rp100 ribu", "Rp120 ribu", "Rp130 ribu", "Rp1.300 ribu"],
+          "answer": [3],
+          "explanation": "TC(10) = 1.000 + 200 + 100 = 1.300. ATC = TC/Q = 1.300/10 = Rp130 ribu. Nilai 40 adalah biaya marjinal (MC = 20 + 2Q), dan 1.300 adalah biaya total."
+        },
+        {
+          "body": "<p>Sebuah perusahaan di pasar persaingan sempurna menghadapi harga Rp60 ribu per unit. Biaya totalnya TC = 1.000 + 20Q + Q² (ribu rupiah).</p><p>Jumlah produksi yang memaksimumkan laba dan kondisi perusahaan pada tingkat produksi itu adalah …</p>",
+          "options": [
+            "10 unit; laba Rp200 ribu",
+            "20 unit; laba Rp600 ribu",
+            "40 unit; rugi Rp1.000 ribu",
+            "30 unit; laba Rp200 ribu",
+            "20 unit; rugi Rp600 ribu"
+          ],
+          "answer": [4],
+          "explanation": "Syarat optimum persaingan sempurna: P = MC → 60 = 20 + 2Q → Q = 20. TR = 60 × 20 = 1.200; TC = 1.000 + 400 + 400 = 1.800. Hasilnya rugi Rp600 ribu, tetapi ini rugi minimum. Perusahaan tetap berproduksi dalam jangka pendek karena harga (60) di atas biaya variabel rata-rata (20 + Q = 40)."
+        },
+        {
+          "body": "PDB suatu negara Rp20.000 triliun dan jumlah penduduknya 280 juta jiwa. Pendapatan per kapita negara tersebut mendekati …",
+          "options": ["Rp7,14 juta", "Rp71,4 juta", "Rp714 juta", "Rp14 juta", "Rp714 ribu"],
+          "answer": [1],
+          "explanation": "Pendapatan per kapita = 20.000 × 10<sup>12</sup> / 280 × 10<sup>6</sup> ≈ 71,4 × 10<sup>6</sup> = Rp71,4 juta per orang per tahun. Kesalahan pangkat sering menghasilkan 7,14 juta atau 714 juta."
+        },
+        {
+          "body": "<p>Harga tiga kebutuhan pokok di sebuah pasar:</p><table><thead><tr><th>Barang</th><th>2024 (Rp)</th><th>2025 (Rp)</th></tr></thead><tbody><tr><td>Beras (kg)</td><td>12.000</td><td>13.200</td></tr><tr><td>Gula (kg)</td><td>15.000</td><td>16.500</td></tr><tr><td>Minyak goreng (L)</td><td>20.000</td><td>22.000</td></tr></tbody></table><p>Indeks harga agregatif tidak tertimbang tahun 2025 dengan tahun dasar 2024 adalah …</p>",
+          "options": ["105", "108", "109", "110", "112"],
+          "answer": [3],
+          "explanation": "IH = ΣP<sub>n</sub>/ΣP<sub>0</sub> × 100 = (13.200 + 16.500 + 22.000)/(12.000 + 15.000 + 20.000) × 100 = 51.700/47.000 × 100 = 110. Setiap harga naik 10%."
+        },
+        {
+          "body": "Seorang nasabah menyetor uang tunai Rp100 juta ke bank. Rasio giro wajib minimum (GWM) 10% dan seluruh kelebihan dana disalurkan sebagai kredit serta kembali disimpan di sistem perbankan. Jumlah maksimum uang giral yang dapat tercipta dalam sistem perbankan adalah …",
+          "options": ["Rp10 juta", "Rp90 juta", "Rp100 juta", "Rp900 juta", "Rp1 miliar"],
+          "answer": [4],
+          "explanation": "Pengganda uang = 1/GWM = 1/0,1 = 10. Total simpanan (uang giral) maksimum = 10 × Rp100 juta = Rp1 miliar. Dari jumlah itu, tambahan kredit baru yang tercipta Rp900 juta."
+        },
+        {
+          "body": "Lembaga yang berwenang mengatur dan mengawasi kegiatan perbankan, pasar modal, asuransi, dan pembiayaan di Indonesia adalah …",
+          "options": ["Otoritas Jasa Keuangan (OJK)", "Badan Pusat Statistik (BPS)", "Kementerian Perdagangan", "Lembaga Penjamin Simpanan (LPS)", "Badan Pemeriksa Keuangan (BPK)"],
+          "answer": [0],
+          "explanation": "OJK mengatur dan mengawasi seluruh sektor jasa keuangan: perbankan, pasar modal, dan industri keuangan nonbank. LPS menjamin simpanan nasabah, BPS menyediakan data statistik, dan BPK memeriksa keuangan negara."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>benar</b> tentang dampak inflasi tinggi?",
+          "options": [
+            "Pekerja dengan gaji tetap mengalami penurunan daya beli.",
+            "Debitur cenderung diuntungkan karena nilai riil utangnya berkurang.",
+            "Penabung diuntungkan jika bunga tabungan lebih rendah daripada inflasi.",
+            "Daya saing barang ekspor dapat menurun karena harga produk dalam negeri naik."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "Inflasi menurunkan nilai riil uang, sehingga penerima pendapatan tetap dirugikan dan debitur diuntungkan (membayar dengan uang yang nilainya lebih rendah). Jika bunga tabungan di bawah inflasi, bunga riilnya negatif sehingga penabung dirugikan. Harga dalam negeri yang naik membuat ekspor kurang kompetitif."
+        },
+        {
+          "body": "<p>Tarif PPh orang pribadi: 5% untuk penghasilan kena pajak (PKP) sampai Rp60 juta, dan 15% untuk PKP di atas Rp60 juta sampai Rp250 juta.</p><p>Pajak terutang untuk PKP Rp100 juta setahun adalah …</p>",
+          "options": ["Rp5 juta", "Rp6 juta", "Rp9 juta", "Rp12 juta", "Rp15 juta"],
+          "answer": [2],
+          "explanation": "Tarif progresif berlapis: 5% × 60 juta = 3 juta, ditambah 15% × (100 − 60) juta = 6 juta. Total Rp9 juta. Rp15 juta keliru karena menerapkan 15% pada seluruh PKP."
+        },
+        {
+          "body": "Pemerintah mengenakan tarif bea masuk yang tinggi pada impor baja. Manakah dampak yang <b>mungkin</b> terjadi?",
+          "options": [
+            "Konsumen baja diuntungkan karena harga baja turun.",
+            "Harga baja impor di dalam negeri naik.",
+            "Jumlah baja yang diimpor cenderung turun.",
+            "Produsen baja dalam negeri lebih terlindungi dari persaingan."
+          ],
+          "answer": [1, 2, 3],
+          "explanation": "Tarif menambah biaya impor, sehingga harga baja impor naik, volume impor turun, dan produsen dalam negeri terlindungi (proteksi). Konsumen justru dirugikan karena harga baja secara umum naik."
+        },
+        {
+          "body": "<p>Data perdagangan luar negeri suatu negara (miliar USD): ekspor migas 30, ekspor nonmigas 220, impor migas 40, dan impor nonmigas 190.</p><p>Pernyataan yang tepat berdasarkan data tersebut adalah …</p>",
+          "options": [
+            "Neraca perdagangan defisit 20 miliar USD.",
+            "Neraca perdagangan surplus 20 miliar USD, meskipun perdagangan migas defisit 10 miliar USD.",
+            "Neraca perdagangan migas surplus 10 miliar USD.",
+            "Neraca perdagangan seimbang.",
+            "Neraca perdagangan nonmigas defisit 30 miliar USD."
+          ],
+          "answer": [1],
+          "explanation": "Total ekspor = 250; total impor = 230 → surplus 20 miliar USD. Migas: 30 − 40 = −10 (defisit). Nonmigas: 220 − 190 = +30 (surplus)."
+        },
+        {
+          "body": "<p>Koperasi sekolah memperoleh SHU Rp100 juta, dengan pembagian 40% untuk jasa modal dan 30% untuk jasa anggota (transaksi). Total simpanan seluruh anggota Rp500 juta dan total transaksi anggota Rp1 miliar.</p><p>Bagian SHU untuk Ani, yang memiliki simpanan Rp5 juta dan bertransaksi Rp20 juta, adalah …</p>",
+          "options": ["Rp0,4 juta", "Rp0,6 juta", "Rp1,0 juta", "Rp1,4 juta", "Rp2,0 juta"],
+          "answer": [2],
+          "explanation": "Jasa modal = 40% × 100 = 40 juta; bagian Ani = 5/500 × 40 = 0,4 juta. Jasa anggota = 30% × 100 = 30 juta; bagian Ani = 20/1.000 × 30 = 0,6 juta. Total Rp1,0 juta."
+        },
+        {
+          "body": "Sebuah usaha jasa membayar utang kepada pemasok sebesar Rp2.000.000 secara tunai. Jurnal yang tepat untuk transaksi tersebut adalah …",
+          "options": [
+            "(D) Utang Usaha Rp2.000.000; (K) Kas Rp2.000.000",
+            "(D) Kas Rp2.000.000; (K) Utang Usaha Rp2.000.000",
+            "(D) Beban Usaha Rp2.000.000; (K) Kas Rp2.000.000",
+            "(D) Utang Usaha Rp2.000.000; (K) Modal Rp2.000.000",
+            "(D) Piutang Usaha Rp2.000.000; (K) Kas Rp2.000.000"
+          ],
+          "answer": [0],
+          "explanation": "Pembayaran utang mengurangi liabilitas (Utang Usaha di debit) dan mengurangi aset (Kas di kredit). Pembayaran ini bukan beban, karena bebannya sudah diakui saat transaksi awal."
+        },
+        {
+          "body": "<p>Sebuah peralatan dibeli pada 1 April 2025 seharga Rp50.000.000, dengan nilai sisa Rp5.000.000 dan umur ekonomis 5 tahun. Penyusutan dihitung dengan metode garis lurus.</p><p>Beban penyusutan peralatan untuk tahun 2025 (berakhir 31 Desember) adalah …</p>",
+          "options": ["Rp4.500.000", "Rp6.750.000", "Rp7.500.000", "Rp9.000.000", "Rp10.000.000"],
+          "answer": [1],
+          "explanation": "Penyusutan per tahun = (50.000.000 − 5.000.000)/5 = Rp9.000.000. Tahun 2025 hanya 9 bulan (April–Desember): 9/12 × 9.000.000 = Rp6.750.000. Rp10.000.000 keliru karena mengabaikan nilai sisa."
+        },
+        {
+          "body": "Manakah pengelompokan akun dalam laporan posisi keuangan (neraca) yang <b>tepat</b>?",
+          "options": [
+            "Piutang usaha termasuk aset lancar.",
+            "Peralatan kantor termasuk aset tetap.",
+            "Utang bank berjangka 5 tahun termasuk liabilitas jangka pendek.",
+            "Perlengkapan kantor termasuk aset lancar."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "Piutang dan perlengkapan akan berubah menjadi kas atau habis dipakai dalam satu periode, sehingga termasuk aset lancar. Peralatan dipakai lebih dari satu tahun sehingga termasuk aset tetap. Utang berjangka 5 tahun adalah liabilitas jangka panjang."
+        },
+        {
+          "body": "<p>Data perusahaan dagang selama 2025: persediaan awal Rp20 juta, pembelian Rp80 juta, beban angkut pembelian Rp2 juta, retur pembelian Rp4 juta, dan persediaan akhir Rp18 juta.</p><p>Harga pokok penjualan (HPP) perusahaan tersebut adalah …</p>",
+          "options": ["Rp76 juta", "Rp78 juta", "Rp80 juta", "Rp82 juta", "Rp84 juta"],
+          "answer": [2],
+          "explanation": "Pembelian bersih = 80 + 2 − 4 = 78 juta. Barang tersedia untuk dijual = 20 + 78 = 98 juta. HPP = 98 − 18 = Rp80 juta."
+        },
+        {
+          "body": "Jika persediaan akhir barang dagang tercatat terlalu tinggi, dampaknya terhadap laporan laba rugi periode tersebut adalah …",
+          "options": [
+            "HPP terlalu tinggi dan laba kotor terlalu rendah",
+            "HPP dan laba kotor tidak terpengaruh",
+            "penjualan bersih terlalu tinggi",
+            "HPP terlalu rendah sehingga laba kotor terlalu tinggi",
+            "beban usaha terlalu tinggi"
+          ],
+          "answer": [3],
+          "explanation": "HPP = barang tersedia untuk dijual − persediaan akhir. Persediaan akhir yang terlalu tinggi membuat HPP terlalu rendah, sehingga laba kotor (penjualan − HPP) terlalu tinggi."
+        },
+        {
+          "body": "Pembayaran berikut yang termasuk retribusi, bukan pajak, adalah …",
+          "options": [
+            "pajak penghasilan yang dipotong dari gaji",
+            "pajak pertambahan nilai saat membeli barang",
+            "pajak kendaraan bermotor tahunan",
+            "pajak bumi dan bangunan",
+            "karcis parkir di area pasar milik pemerintah daerah"
+          ],
+          "answer": [4],
+          "explanation": "Retribusi dibayar karena memperoleh jasa atau fasilitas tertentu secara langsung dari pemerintah daerah (kontraprestasi langsung), seperti parkir di pasar. Pajak tidak memberikan imbalan langsung kepada pembayarnya."
+        },
+        {
+          "body": "<p>Dalam rantai produksi roti, petani menjual gandum kepada penggilingan seharga Rp2.000, penggilingan menjual tepung kepada pabrik roti seharga Rp3.500, dan pabrik menjual roti kepada konsumen seharga Rp6.000.</p><p>Nilai yang dihitung dalam PDB dari seluruh rantai produksi tersebut adalah …</p>",
+          "options": ["Rp2.000", "Rp3.500", "Rp6.000", "Rp9.500", "Rp11.500"],
+          "answer": [2],
+          "explanation": "Pendekatan produksi menjumlahkan nilai tambah: 2.000 + (3.500 − 2.000) + (6.000 − 3.500) = Rp6.000, sama dengan nilai barang akhir. Menjumlahkan semua transaksi (Rp11.500) menimbulkan penghitungan ganda."
+        },
+        {
+          "body": "Sebuah negara menjual produk bajanya di pasar luar negeri dengan harga lebih murah daripada harga jual di dalam negerinya sendiri. Praktik tersebut disebut …",
+          "options": ["dumping", "embargo", "kuota", "subsidi ekspor", "devaluasi"],
+          "answer": [0],
+          "explanation": "Dumping adalah menjual barang di pasar luar negeri dengan harga lebih rendah daripada harga di dalam negeri (atau di bawah biaya produksi) untuk merebut pasar. Embargo adalah larangan perdagangan, sedangkan kuota adalah pembatasan jumlah."
+        },
+        {
+          "body": "Gangguan pasokan minyak dunia menyebabkan biaya produksi naik di banyak sektor. Dalam model permintaan dan penawaran agregat, dampak jangka pendek yang paling mungkin adalah …",
+          "options": [
+            "penawaran agregat bergeser ke kanan sehingga harga turun dan output naik",
+            "permintaan agregat bergeser ke kanan sehingga harga dan output naik",
+            "permintaan agregat bergeser ke kiri sehingga harga dan output turun",
+            "penawaran agregat bergeser ke kiri sehingga harga naik dan output turun (stagflasi)",
+            "tidak ada perubahan harga maupun output"
+          ],
+          "answer": [3],
+          "explanation": "Kenaikan biaya produksi adalah guncangan penawaran negatif: kurva AS bergeser ke kiri. Akibatnya tingkat harga naik (inflasi) sekaligus output turun (dan pengangguran naik). Kombinasi ini disebut stagflasi."
+        }
+      ]
+    }
+  ]
+}

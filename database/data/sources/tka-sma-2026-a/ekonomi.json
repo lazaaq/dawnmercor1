@@ -1,0 +1,235 @@
+{
+  "subject": "ekonomi",
+  "duration_minutes": 60,
+  "groups": [
+    {
+      "stimulus": null,
+      "questions": [
+        {
+          "body": "<p>Setelah lulus SMA, Rina memiliki tiga pilihan: (1) kuliah, (2) bekerja di pabrik dengan gaji Rp3.500.000 per bulan, atau (3) bekerja sebagai admin toko daring dengan gaji Rp4.000.000 per bulan. Rina memutuskan untuk kuliah.</p><p>Biaya peluang (<i>opportunity cost</i>) Rina selama satu tahun adalah …</p>",
+          "options": ["Rp4.000.000", "Rp42.000.000", "Rp48.000.000", "Rp90.000.000", "Rp7.500.000"],
+          "answer": [2],
+          "explanation": "Biaya peluang adalah nilai alternatif terbaik yang dikorbankan, bukan jumlah semua alternatif. Alternatif terbaik adalah gaji admin Rp4.000.000 × 12 bulan = Rp48.000.000. Rp90.000.000 keliru karena menjumlahkan dua pekerjaan yang tidak mungkin dijalani bersamaan."
+        },
+        {
+          "body": "<p>Kurva kemungkinan produksi (<i>production possibility frontier</i>) suatu negara menggambarkan kombinasi produksi beras dan tekstil. Pada tahun tertentu, produksi negara itu berada di titik <b>di dalam</b> kurva.</p><p>Kondisi tersebut menunjukkan bahwa …</p>",
+          "options": [
+            "sebagian sumber daya ekonomi belum dimanfaatkan secara penuh atau efisien",
+            "negara tersebut telah mencapai produksi maksimum",
+            "kombinasi produksi tersebut tidak mungkin dicapai dengan sumber daya yang ada",
+            "teknologi produksi negara tersebut telah meningkat",
+            "negara tersebut hanya memproduksi satu jenis barang"
+          ],
+          "answer": [0],
+          "explanation": "Titik pada kurva = efisien (sumber daya terpakai penuh). Titik di dalam kurva = ada pengangguran sumber daya atau inefisiensi. Titik di luar kurva = belum dapat dicapai. Kemajuan teknologi menggeser kurva ke luar."
+        },
+        {
+          "body": "<p>Fungsi permintaan dan penawaran suatu barang adalah Qd = 100 − 2P dan Qs = −20 + 4P (P dalam ribu rupiah, Q dalam unit).</p><p>Harga dan jumlah keseimbangan pasar adalah …</p>",
+          "options": ["P = 15; Q = 70", "P = 30; Q = 40", "P = 20; Q = 40", "P = 20; Q = 60", "P = 40; Q = 20"],
+          "answer": [3],
+          "explanation": "Keseimbangan: Qd = Qs → 100 − 2P = −20 + 4P → 6P = 120 → P = 20. Q = 100 − 2(20) = 60. Cek: Qs = −20 + 80 = 60 ✓."
+        },
+        {
+          "body": "<p>Pada pasar dengan Qd = 100 − 2P dan Qs = −20 + 4P (P dalam ribu rupiah), pemerintah mengenakan pajak sebesar Rp3 ribu per unit kepada produsen.</p><p>Harga keseimbangan setelah pajak dan beban pajak yang ditanggung konsumen per unit adalah …</p>",
+          "options": [
+            "P = 23; Rp3 ribu",
+            "P = 20; Rp0",
+            "P = 21; Rp1 ribu",
+            "P = 22; Rp1 ribu",
+            "P = 22; Rp2 ribu"
+          ],
+          "answer": [4],
+          "explanation": "Pajak menggeser penawaran: Qs' = −20 + 4(P − 3) = −32 + 4P. 100 − 2P = −32 + 4P → P = 22 (Q = 56). Harga naik 22 − 20 = Rp2 ribu ditanggung konsumen; sisanya Rp1 ribu ditanggung produsen. Konsumen menanggung lebih besar karena permintaannya relatif kurang elastis dibandingkan penawaran."
+        },
+        {
+          "body": "<p>Ketika harga suatu barang naik dari Rp10.000 menjadi Rp12.000, jumlah barang yang diminta turun dari 500 unit menjadi 450 unit.</p><p>Koefisien elastisitas permintaan (nilai mutlak) dan jenis elastisitasnya adalah …</p>",
+          "options": ["2; elastis", "0,5; inelastis", "1; uniter", "0,1; inelastis", "0,2; inelastis"],
+          "answer": [1],
+          "explanation": "Ed = (%ΔQ)/(%ΔP) = (−50/500)/(2.000/10.000) = −0,1/0,2 = −0,5. Nilai mutlak 0,5 < 1 → permintaan inelastis: perubahan jumlah diminta lebih kecil daripada perubahan harga."
+        },
+        {
+          "body": "Manakah peristiwa yang menyebabkan <b>kurva bergeser</b> (bukan pergerakan di sepanjang kurva) seperti dijelaskan?",
+          "options": [
+            "Kenaikan pendapatan konsumen menggeser kurva permintaan barang normal ke kanan.",
+            "Kenaikan harga barang itu sendiri menggeser kurva permintaannya ke kiri.",
+            "Kenaikan harga barang substitusi menggeser kurva permintaan barang tersebut ke kanan.",
+            "Kenaikan biaya bahan baku menggeser kurva penawaran ke kiri."
+          ],
+          "answer": [0, 2, 3],
+          "explanation": "Perubahan faktor selain harga barang itu sendiri (pendapatan, harga barang lain, biaya produksi) menggeser kurva. Perubahan harga barang itu sendiri hanya menyebabkan pergerakan di sepanjang kurva permintaan, bukan pergeseran."
+        },
+        {
+          "body": "<p>Industri semen di suatu negara dikuasai oleh empat perusahaan besar. Ketika salah satu perusahaan menurunkan harga, perusahaan lain segera ikut menurunkan harga agar pangsa pasarnya tidak berkurang. Hambatan masuk ke industri ini tinggi karena memerlukan modal sangat besar.</p><p>Struktur pasar yang digambarkan adalah …</p>",
+          "options": ["pasar persaingan sempurna", "monopoli", "persaingan monopolistik", "oligopoli", "monopsoni"],
+          "answer": [3],
+          "explanation": "Ciri oligopoli: sedikit penjual besar, keputusan harga saling bergantung (perusahaan bereaksi terhadap pesaing), dan hambatan masuk tinggi. Monopoli hanya satu penjual; persaingan monopolistik memiliki banyak penjual dengan produk terdiferensiasi."
+        },
+        {
+          "body": "<p>Data perekonomian suatu negara (triliun rupiah): konsumsi rumah tangga 1.200, investasi 400, pengeluaran pemerintah 500, ekspor 300, dan impor 350.</p><p>Pendapatan nasional menurut pendekatan pengeluaran adalah …</p>",
+          "options": ["1.700 triliun", "1.950 triliun", "2.050 triliun", "2.400 triliun", "2.750 triliun"],
+          "answer": [2],
+          "explanation": "Y = C + I + G + (X − M) = 1.200 + 400 + 500 + (300 − 350) = 2.050 triliun. Impor dikurangkan karena merupakan pengeluaran untuk barang produksi negara lain."
+        },
+        {
+          "body": "<p>PDB nominal suatu negara tahun 2024 sebesar Rp2.200 triliun dengan deflator PDB 110, sedangkan tahun 2025 sebesar Rp2.420 triliun dengan deflator 115.</p><p>Pertumbuhan ekonomi riil tahun 2025 mendekati …</p>",
+          "options": ["4,5%", "5,2%", "10,0%", "10,5%", "15,0%"],
+          "answer": [1],
+          "explanation": "PDB riil = PDB nominal / deflator × 100. Tahun 2024: 2.200/1,10 = 2.000; tahun 2025: 2.420/1,15 ≈ 2.104,3. Pertumbuhan riil = (2.104,3 − 2.000)/2.000 ≈ 5,2%. Nilai 10% adalah pertumbuhan nominal yang masih memuat kenaikan harga."
+        },
+        {
+          "body": "<p>Indeks Harga Konsumen (IHK) suatu kota pada Desember 2024 sebesar 120 dan pada Desember 2025 sebesar 126.</p><p>Laju inflasi kota tersebut selama tahun 2025 adalah …</p>",
+          "options": ["0,5%", "4,8%", "5,0%", "6,0%", "26%"],
+          "answer": [2],
+          "explanation": "Inflasi = (IHK<sub>t</sub> − IHK<sub>t−1</sub>)/IHK<sub>t−1</sub> × 100% = (126 − 120)/120 × 100% = 5%. Nilai 6% hanya selisih poin indeks, dan 4,8% keliru karena membagi dengan IHK tahun berjalan."
+        },
+        {
+          "body": "Untuk menekan inflasi yang terlalu tinggi, kebijakan yang dapat ditempuh Bank Indonesia adalah …",
+          "options": [
+            "menaikkan suku bunga acuan (BI-Rate)",
+            "menjual surat berharga kepada perbankan melalui operasi pasar terbuka",
+            "menurunkan giro wajib minimum (GWM) bank umum",
+            "menaikkan giro wajib minimum (GWM) bank umum"
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "Inflasi tinggi diatasi dengan kebijakan moneter kontraktif yang mengurangi jumlah uang beredar: menaikkan suku bunga acuan, menjual surat berharga (menyerap likuiditas), dan menaikkan GWM. Menurunkan GWM justru menambah dana yang dapat disalurkan bank (ekspansif)."
+        },
+        {
+          "body": "<p>Perekonomian suatu negara mengalami resesi: permintaan agregat lemah dan pengangguran meningkat.</p><p>Kebijakan fiskal yang paling tepat untuk kondisi tersebut adalah …</p>",
+          "options": [
+            "menaikkan tarif pajak penghasilan dan mengurangi belanja pemerintah",
+            "menaikkan suku bunga kredit perbankan",
+            "mencetak uang sebanyak-banyaknya",
+            "mengurangi subsidi dan menunda proyek infrastruktur",
+            "menambah belanja pemerintah dan/atau menurunkan pajak"
+          ],
+          "answer": [4],
+          "explanation": "Resesi memerlukan kebijakan fiskal ekspansif yang mendorong permintaan agregat: belanja pemerintah naik dan/atau pajak turun sehingga pendapatan masyarakat yang dapat dibelanjakan meningkat. Suku bunga dan jumlah uang beredar termasuk kebijakan moneter, bukan fiskal."
+        },
+        {
+          "body": "<p>Dalam perekonomian dua sektor, kecenderungan mengonsumsi marjinal (MPC) masyarakat sebesar 0,8. Pemerintah meningkatkan pengeluaran sebesar Rp100 triliun.</p><p>Dengan asumsi tidak ada perubahan pajak, pendapatan nasional diperkirakan naik sebesar …</p>",
+          "options": ["Rp125 triliun", "Rp400 triliun", "Rp500 triliun", "Rp800 triliun", "Rp1.000 triliun"],
+          "answer": [2],
+          "explanation": "Angka pengganda (multiplier) = 1/(1 − MPC) = 1/0,2 = 5. ΔY = 5 × Rp100 triliun = Rp500 triliun. Belanja awal menjadi pendapatan orang lain yang sebagian dibelanjakan lagi, begitu seterusnya."
+        },
+        {
+          "body": "<p>Fungsi konsumsi suatu masyarakat dinyatakan dengan C = 200 + 0,75Y (dalam miliar rupiah).</p><p>Besar tabungan ketika pendapatan Y = 1.200 miliar adalah …</p>",
+          "options": ["100 miliar", "200 miliar", "300 miliar", "900 miliar", "1.100 miliar"],
+          "answer": [0],
+          "explanation": "S = Y − C = Y − (200 + 0,75Y) = −200 + 0,25Y. Untuk Y = 1.200: S = −200 + 300 = 100 miliar. (Konsumsi = 1.100 miliar.)"
+        },
+        {
+          "body": "<p>Data ketenagakerjaan suatu negara: penduduk usia kerja 200 juta jiwa, angkatan kerja 140 juta jiwa, dan penduduk yang bekerja 133 juta jiwa.</p><p>Manakah pernyataan yang <b>benar</b>?</p>",
+          "options": [
+            "Tingkat pengangguran terbuka (TPT) adalah 5%.",
+            "TPT dihitung dari jumlah penganggur dibagi jumlah penduduk usia kerja.",
+            "Tingkat partisipasi angkatan kerja (TPAK) adalah 70%.",
+            "Jumlah penduduk yang bukan angkatan kerja adalah 60 juta jiwa."
+          ],
+          "answer": [0, 2, 3],
+          "explanation": "Penganggur = 140 − 133 = 7 juta. TPT = penganggur/angkatan kerja = 7/140 = 5% (pembaginya angkatan kerja, bukan penduduk usia kerja). TPAK = 140/200 = 70%. Bukan angkatan kerja (sekolah, mengurus rumah tangga, dll.) = 200 − 140 = 60 juta."
+        },
+        {
+          "body": "<p>Waktu kerja yang diperlukan untuk memproduksi satu unit barang di dua negara:</p><table><thead><tr><th>Negara</th><th>Kain (1 unit)</th><th>Beras (1 unit)</th></tr></thead><tbody><tr><td>A</td><td>4 jam</td><td>2 jam</td></tr><tr><td>B</td><td>6 jam</td><td>12 jam</td></tr></tbody></table><p>Berdasarkan teori keunggulan komparatif, spesialisasi yang menguntungkan kedua negara adalah …</p>",
+          "options": [
+            "Negara A memproduksi keduanya karena unggul mutlak pada kedua barang.",
+            "Negara A berspesialisasi pada beras, sedangkan negara B pada kain.",
+            "Negara A berspesialisasi pada kain, sedangkan negara B pada beras.",
+            "Perdagangan tidak menguntungkan karena negara B tidak memiliki keunggulan apa pun.",
+            "Kedua negara sebaiknya berspesialisasi pada kain."
+          ],
+          "answer": [1],
+          "explanation": "Biaya peluang 1 kain: di A = 4/2 = 2 beras; di B = 6/12 = 0,5 beras → B lebih murah memproduksi kain. Biaya peluang 1 beras: di A = 0,5 kain; di B = 2 kain → A lebih murah memproduksi beras. Meskipun A unggul mutlak pada kedua barang, perdagangan tetap menguntungkan bila tiap negara berspesialisasi sesuai keunggulan komparatifnya."
+        },
+        {
+          "body": "<p>Kurs rupiah terhadap dolar AS berubah dari Rp15.000/USD menjadi Rp16.000/USD.</p><p>Manakah pernyataan yang <b>benar</b> tentang perubahan tersebut?</p>",
+          "options": [
+            "Beban pembayaran utang luar negeri dalam dolar menjadi lebih ringan jika dihitung dalam rupiah.",
+            "Rupiah mengalami depresiasi terhadap dolar AS.",
+            "Harga barang impor dalam rupiah cenderung naik.",
+            "Barang ekspor Indonesia menjadi relatif lebih murah bagi pembeli luar negeri."
+          ],
+          "answer": [1, 2, 3],
+          "explanation": "Diperlukan lebih banyak rupiah untuk 1 USD → rupiah melemah (depresiasi). Akibatnya impor lebih mahal dalam rupiah dan ekspor lebih murah dalam dolar sehingga daya saing ekspor cenderung naik. Utang dalam dolar justru makin berat dalam rupiah."
+        },
+        {
+          "body": "<p>Seorang importir harus membayar tagihan sebesar USD5.000 kepada pemasok luar negeri. Bank menetapkan kurs beli Rp16.000/USD dan kurs jual Rp16.200/USD.</p><p>Jumlah rupiah yang harus dibayarkan importir kepada bank untuk memperoleh dolar tersebut adalah …</p>",
+          "options": ["Rp79.000.000", "Rp80.000.000", "Rp80.500.000", "Rp81.000.000", "Rp81.600.000"],
+          "answer": [3],
+          "explanation": "Importir membeli dolar dari bank, sehingga yang dipakai adalah kurs jual bank: 5.000 × Rp16.200 = Rp81.000.000. Kurs beli (Rp16.000) dipakai saat bank membeli valuta asing dari nasabah, misalnya eksportir yang menukar dolar."
+        },
+        {
+          "body": "Dalam neraca pembayaran Indonesia, pembayaran bunga atas utang luar negeri pemerintah dicatat pada …",
+          "options": [
+            "transaksi berjalan, bagian neraca pendapatan primer",
+            "transaksi berjalan, bagian neraca barang",
+            "transaksi modal",
+            "transaksi finansial, bagian investasi langsung",
+            "cadangan devisa"
+          ],
+          "answer": [0],
+          "explanation": "Bunga utang adalah balas jasa atas modal (pendapatan investasi), sehingga dicatat sebagai pendapatan primer dalam transaksi berjalan. Pembayaran pokok utang dicatat di transaksi finansial."
+        },
+        {
+          "body": "<p>Sebuah usaha jasa fotokopi membeli peralatan senilai Rp5.000.000 secara kredit.</p><p>Pengaruh transaksi tersebut terhadap persamaan dasar akuntansi adalah …</p>",
+          "options": [
+            "aset bertambah, ekuitas bertambah",
+            "aset berkurang, liabilitas berkurang",
+            "aset bertambah dan berkurang dalam jumlah yang sama",
+            "aset bertambah, liabilitas bertambah",
+            "liabilitas bertambah, ekuitas berkurang"
+          ],
+          "answer": [3],
+          "explanation": "Peralatan (aset) bertambah Rp5.000.000 dan utang usaha (liabilitas) bertambah Rp5.000.000 karena belum dibayar. Ekuitas tidak berubah. Jika dibeli tunai, yang terjadi adalah aset bertambah dan berkurang dalam jumlah sama (kas berkurang)."
+        },
+        {
+          "body": "<p>Data usaha milik Pak Budi selama tahun 2025: modal awal Rp50.000.000, tambahan investasi pemilik Rp5.000.000, laba bersih Rp12.000.000, dan pengambilan pribadi (prive) Rp3.000.000.</p><p>Modal Pak Budi pada akhir tahun 2025 adalah …</p>",
+          "options": ["Rp60.000.000", "Rp62.000.000", "Rp64.000.000", "Rp67.000.000", "Rp70.000.000"],
+          "answer": [2],
+          "explanation": "Modal akhir = modal awal + investasi tambahan + laba bersih − prive = 50 + 5 + 12 − 3 = Rp64.000.000. Prive mengurangi modal karena merupakan pengambilan untuk kepentingan pribadi pemilik."
+        },
+        {
+          "body": "<p>Pada 1 Oktober 2025, sebuah perusahaan membayar premi asuransi Rp12.000.000 untuk masa 12 bulan dan mencatatnya sebagai <i>Asuransi Dibayar di Muka</i> (aset).</p><p>Jurnal penyesuaian yang tepat pada 31 Desember 2025 adalah …</p>",
+          "options": [
+            "(D) Asuransi Dibayar di Muka Rp3.000.000; (K) Beban Asuransi Rp3.000.000",
+            "(D) Beban Asuransi Rp9.000.000; (K) Asuransi Dibayar di Muka Rp9.000.000",
+            "(D) Beban Asuransi Rp12.000.000; (K) Kas Rp12.000.000",
+            "(D) Asuransi Dibayar di Muka Rp9.000.000; (K) Kas Rp9.000.000",
+            "(D) Beban Asuransi Rp3.000.000; (K) Asuransi Dibayar di Muka Rp3.000.000"
+          ],
+          "answer": [4],
+          "explanation": "Hingga 31 Desember, asuransi yang sudah terpakai 3 bulan (Okt–Des) = 3/12 × 12.000.000 = Rp3.000.000. Bagian ini dipindahkan dari aset ke beban: Beban Asuransi didebit dan Asuransi Dibayar di Muka dikredit Rp3.000.000. Sisa aset Rp9.000.000."
+        },
+        {
+          "body": "<p>Data sebuah usaha jasa selama Januari 2026: pendapatan jasa Rp80.000.000, beban gaji Rp30.000.000, beban sewa Rp12.000.000, beban listrik Rp3.000.000, beban penyusutan peralatan Rp5.000.000, dan prive pemilik Rp4.000.000.</p><p>Laba bersih usaha tersebut adalah …</p>",
+          "options": ["Rp26.000.000", "Rp30.000.000", "Rp35.000.000", "Rp38.000.000", "Rp50.000.000"],
+          "answer": [1],
+          "explanation": "Laba bersih = pendapatan − total beban = 80 − (30 + 12 + 3 + 5) = Rp30.000.000. Prive bukan beban usaha, sehingga tidak dikurangkan dalam laporan laba rugi; prive mengurangi modal di laporan perubahan ekuitas."
+        },
+        {
+          "body": "<p>Rancangan APBN suatu tahun memuat pendapatan negara Rp2.800 triliun dan belanja negara Rp3.300 triliun. Produk Domestik Bruto (PDB) tahun tersebut diperkirakan Rp22.000 triliun. Undang-undang membatasi defisit anggaran paling tinggi 3% dari PDB.</p><p>Pernyataan yang tepat tentang rancangan APBN tersebut adalah …</p>",
+          "options": [
+            "APBN defisit Rp500 triliun atau sekitar 2,27% PDB, masih di bawah batas yang ditetapkan.",
+            "APBN surplus Rp500 triliun karena pendapatan lebih kecil daripada belanja.",
+            "APBN defisit Rp500 triliun atau sekitar 15% PDB, melampaui batas yang ditetapkan.",
+            "APBN seimbang karena defisit dapat ditutup dengan pembiayaan.",
+            "APBN defisit Rp500 triliun atau sekitar 3,5% PDB, melampaui batas yang ditetapkan."
+          ],
+          "answer": [0],
+          "explanation": "Defisit = belanja − pendapatan = 3.300 − 2.800 = Rp500 triliun. Rasio terhadap PDB = 500/22.000 ≈ 2,27%, di bawah batas 3%. Angka 15% keliru karena membandingkan defisit dengan pendapatan negara, bukan dengan PDB."
+        },
+        {
+          "body": "<p>Sebuah pabrik tekstil membuang limbah ke sungai sehingga petani di hilir harus mengeluarkan biaya tambahan untuk menjernihkan air irigasi. Biaya tersebut tidak diperhitungkan dalam harga kain yang dijual pabrik.</p><p>Kebijakan yang paling sesuai untuk mengoreksi kegagalan pasar ini adalah …</p>",
+          "options": [
+            "memberikan subsidi kepada pabrik agar produksinya meningkat",
+            "menetapkan harga maksimum untuk kain",
+            "meminta petani pindah ke lokasi lain",
+            "membebaskan pabrik dari pajak penghasilan",
+            "mengenakan pajak atau pungutan kepada pabrik sebesar biaya kerusakan yang ditimbulkan"
+          ],
+          "answer": [4],
+          "explanation": "Kasus ini merupakan eksternalitas negatif: biaya sosial lebih besar daripada biaya yang ditanggung pabrik, sehingga produksi berlebih. Pajak Pigou sebesar biaya eksternal membuat pabrik menginternalisasi kerusakan dan mengurangi pencemaran. Subsidi justru menambah produksi yang mencemari."
+        }
+      ]
+    }
+  ]
+}

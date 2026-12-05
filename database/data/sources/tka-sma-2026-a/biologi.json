@@ -1,0 +1,281 @@
+{
+  "subject": "biologi",
+  "duration_minutes": 60,
+  "groups": [
+    {
+      "stimulus": null,
+      "questions": [
+        {
+          "body": "<p>Sel-sel asinus pankreas menghasilkan dan menyekresikan enzim-enzim pencernaan dalam jumlah besar.</p><p>Organel yang diperkirakan paling berkembang pada sel-sel tersebut adalah …</p>",
+          "options": ["lisosom dan vakuola", "retikulum endoplasma halus dan peroksisom", "retikulum endoplasma kasar dan badan Golgi", "sentriol dan mikrotubulus", "kloroplas dan mitokondria"],
+          "answer": [2],
+          "explanation": "Enzim adalah protein yang disintesis oleh ribosom pada RE kasar, lalu dimodifikasi dan dikemas oleh badan Golgi menjadi vesikel sekresi. Sel yang aktif menyekresi protein memiliki kedua organel itu dalam jumlah banyak. RE halus berperan dalam sintesis lipid dan detoksifikasi."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p>Siswa merendam potongan kentang berukuran sama dalam larutan sukrosa berbagai konsentrasi selama 2 jam, lalu mengukur perubahan massanya.</p><table><thead><tr><th>Konsentrasi sukrosa (M)</th><th>0,0</th><th>0,2</th><th>0,4</th><th>0,6</th></tr></thead><tbody><tr><td>Perubahan massa (%)</td><td>+12</td><td>+5</td><td>−2</td><td>−9</td></tr></tbody></table>",
+      "questions": [
+        {
+          "body": "Berdasarkan data tersebut, konsentrasi larutan sukrosa yang kira-kira isotonis dengan cairan sel kentang adalah …",
+          "options": ["0,10 M", "0,20 M", "0,27 M", "0,34 M", "0,50 M"],
+          "answer": [3],
+          "explanation": "Larutan isotonis tidak menyebabkan perubahan massa (0%). Nilai 0% berada di antara 0,2 M (+5%) dan 0,4 M (−2%). Interpolasi linear: 0,2 + 0,2 × 5/7 ≈ 0,34 M. Pada konsentrasi lebih rendah, air masuk (massa naik); pada konsentrasi lebih tinggi, air keluar (plasmolisis)."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p>Laju penguraian H₂O₂ oleh enzim katalase dari hati ayam diukur dari volume gas O₂ yang terbentuk per menit pada berbagai suhu.</p><table><thead><tr><th>Suhu (°C)</th><th>10</th><th>25</th><th>37</th><th>50</th><th>70</th></tr></thead><tbody><tr><td>Volume O₂ (mL/menit)</td><td>12</td><td>30</td><td>45</td><td>28</td><td>2</td></tr></tbody></table>",
+      "questions": [
+        {
+          "body": "Manakah simpulan yang <b>sesuai</b> dengan data dan konsep kerja enzim?",
+          "options": [
+            "Suhu optimum enzim katalase berada di sekitar 37 °C.",
+            "Laju yang sangat rendah pada 70 °C terjadi karena enzim mengalami denaturasi.",
+            "Pada 10 °C enzim telah rusak permanen sehingga lajunya rendah.",
+            "Jika enzim yang telah dipanaskan pada 70 °C didinginkan kembali ke 37 °C, lajunya akan kembali menjadi 45 mL/menit."
+          ],
+          "answer": [0, 1],
+          "explanation": "Laju tertinggi pada 37 °C (optimum). Pada suhu tinggi struktur tiga dimensi enzim (situs aktif) rusak → denaturasi, umumnya tidak dapat pulih sehingga laju tidak kembali. Pada suhu rendah enzim hanya kurang aktif karena energi kinetik molekul kecil; enzim tidak rusak dan aktif kembali jika suhu dinaikkan."
+        }
+      ]
+    },
+    {
+      "stimulus": null,
+      "questions": [
+        {
+          "body": "Pada respirasi aerob, tahap yang menghasilkan ATP dalam jumlah terbanyak serta lokasinya adalah …",
+          "options": [
+            "glikolisis di sitoplasma",
+            "dekarboksilasi oksidatif di matriks mitokondria",
+            "siklus Krebs di matriks mitokondria",
+            "fermentasi di sitoplasma",
+            "transpor elektron di membran dalam mitokondria"
+          ],
+          "answer": [4],
+          "explanation": "Glikolisis dan siklus Krebs masing-masing hanya menghasilkan 2 ATP langsung. Sebagian besar ATP (sekitar 28–34) dihasilkan pada rantai transpor elektron dan fosforilasi oksidatif di membran dalam mitokondria, dengan O₂ sebagai akseptor elektron terakhir."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p>Setangkai <i>Hydrilla</i> dimasukkan ke dalam tabung berisi air yang diberi sedikit NaHCO₃, lalu disinari lampu dari berbagai jarak. Jumlah gelembung gas yang keluar dihitung selama 5 menit.</p><table><thead><tr><th>Jarak lampu (cm)</th><th>10</th><th>20</th><th>30</th><th>40</th></tr></thead><tbody><tr><td>Jumlah gelembung</td><td>40</td><td>24</td><td>13</td><td>7</td></tr></tbody></table>",
+      "questions": [
+        {
+          "body": "Manakah pernyataan yang <b>tepat</b> tentang percobaan tersebut?",
+          "options": [
+            "Variabel bebasnya adalah jarak lampu, yang memengaruhi intensitas cahaya.",
+            "Gelembung yang dihasilkan adalah gas oksigen hasil fotosintesis.",
+            "Suhu air sebaiknya dijaga tetap karena lampu dapat memanaskan air.",
+            "Makin dekat lampu, makin sedikit gelembung yang dihasilkan."
+          ],
+          "answer": [0, 1, 2],
+          "explanation": "Jarak lampu diubah untuk mengatur intensitas cahaya (variabel bebas); jumlah gelembung (O₂ dari fotolisis air) adalah variabel terikat. Suhu memengaruhi kerja enzim fotosintesis sehingga harus dikontrol. Data menunjukkan lampu makin dekat justru menghasilkan gelembung makin banyak."
+        }
+      ]
+    },
+    {
+      "stimulus": null,
+      "questions": [
+        {
+          "body": "<p>Pada kacang ercis, biji bulat (B) dominan terhadap keriput (b), dan biji kuning (K) dominan terhadap hijau (k). Tanaman berbiji bulat kuning (BbKk) disilangkan dengan tanaman berbiji bulat hijau (Bbkk).</p><p>Peluang munculnya keturunan berbiji bulat kuning adalah …</p>",
+          "options": ["1/8", "3/16", "1/4", "3/8", "9/16"],
+          "answer": [3],
+          "explanation": "Hitung tiap sifat terpisah. Bb × Bb → bulat = 3/4. Kk × kk → kuning (Kk) = 1/2. P(bulat kuning) = 3/4 × 1/2 = 3/8. Nilai 9/16 berlaku untuk persilangan BbKk × BbKk."
+        },
+        {
+          "body": "<p>Seorang ibu bergolongan darah A heterozigot menikah dengan laki-laki bergolongan darah B heterozigot.</p><p>Peluang pasangan tersebut memiliki anak laki-laki bergolongan darah O adalah …</p>",
+          "options": ["1/16", "1/8", "1/4", "3/8", "1/2"],
+          "answer": [1],
+          "explanation": "I<sup>A</sup>i × I<sup>B</sup>i menghasilkan I<sup>A</sup>I<sup>B</sup>, I<sup>A</sup>i, I<sup>B</sup>i, ii masing-masing 1/4. P(golongan O) = 1/4. P(laki-laki) = 1/2. P(anak laki-laki bergolongan O) = 1/4 × 1/2 = 1/8."
+        },
+        {
+          "body": "<p>Seorang perempuan berpenglihatan normal pembawa (karier) buta warna menikah dengan laki-laki berpenglihatan normal.</p><p>Persentase anak laki-laki mereka yang diperkirakan buta warna adalah …</p>",
+          "options": ["0%", "25%", "50%", "75%", "100%"],
+          "answer": [2],
+          "explanation": "X<sup>C</sup>X<sup>c</sup> × X<sup>C</sup>Y. Anak laki-laki menerima Y dari ayah dan satu kromosom X dari ibu: X<sup>C</sup>Y (normal) atau X<sup>c</sup>Y (buta warna), masing-masing 50%. Dari seluruh anak, peluangnya 25%, tetapi soal menanyakan khusus anak laki-laki."
+        },
+        {
+          "body": "<p>Suatu segmen rantai DNA cetakan (template) memiliki urutan basa 3'–TAC GGA CTT–5'.</p><p>Urutan basa mRNA hasil transkripsi segmen tersebut adalah …</p>",
+          "options": ["5'–AUG CCU GAA–3'", "5'–ATG CCT GAA–3'", "5'–UAC GGA CUU–3'", "3'–AUG CCU GAA–5'", "5'–TAC GGA CTT–3'"],
+          "answer": [0],
+          "explanation": "mRNA komplementer dan antiparalel terhadap DNA cetakan, dengan U menggantikan T: T→A, A→U, C→G, G→C. Hasilnya 5'–AUG CCU GAA–3'. Kodon AUG juga merupakan kodon awal (start codon). Pilihan dengan T bukan RNA."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>benar</b> tentang pembelahan sel?",
+          "options": [
+            "Meiosis menghasilkan empat sel anak yang haploid.",
+            "Pindah silang (<i>crossing over</i>) terjadi pada profase I meiosis.",
+            "Mitosis menghasilkan sel-sel anak yang beragam secara genetik.",
+            "Kromatid saudara berpisah pada anafase II meiosis."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "Meiosis menghasilkan 4 sel haploid (n). Pindah silang terjadi saat kromosom homolog bersinapsis pada profase I dan menjadi sumber variasi. Pada anafase I yang berpisah adalah kromosom homolog, sedangkan kromatid saudara berpisah pada anafase II. Mitosis menghasilkan sel anak yang identik secara genetik."
+        },
+        {
+          "body": "<p>Penggunaan antibiotik yang tidak sesuai anjuran menyebabkan makin banyak ditemukan bakteri yang resisten terhadap antibiotik tersebut.</p><p>Penjelasan yang paling sesuai dengan teori evolusi adalah …</p>",
+          "options": [
+            "Bakteri sengaja mengubah gennya agar kebal setelah terpapar antibiotik.",
+            "Antibiotik mengubah semua bakteri menjadi resisten.",
+            "Bakteri resisten muncul karena bakteri belajar dari bakteri yang mati.",
+            "Resistensi diwariskan karena bakteri sering menggunakan enzim pertahanannya.",
+            "Bakteri yang sejak awal memiliki variasi gen resisten bertahan hidup dan berkembang biak, sehingga proporsi bakteri resisten meningkat."
+          ],
+          "answer": [4],
+          "explanation": "Seleksi alam bekerja pada variasi yang sudah ada (misalnya dari mutasi acak). Antibiotik membunuh bakteri yang peka, sedangkan bakteri resisten bertahan dan mewariskan gen resistennya. Pilihan lain mencerminkan pandangan Lamarckian (perubahan karena kebutuhan atau penggunaan) yang tidak didukung bukti."
+        },
+        {
+          "body": "Pasangan organ berikut yang merupakan organ <b>homolog</b> adalah …",
+          "options": [
+            "sayap burung dan sayap kupu-kupu",
+            "sayap kelelawar dan lengan manusia",
+            "insang ikan dan paru-paru mamalia",
+            "sirip hiu dan sirip lumba-lumba",
+            "mata gurita dan mata manusia"
+          ],
+          "answer": [1],
+          "explanation": "Organ homolog memiliki struktur dasar dan asal perkembangan yang sama walaupun fungsinya bisa berbeda. Sayap kelelawar dan lengan manusia sama-sama tersusun atas humerus, radius–ulna, karpal, dan falang. Sayap burung–kupu-kupu, sirip hiu–lumba-lumba, dan mata gurita–manusia adalah organ analog (fungsi mirip, asal berbeda)."
+        },
+        {
+          "body": "<p>Seorang pasien menjalani operasi pengangkatan kantong empedu. Dokter menyarankan ia mengurangi makanan berlemak tinggi.</p><p>Alasan yang paling tepat untuk saran tersebut adalah …</p>",
+          "options": [
+            "Empedu tidak lagi disimpan dan dilepaskan dalam jumlah banyak saat makan, sehingga emulsifikasi lemak dalam porsi besar kurang optimal.",
+            "Tubuh tidak lagi mampu menghasilkan enzim lipase.",
+            "Lemak akan dicerna di lambung dan menyebabkan iritasi.",
+            "Hati berhenti memproduksi empedu setelah operasi.",
+            "Usus halus tidak dapat lagi menyerap asam lemak."
+          ],
+          "answer": [0],
+          "explanation": "Empedu diproduksi hati dan disimpan di kantong empedu, lalu dilepaskan saat makanan berlemak masuk usus. Empedu mengemulsikan lemak sehingga lipase pankreas bekerja efektif. Tanpa kantong empedu, hati tetap memproduksi empedu, tetapi pelepasannya sedikit demi sedikit sehingga lemak dalam jumlah besar sulit dicerna."
+        },
+        {
+          "body": "Darah yang kaya oksigen dari paru-paru kembali ke jantung melalui …",
+          "options": [
+            "arteri pulmonalis menuju atrium kanan",
+            "vena kava superior menuju atrium kanan",
+            "arteri pulmonalis menuju ventrikel kiri",
+            "vena pulmonalis menuju atrium kiri",
+            "aorta menuju ventrikel kiri"
+          ],
+          "answer": [3],
+          "explanation": "Peredaran darah kecil: ventrikel kanan → arteri pulmonalis (darah miskin O₂) → paru-paru → vena pulmonalis (darah kaya O₂) → atrium kiri. Vena pulmonalis adalah satu-satunya vena yang membawa darah kaya oksigen."
+        },
+        {
+          "body": "<p>Pada penderita diabetes melitus yang tidak terkontrol, urin dapat mengandung glukosa, padahal pada orang sehat glukosa tidak ditemukan dalam urin.</p><p>Penjelasan yang paling tepat adalah …</p>",
+          "options": [
+            "Glomerulus penderita diabetes tidak dapat menyaring glukosa.",
+            "Glukosa dihasilkan oleh sel-sel tubulus ginjal.",
+            "Kadar glukosa dalam filtrat melebihi kemampuan tubulus kontortus proksimal untuk menyerapnya kembali.",
+            "Hormon ADH tidak disekresikan sehingga glukosa ikut terbuang.",
+            "Tubulus kontortus distal menambahkan glukosa melalui augmentasi."
+          ],
+          "answer": [2],
+          "explanation": "Pada orang sehat, seluruh glukosa dalam filtrat glomerulus diserap kembali di tubulus kontortus proksimal. Jika kadar glukosa darah sangat tinggi, protein pengangkut reabsorpsi jenuh sehingga sisa glukosa terbuang bersama urin (glukosuria). ADH mengatur reabsorpsi air, bukan glukosa."
+        },
+        {
+          "body": "Satu jam setelah makan nasi dalam jumlah banyak, kadar glukosa darah seseorang meningkat. Respons tubuh yang terjadi adalah …",
+          "options": [
+            "pankreas menyekresikan glukagon sehingga hati memecah glikogen",
+            "kelenjar adrenal menyekresikan adrenalin sehingga glukosa darah makin tinggi",
+            "tiroid menyekresikan tiroksin sehingga glukosa disimpan sebagai lemak",
+            "hipofisis menyekresikan ADH sehingga glukosa dibuang melalui urin",
+            "pankreas menyekresikan insulin sehingga hati dan otot mengubah glukosa menjadi glikogen"
+          ],
+          "answer": [4],
+          "explanation": "Sel β pulau Langerhans menyekresikan insulin saat glukosa darah tinggi. Insulin meningkatkan penyerapan glukosa oleh sel dan glikogenesis di hati dan otot, sehingga kadar glukosa darah turun (umpan balik negatif). Glukagon bekerja sebaliknya, yaitu saat glukosa rendah."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>benar</b> tentang kekebalan tubuh?",
+          "options": [
+            "Kekebalan yang diperoleh dari vaksin muncul seketika tanpa jeda waktu setelah penyuntikan.",
+            "Vaksin mengandung antigen yang telah dilemahkan atau dimatikan.",
+            "Vaksinasi merangsang pembentukan sel memori yang dapat merespons infeksi berikutnya lebih cepat.",
+            "Pemberian serum antibodi kepada korban gigitan ular berbisa merupakan contoh kekebalan pasif buatan."
+          ],
+          "answer": [1, 2, 3],
+          "explanation": "Vaksin berisi antigen yang dilemahkan, dimatikan, atau bagiannya (kekebalan aktif buatan). Tubuh membentuk antibodi dan sel memori, tetapi butuh waktu beberapa hari hingga minggu. Serum antibodi memberikan antibodi siap pakai sehingga bekerja cepat tanpa membentuk memori (kekebalan pasif buatan)."
+        },
+        {
+          "body": "<p>Pada suatu ekosistem sawah, energi yang tersimpan pada produsen sebesar 100.000 kkal. Rantai makanannya: padi → belalang → katak → ular → elang. Efisiensi transfer energi antar tingkat trofik dianggap 10%.</p><p>Energi yang tersedia bagi ular adalah …</p>",
+          "options": ["0,1 kkal", "1 kkal", "10 kkal", "100 kkal", "1.000 kkal"],
+          "answer": [3],
+          "explanation": "Padi 100.000 → belalang (konsumen I) 10.000 → katak (konsumen II) 1.000 → ular (konsumen III) 100 kkal → elang 10 kkal. Sekitar 90% energi hilang di setiap tingkat, terutama sebagai panas respirasi."
+        },
+        {
+          "body": "<p>Insektisida DDT yang terbawa ke perairan dapat ditemukan pada organisme berikut: fitoplankton, zooplankton, ikan kecil, ikan besar, dan burung elang pemakan ikan.</p><p>Organisme yang diperkirakan memiliki kadar DDT tertinggi dalam jaringan tubuhnya adalah …</p>",
+          "options": ["fitoplankton", "zooplankton", "ikan kecil", "ikan besar", "burung elang pemakan ikan"],
+          "answer": [4],
+          "explanation": "DDT larut dalam lemak dan sukar diuraikan, sehingga terakumulasi dan konsentrasinya meningkat di setiap tingkat trofik (biomagnifikasi). Konsumen puncak, yaitu elang, memiliki kadar tertinggi."
+        },
+        {
+          "body": "Dalam daur nitrogen, bakteri <i>Nitrosomonas</i> berperan dalam …",
+          "options": [
+            "mengubah amonia (NH₃) menjadi nitrit (NO₂⁻)",
+            "mengubah nitrit menjadi nitrat",
+            "mengikat N₂ dari udara pada bintil akar kacang-kacangan",
+            "mengubah nitrat menjadi gas N₂",
+            "menguraikan protein menjadi amonia"
+          ],
+          "answer": [0],
+          "explanation": "<i>Nitrosomonas</i> melakukan nitritasi (NH₃ → NO₂⁻), lalu <i>Nitrobacter</i> mengubah nitrit menjadi nitrat (nitratasi). Fiksasi N₂ dilakukan <i>Rhizobium</i>, sedangkan denitrifikasi (nitrat → N₂) dilakukan bakteri seperti <i>Pseudomonas</i>."
+        },
+        {
+          "body": "Ikan badut hidup di antara tentakel anemon laut. Ikan badut terlindung dari pemangsa, sedangkan anemon mendapatkan sisa makanan dan perlindungan dari ikan pemakan anemon. Hubungan kedua organisme ini adalah …",
+          "options": ["komensalisme", "mutualisme", "parasitisme", "predasi", "kompetisi"],
+          "answer": [1],
+          "explanation": "Kedua pihak memperoleh keuntungan (ikan badut terlindung; anemon mendapat makanan dan perlindungan), sehingga hubungannya mutualisme. Pada komensalisme hanya satu pihak diuntungkan dan pihak lain tidak terpengaruh."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>benar</b> tentang produksi insulin manusia dengan teknologi DNA rekombinan menggunakan bakteri <i>E. coli</i>?",
+          "options": [
+            "Enzim restriksi digunakan untuk memotong DNA pada urutan basa tertentu.",
+            "Enzim ligase digunakan untuk menyambungkan gen insulin dengan DNA plasmid.",
+            "Plasmid berperan sebagai vektor yang membawa gen insulin ke dalam sel bakteri.",
+            "Insulin dihasilkan melalui fermentasi konvensional tanpa memasukkan gen manusia."
+          ],
+          "answer": [0, 1, 2],
+          "explanation": "Gen insulin dan plasmid dipotong dengan enzim restriksi yang sama sehingga ujungnya cocok, lalu disambung dengan DNA ligase. Plasmid rekombinan dimasukkan ke bakteri (vektor), dan bakteri yang membawa gen manusia memproduksi insulin. Proses ini bukan fermentasi konvensional."
+        },
+        {
+          "body": "<p>Kecambah yang diletakkan di dekat jendela tumbuh membengkok ke arah datangnya cahaya.</p><p>Penjelasan yang paling tepat untuk peristiwa tersebut adalah …</p>",
+          "options": [
+            "Cahaya merangsang sel di sisi terang membelah lebih cepat.",
+            "Giberelin terurai di sisi gelap sehingga batang membengkok.",
+            "Auksin lebih banyak terkumpul di sisi yang tidak terkena cahaya sehingga sel di sisi itu memanjang lebih cepat.",
+            "Sitokinin mendorong pembentukan akar di sisi gelap.",
+            "Kecambah membutuhkan cahaya untuk menghasilkan auksin di akar."
+          ],
+          "answer": [2],
+          "explanation": "Pada fototropisme, auksin berpindah ke sisi yang terlindung dari cahaya. Konsentrasi auksin yang lebih tinggi di sisi gelap memicu pemanjangan sel lebih cepat, sehingga batang membengkok ke arah cahaya."
+        }
+      ]
+    },
+    {
+      "stimulus": "<p>Penelitian pengaruh dosis pupuk nitrogen terhadap hasil panen jagung pada lahan dengan kondisi sama:</p><table><thead><tr><th>Dosis pupuk (kg/ha)</th><th>0</th><th>50</th><th>100</th><th>150</th><th>200</th></tr></thead><tbody><tr><td>Hasil panen (ton/ha)</td><td>3,0</td><td>4,2</td><td>5,1</td><td>5,4</td><td>5,3</td></tr></tbody></table>",
+      "questions": [
+        {
+          "body": "Simpulan yang paling tepat berdasarkan data tersebut adalah …",
+          "options": [
+            "Hasil panen selalu meningkat sebanding dengan penambahan dosis pupuk.",
+            "Pertambahan hasil panen makin kecil setelah dosis 100 kg/ha, dan dosis 200 kg/ha tidak lagi menambah hasil.",
+            "Dosis 200 kg/ha paling menguntungkan bagi petani.",
+            "Pupuk nitrogen tidak berpengaruh terhadap hasil panen jagung.",
+            "Hasil panen tertinggi diperoleh tanpa pupuk."
+          ],
+          "answer": [1],
+          "explanation": "Tambahan hasil per 50 kg pupuk: +1,2; +0,9; +0,3; −0,1 ton/ha. Kenaikannya makin kecil, dan pada 200 kg/ha hasil sedikit turun, sehingga kenaikan dosis setelah sekitar 150 kg/ha tidak efektif. Tanpa data harga pupuk, keuntungan petani tidak dapat disimpulkan."
+        },
+        {
+          "body": "Manakah pernyataan yang <b>benar</b> tentang virus?",
+          "options": [
+            "Virus hanya dapat bereplikasi di dalam sel hidup.",
+            "Virus memiliki ribosom untuk menyintesis proteinnya sendiri.",
+            "Materi genetik virus dapat berupa DNA atau RNA.",
+            "Antibiotik efektif untuk membunuh virus penyebab influenza."
+          ],
+          "answer": [0, 2],
+          "explanation": "Virus adalah parasit obligat intraseluler: tidak memiliki ribosom maupun metabolisme sendiri, sehingga menggunakan perangkat sel inang untuk bereplikasi. Materi genetiknya DNA atau RNA (tidak keduanya). Antibiotik menyerang struktur bakteri, sehingga tidak efektif melawan virus."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "subject": "matematika",
+  "duration_minutes": 75,
+  "groups": [
+    {
+      "stimulus": null,
+      "questions": [
+        {
+          "body": "Nilai x yang memenuhi persamaan 2<sup>x+1</sup> + 2<sup>x</sup> = 48 adalah …",
+          "options": ["2", "3", "4", "5", "6"],
+          "answer": [2],
+          "explanation": "2<sup>x+1</sup> + 2<sup>x</sup> = 2 · 2<sup>x</sup> + 2<sup>x</sup> = 3 · 2<sup>x</sup> = 48 → 2<sup>x</sup> = 16 = 2<sup>4</sup> → x = 4."
+        },
+        {
+          "body": "Himpunan penyelesaian persamaan <sup>2</sup>log (x + 2) + <sup>2</sup>log (x − 2) = 5 adalah …",
+          "options": ["{6}", "{4}", "{−6, 6}", "{34}", "{2√2}"],
+          "answer": [0],
+          "explanation": "²log[(x + 2)(x − 2)] = 5 → x² − 4 = 32 → x² = 36 → x = ±6. Syarat numerus: x + 2 > 0 dan x − 2 > 0 → x > 2. Jadi hanya x = 6 yang memenuhi; x = −6 membuat numerus negatif."
+        },
+        {
+          "body": "<p>Raka menabung setiap minggu. Pada minggu pertama ia menabung Rp15.000, dan setiap minggu berikutnya tabungannya Rp2.500 lebih banyak daripada minggu sebelumnya.</p><p>Jumlah seluruh tabungan Raka selama 24 minggu adalah …</p>",
+          "options": ["Rp900.000", "Rp975.000", "Rp1.020.000", "Rp1.050.000", "Rp1.125.000"],
+          "answer": [3],
+          "explanation": "Deret aritmetika a = 15.000, b = 2.500, n = 24. S₂₄ = 24/2 · (2 · 15.000 + 23 · 2.500) = 12 · (30.000 + 57.500) = 12 · 87.500 = Rp1.050.000."
+        },
+        {
+          "body": "<p>Sebuah mobil dibeli seharga Rp300 juta. Nilai mobil menyusut 20% setiap tahun dari nilai tahun sebelumnya.</p><p>Nilai mobil tersebut setelah 3 tahun adalah …</p>",
+          "options": ["Rp120,0 juta", "Rp144,0 juta", "Rp153,6 juta", "Rp180,0 juta", "Rp192,0 juta"],
+          "answer": [2],
+          "explanation": "Penyusutan majemuk: N₃ = 300 · (1 − 0,2)³ = 300 · 0,512 = Rp153,6 juta. Rp120 juta diperoleh jika penyusutan dihitung tetap 20% dari harga awal (cara linear), dan Rp192 juta adalah nilai setelah 2 tahun."
+        },
+        {
+          "body": "Suku ke-3 dan suku ke-6 suatu barisan geometri berturut-turut adalah 12 dan 96. Jumlah 8 suku pertama barisan tersebut adalah …",
+          "options": ["381", "765", "768", "1.533", "1.536"],
+          "answer": [1],
+          "explanation": "U₆/U₃ = r³ = 96/12 = 8 → r = 2. U₃ = a · r² = 4a = 12 → a = 3. S₈ = a(r⁸ − 1)/(r − 1) = 3(256 − 1) = 765."
+        },
+        {
+          "body": "<p>Seorang peternak akan membuat kandang berbentuk persegi panjang di samping tembok gudang. Sisi yang menempel pada tembok tidak perlu dipagari. Kawat pagar yang tersedia sepanjang 60 m.</p><p>Luas maksimum kandang yang dapat dibuat adalah …</p>",
+          "options": ["225 m²", "300 m²", "450 m²", "600 m²", "900 m²"],
+          "answer": [2],
+          "explanation": "Misalkan lebar (tegak lurus tembok) x, maka panjang sejajar tembok 60 − 2x. L(x) = x(60 − 2x) = 60x − 2x². Maksimum di x = 60/4 = 15 m, panjang 30 m, L = 450 m². Jawaban 225 m² adalah kandang persegi yang dipagari keempat sisinya."
+        },
+        {
+          "body": "<p>Diketahui garis y = mx − 1 dan parabola y = x² + 3.</p><p>Manakah pernyataan yang <b>benar</b>?</p>",
+          "options": [
+            "Garis menyinggung parabola jika m = 4 atau m = −4.",
+            "Untuk m = 5, garis memotong parabola di dua titik.",
+            "Untuk m = 0, garis memotong parabola di dua titik.",
+            "Untuk m = 4, titik singgungnya adalah (2, 7)."
+          ],
+          "answer": [0, 1, 3],
+          "explanation": "Substitusi: x² + 3 = mx − 1 → x² − mx + 4 = 0, D = m² − 16. Menyinggung jika D = 0 → m = ±4. m = 5: D = 9 > 0 → dua titik potong. m = 0: D = −16 < 0 → tidak berpotongan. m = 4: x = 4/2 = 2, y = 2² + 3 = 7."
+        },
+        {
+          "body": "Diketahui f(x) = 2x + 3 dan g(x) = x² − 1. Fungsi komposisi (g ∘ f)(x) adalah …",
+          "options": ["2x² + 1", "4x² + 12x + 10", "2x² + 3", "4x² + 6x + 8", "4x² + 12x + 8"],
+          "answer": [4],
+          "explanation": "(g ∘ f)(x) = g(f(x)) = (2x + 3)² − 1 = 4x² + 12x + 9 − 1 = 4x² + 12x + 8. Bentuk 2x² + 1 adalah (f ∘ g)(x) = 2(x² − 1) + 3; komposisi fungsi umumnya tidak komutatif."
+        },
+        {
+          "body": "Invers dari fungsi f(x) = (2x + 1)/(x − 3), x ≠ 3, adalah …",
+          "options": [
+            "f<sup>−1</sup>(x) = (3x + 1)/(x − 2), x ≠ 2",
+            "f<sup>−1</sup>(x) = (3x − 1)/(x + 2), x ≠ −2",
+            "f<sup>−1</sup>(x) = (x − 3)/(2x + 1), x ≠ −½",
+            "f<sup>−1</sup>(x) = (2x + 1)/(x − 3), x ≠ 3",
+            "f<sup>−1</sup>(x) = (3x + 1)/(2 − x), x ≠ 2"
+          ],
+          "answer": [0],
+          "explanation": "y = (2x + 1)/(x − 3) → xy − 3y = 2x + 1 → x(y − 2) = 3y + 1 → x = (3y + 1)/(y − 2). Jadi f<sup>−1</sup>(x) = (3x + 1)/(x − 2), x ≠ 2. Kebalikan pecahan (x − 3)/(2x + 1) bukanlah fungsi invers."
+        },
+        {
+          "body": "<p>Di sebuah toko roti, 3 roti cokelat dan 2 roti keju dijual seharga Rp41.000, sedangkan 2 roti cokelat dan 3 roti keju dijual seharga Rp39.000.</p><p>Harga 4 roti cokelat dan 5 roti keju adalah …</p>",
+          "options": ["Rp62.000", "Rp66.000", "Rp69.000", "Rp71.000", "Rp75.000"],
+          "answer": [3],
+          "explanation": "3c + 2k = 41.000 dan 2c + 3k = 39.000. Dijumlahkan: 5c + 5k = 80.000 → c + k = 16.000. Dikurangkan: c − k = 2.000. Jadi c = 9.000 dan k = 7.000. 4c + 5k = 36.000 + 35.000 = Rp71.000."
+        },
+        {
+          "body": "<p>Keuntungan sebuah perusahaan (dalam juta rupiah) dari penjualan x ratus unit barang dinyatakan dengan P(x) = −x² + 40x − 300.</p><p>Agar keuntungan paling sedikit Rp75 juta, banyak barang yang dijual (dalam ratusan unit) harus memenuhi …</p>",
+          "options": ["x ≤ 15 atau x ≥ 25", "15 ≤ x ≤ 25", "10 ≤ x ≤ 30", "20 ≤ x ≤ 25", "15 ≤ x ≤ 30"],
+          "answer": [1],
+          "explanation": "−x² + 40x − 300 ≥ 75 → x² − 40x + 375 ≤ 0 → (x − 15)(x − 25) ≤ 0 → 15 ≤ x ≤ 25. Karena koefisien x² positif, nilai ≤ 0 berada di antara kedua akar."
+        },
+        {
+          "body": "Himpunan penyelesaian pertidaksamaan (x − 2)/(x + 3) ≤ 0 adalah …",
+          "options": ["−3 ≤ x ≤ 2", "x < −3 atau x ≥ 2", "−2 ≤ x < 3", "x ≤ 2", "−3 < x ≤ 2"],
+          "answer": [4],
+          "explanation": "Titik kritis x = 2 (pembilang nol) dan x = −3 (penyebut nol). Uji tanda: untuk −3 < x < 2 nilai pecahan negatif. x = 2 boleh (pecahan = 0), tetapi x = −3 tidak boleh karena penyebut nol. Jadi −3 < x ≤ 2."
+        },
+        {
+          "body": "Jika sin A = 3/5 dan A adalah sudut tumpul, nilai tan A adalah …",
+          "options": ["−4/3", "3/4", "4/3", "−3/5", "−3/4"],
+          "answer": [4],
+          "explanation": "Sudut tumpul berada di kuadran II, sehingga cos A negatif: cos A = −√(1 − 9/25) = −4/5. tan A = sin A / cos A = (3/5)/(−4/5) = −3/4."
+        },
+        {
+          "body": "<p>Pada segitiga ABC diketahui ∠A = 30°, ∠B = 45°, dan panjang sisi BC = 10 cm.</p><p>Panjang sisi AC adalah …</p>",
+          "options": ["5√2 cm", "5√6 cm", "10√2 cm", "10√3 cm", "20 cm"],
+          "answer": [2],
+          "explanation": "Aturan sinus: BC/sin A = AC/sin B → 10/(½) = AC/(½√2) → AC = 20 · ½√2 = 10√2 cm. Sisi BC berhadapan dengan sudut A, dan sisi AC berhadapan dengan sudut B."
+        },
+        {
+          "body": "<p>Sebidang lahan berbentuk segitiga memiliki dua sisi yang panjangnya 20 m dan 30 m. Kedua sisi tersebut mengapit sudut 120°.</p><p>Luas lahan tersebut adalah …</p>",
+          "options": ["300√3 m²", "150 m²", "300 m²", "150√3 m²", "150√2 m²"],
+          "answer": [3],
+          "explanation": "L = ½ · a · b · sin C = ½ · 20 · 30 · sin 120° = 300 · ½√3 = 150√3 m² (≈ 259,8 m²)."
+        },
+        {
+          "body": "Kubus ABCD.EFGH memiliki panjang rusuk 6 cm. Titik P adalah titik tengah rusuk GH. Jarak titik A ke titik P adalah …",
+          "options": ["3√5 cm", "6√2 cm", "6√3 cm", "3√13 cm", "9 cm"],
+          "answer": [4],
+          "explanation": "Tempatkan A(0, 0, 0), B(6, 0, 0), D(0, 6, 0), E(0, 0, 6), sehingga H(0, 6, 6) dan G(6, 6, 6). P = (3, 6, 6). AP = √(3² + 6² + 6²) = √81 = 9 cm."
+        },
+        {
+          "body": "Sebuah segitiga dengan luas 12 cm² didilatasi dengan pusat O(0, 0) dan faktor skala −2. Luas bayangan segitiga tersebut adalah …",
+          "options": ["−48 cm²", "12 cm²", "24 cm²", "48 cm²", "96 cm²"],
+          "answer": [3],
+          "explanation": "Dilatasi dengan faktor k mengalikan panjang dengan |k| dan luas dengan k². Luas bayangan = (−2)² · 12 = 48 cm². Tanda negatif hanya membalik posisi bangun terhadap pusat; luas tidak mungkin negatif."
+        },
+        {
+          "body": "Rata-rata nilai 30 siswa kelas A adalah 70, sedangkan rata-rata nilai siswa kelas B adalah 80. Jika rata-rata gabungan kedua kelas 74, banyak siswa kelas B adalah …",
+          "options": ["15", "20", "25", "30", "45"],
+          "answer": [1],
+          "explanation": "30 · 70 + 80n = 74(30 + n) → 2.100 + 80n = 2.220 + 74n → 6n = 120 → n = 20 siswa."
+        },
+        {
+          "body": "Ragam (varians) dari data 2, 4, 6, 8, 10 adalah …",
+          "options": ["4", "2√2", "8", "10", "40"],
+          "answer": [2],
+          "explanation": "Rata-rata = 30/5 = 6. Kuadrat simpangan: 16, 4, 0, 4, 16, jumlahnya 40. Ragam = 40/5 = 8. Simpangan baku = √8 = 2√2, jadi 2√2 bukan ragam."
+        },
+        {
+          "body": "Dua dadu dilempar bersamaan satu kali. Peluang muncul mata dadu berjumlah 8 adalah …",
+          "options": ["1/9", "5/36", "1/6", "7/36", "2/9"],
+          "answer": [1],
+          "explanation": "Pasangan berjumlah 8: (2,6), (3,5), (4,4), (5,3), (6,2) → 5 kejadian dari 36 kemungkinan. Peluang = 5/36."
+        },
+        {
+          "body": "Banyak susunan huruf berbeda yang dapat dibentuk dari semua huruf pada kata MATEMATIKA adalah …",
+          "options": ["151.200", "302.400", "75.600", "453.600", "3.628.800"],
+          "answer": [0],
+          "explanation": "MATEMATIKA terdiri atas 10 huruf: M (2), A (3), T (2), E (1), I (1), K (1). Permutasi dengan unsur sama: 10!/(2! · 3! · 2!) = 3.628.800/24 = 151.200."
+        },
+        {
+          "body": "Tiga keping uang logam dilempar bersamaan sebanyak 240 kali. Frekuensi harapan muncul tepat dua sisi angka adalah …",
+          "options": ["30", "45", "60", "80", "90"],
+          "answer": [4],
+          "explanation": "Ruang sampel 2³ = 8. Tepat dua angka: AAG, AGA, GAA → 3 kejadian, peluang 3/8. Frekuensi harapan = 3/8 × 240 = 90 kali."
+        },
+        {
+          "body": "<p>Diketahui fungsi kuadrat f(x) = x² − 6x + 5.</p><p>Manakah pernyataan yang <b>benar</b>?</p>",
+          "options": [
+            "Grafik f memotong sumbu Y di titik (0, −5).",
+            "Sumbu simetri grafik f adalah x = 3.",
+            "Nilai minimum f adalah −4.",
+            "Grafik f memotong sumbu X di x = 1 dan x = 5."
+          ],
+          "answer": [1, 2, 3],
+          "explanation": "f(0) = 5, sehingga titik potong sumbu Y adalah (0, 5), bukan (0, −5). Sumbu simetri x = −b/(2a) = 3. f(3) = 9 − 18 + 5 = −4 (minimum karena a > 0). x² − 6x + 5 = (x − 1)(x − 5) = 0 → x = 1 atau x = 5."
+        },
+        {
+          "body": "<p>Suku ke-3 dan suku ke-7 suatu barisan aritmetika berturut-turut adalah 11 dan 27.</p><p>Manakah pernyataan yang <b>benar</b>?</p>",
+          "options": [
+            "Beda barisan tersebut adalah 4.",
+            "Suku ke-15 barisan tersebut adalah 60.",
+            "Suku ke-10 barisan tersebut adalah 39.",
+            "Jumlah 10 suku pertama barisan tersebut adalah 210."
+          ],
+          "answer": [0, 2, 3],
+          "explanation": "U₇ − U₃ = 4b = 16 → b = 4, a = U₃ − 2b = 3. Uₙ = 4n − 1: U₁₀ = 39, U₁₅ = 59 (bukan 60). S₁₀ = 10/2 · (3 + 39) = 210."
+        },
+        {
+          "body": "<p>Penelitian terhadap 120 siswa menemukan koefisien korelasi r = −0,85 antara lama bermain gim daring per hari dan nilai ujian.</p><p>Interpretasi yang paling tepat terhadap hasil tersebut adalah …</p>",
+          "options": [
+            "Terdapat hubungan linear negatif yang kuat: siswa yang lebih lama bermain gim cenderung memiliki nilai lebih rendah.",
+            "Bermain gim daring terbukti menyebabkan nilai ujian turun.",
+            "Hubungan keduanya lemah karena nilai r negatif.",
+            "Sebanyak 85% siswa yang bermain gim memperoleh nilai rendah.",
+            "Setiap tambahan 1 jam bermain gim menurunkan nilai 0,85 poin."
+          ],
+          "answer": [0],
+          "explanation": "|r| = 0,85 mendekati 1 → hubungan linear kuat; tanda negatif → saat satu variabel naik, yang lain cenderung turun. Korelasi tidak membuktikan sebab-akibat, bukan persentase, dan bukan kemiringan garis regresi."
+        }
+      ]
+    }
+  ]
+}
