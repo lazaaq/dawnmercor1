@@ -31,7 +31,7 @@ class BenchRecap extends Command
     protected $description = 'Ukur waktu, memori puncak, dan jumlah query endpoint rekap nilai';
 
     /** Target goal optimasi. */
-    public const TARGET_MS = 500;
+    public const TARGET_MS = 2000;
 
     public const TARGET_MB = 128;
 

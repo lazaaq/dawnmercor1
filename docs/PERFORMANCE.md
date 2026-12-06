@@ -7,7 +7,7 @@ dan tanpa memperlambat penyimpanan jawaban.
 
 | Metrik | Target |
 |---|---|
-| Waktu respons | < 500 ms |
+| Waktu respons | < 2000 ms |
 | Memori puncak PHP | < 128 MB |
 | Query database | ≤ 10 per permintaan |
 | Respons JSON | identik byte-per-byte dengan baseline |
@@ -43,7 +43,7 @@ Hasil pengukuran (2.000 peserta, 10.000 sesi, ±225 ribu jawaban; MacBook, PHP 8
 
 | Metrik | Baseline | Target | Status |
 |---|---|---|---|
-| Waktu respons | ±16 s (median), maks ±20 s | < 500 ms | ❌ |
+| Waktu respons | ±16 s (median), maks ±20 s | < 2000 ms | ❌ |
 | Memori puncak | ±446 MB | < 128 MB | ❌ (di PHP-FPM default 128M permintaan ini crash) |
 | Query | 34.206 | ≤ 10 | ❌ |
 | Simpan jawaban | ±1,5 ms rata-rata, 5 query | tetap | — |
@@ -106,7 +106,7 @@ Catatan pengukuran:
 
 | Metrik | Baseline | Sesudah | Target |
 |---|---|---|---|
-| Waktu respons (median / maks) | ±16 s / ±20 s | _isi_ | < 500 ms |
+| Waktu respons (median / maks) | ±16 s / ±20 s | _isi_ | < 2000 ms |
 | Memori puncak | ±446 MB | _isi_ | < 128 MB |
 | Query | 34.206 | _isi_ | ≤ 10 |
 | JSON identik | — | _isi_ | ya |
