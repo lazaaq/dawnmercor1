@@ -46,50 +46,77 @@ class ScoreRecap
 
     private function catalog(Tryout $tryout): array
     {
-        return TryoutSection::query()
-            ->with(['subject', 'questions.options'])
-            ->where('tryout_id', $tryout->id)
-            ->get()
-            ->mapWithKeys(function (TryoutSection $section) {
-                $questions = [];
-                foreach ($section->questions as $i => $question) {
-                    $options = [];
-                    foreach ($question->options as $j => $option) {
-                        $options[$option->id] = [
-                            'option_id' => $option->id,
-                            'label' => chr(65 + $j),
-                            'is_correct' => (bool) $option->is_correct,
-                            'picked' => 0,
-                        ];
-                    }
+        $rows = DB::table("tryout_sections as ts")
+            ->leftJoin("subjects as s", "s.id", "=", "ts.subject_id")
+            ->leftJoin("questions as q", "q.tryout_section_id", "=", "ts.id")
+            ->leftJoin("question_options as o", "o.question_id", "=", "q.id")
+            ->where("ts.tryout_id", "=", $tryout->id)
+            ->orderBy("ts.sort")
+            ->orderBy("ts.id")
+            ->orderBy("q.sort")
+            ->orderBy("q.id")
+            ->orderBy("o.sort")
+            ->orderBy("o.id")
+            ->select([
+                "ts.id as section_id", 
+                "s.id as subject_id", "s.code", "s.name", "s.sort", "s.is_mandatory",
+                "q.id as question_id", "q.type",
+                "o.id as option_id", "o.is_correct"
+            ])->get();
 
-                    $questions[$question->id] = [
-                        'question_id' => $question->id,
-                        'number' => $i + 1,
-                        'type' => $question->type,
-                        'correct' => 0,
-                        'wrong' => 0,
-                        'blank' => 0,
-                        'correct_rate' => null,
-                        'options' => $options,
-                    ];
-                }
+        $catalog = [];
 
-                return [$section->id => [
-                    'subject_id' => $section->subject->id,
-                    'code' => $section->subject->code,
-                    'name' => $section->subject->name,
-                    'sort' => $section->subject->sort,
-                    'is_mandatory' => (bool) $section->subject->is_mandatory,
-                    'question_count' => count($questions),
+        foreach($rows as $row) {
+            $sectionId = $row->section_id;
+
+            if(!isset($catalog[$sectionId])) {
+                $catalog[$sectionId] = [
+                    'subject_id' => $row->subject_id,
+                    'code' => $row->code,
+                    'name' => $row->name,
+                    'sort' => $row->sort,
+                    'is_mandatory' => (bool) $row->is_mandatory,
+                    'question_count' => 0,
                     'scores' => [],
                     'correct' => 0,
                     'wrong' => 0,
                     'blank' => 0,
-                    'questions' => $questions,
-                ]];
-            })
-            ->all();
+                    'questions' => []
+                ];
+            }
+
+            if($row->question_id == null) {
+                continue;
+            }
+
+            $questions = &$catalog[$sectionId]["questions"];
+            if(!isset($questions[$row->question_id])) {
+                $questions[$row->question_id] = [
+                    'question_id' => $row->question_id,
+                    'number' => ++$catalog[$sectionId]["question_count"],
+                    'type' => $row->type,
+                    'correct' => 0,
+                    'wrong' => 0,
+                    'blank' => 0,
+                    'correct_rate' => null,
+                    'options' => []
+                ];
+            }
+
+            if($row->option_id == null) {
+                continue;
+            }
+
+            $options = &$catalog[$sectionId]["questions"][$row->question_id]["options"];
+            $options[$row->option_id] = [
+                'option_id' => $row->option_id,
+                'label' => chr(65 + count($options)),
+                'is_correct' => (bool) $row->is_correct,
+                'picked' => 0,
+            ];
+        }
+
+        return $catalog;
     }
 
     private function attempts(Event $event): Collection
@@ -138,7 +165,7 @@ class ScoreRecap
         }
 
         $answers = AttemptSection::query()
-            ->with('answers')
+            ->with(['attempt', 'answers.question'])   // +2 queries
             ->whereHas('attempt', fn ($query) => $query->where('event_id', $event->id))
             ->whereNotNull('finished_at')
             ->get()
@@ -148,9 +175,9 @@ class ScoreRecap
             ->groupBy(fn (AttemptAnswer $a) => $a->question_id.'|'.(int) $a->is_correct.'|'.$a->getRawOriginal('option_ids'))
             ->map(fn (Collection $group) => (object) [
                 'question_id' => $group->first()->question_id,
-                'is_correct' => $group->first()->is_correct,
-                'option_key' => $group->first()->getRawOriginal('option_ids'),
-                'total' => $group->count(),
+                'is_correct'  => $group->first()->is_correct,
+                'option_key'  => $group->first()->getRawOriginal('option_ids'),
+                'total'       => $group->count(),
             ])
             ->groupBy('question_id');
 
